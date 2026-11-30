@@ -1,0 +1,66 @@
+- [Biku, the user](user-biku.md) — owner of Video Studio, non-technical, wants plain-language answers
+- [Record Biku's point, not a stricter rule](feedback-record-biku-point-not-stricter-rule.md) — write lessons at the level Biku meant ("made no sense"), never harden them into "always/never" rules of my own
+- [Drive C is nearly full](project-drive-c-nearly-full.md) — keep all scratch files, downloads and caches on F inside the project
+- [Stop after each chapter](feedback-stop-after-each-chapter.md) — in a video made in parts, show each ~1 minute part and wait for Biku's go before the next
+- [Show look choices side by side](feedback-show-look-choices-side-by-side.md) — for any change of look, give Biku numbered options to pick from by eye, on several subjects and at phone size
+- [Wide and vertical both good](feedback-wide-and-vertical-both-good.md) — whichever shape Biku asks for must be good; vertical is laid out on its own, never cut from the wide
+- [Niche rules stay with their niche](feedback-niche-rules-stay-with-their-niche.md) — tone, structure, music and cast made for one niche are tied to that niche's own settings and never bind another niche
+- [Other characters talk with the host](feedback-other-characters-talk-with-host.md) — Biku's suggestion: the other person asks or objects in their own voice instead of acting silently; not to be applied to the Sun's bill video unless he asks
+- [Clear before clever](feedback-clear-before-clever.md) — game theory videos: dark but never weird, random or hard to follow; build pieces first, guides last
+- [Music through the whole video](feedback-music-through-the-whole-video.md) — background music under every scene, fitted to the moment; show him scenes that make sense, not random test lines
+- [Faces hold and change for a reason](feedback-faces-hold-and-change-for-a-reason.md) — one line of feeling per person, a face changes inside a shot after its cause, never a new face per line
+- [Look at moves large](feedback-look-at-moves-large.md) — open strips of body moves at a readable size before passing them; a sliding chair got through as thumbnails
+- [Plain words a stranger follows](feedback-plain-words-a-stranger-follows.md) — read each line as a real stranger: words only, once, never fill gaps with what I know; missed twice (Smoke, dog cancer)
+- [Thumbnail says what the video is](feedback-thumbnail-says-what-the-video-is.md) — a designed poster, never a frame; general title, the idea at a glance; part of finishing every video; each video its own layout, never the saved design copied
+- [Animated short films are coming](project-animated-short-films-coming.md) — a second kind of video that may not follow the game theory style; give it its own format and page, carry over nothing of that niche
+- [Game theory: room and real place; "looks AI"](project-game-theory-room-and-real-place.md) — the room opens and ends each video, the test plays where the trap really happens; a viewer said the first video looks AI and the likely causes and fixes are listed
+- [What's the Catch? niche](project-fine-print-niche.md) — second channel (id fine-print): everyday surprises and big what-ifs about you, own illustrated style, journey camera; voice still his to pick; pasted suggestions are input, not orders
+- [Fixes go forward, not rebuilds](feedback-fixes-go-forward-not-rebuild.md) — an engine fix after his feedback is for the next video; show a short before/after, don't rebuild finished videos unless asked
+- [Heavy jobs one at a time](feedback-heavy-jobs-alone.md) — voices and renders alone, nothing beside them; his laptop froze when two voice workers and tests ran together
+- [Game theory: stories, not questions](feedback-game-theory-stories-not-questions.md) — open on the story's strangest moment, mystery answered at the end, study last; never pitch a "Why..." question
+- [Own brand; stay awake](feedback-own-brand-and-stay-awake.md) — references show the polish to reach, never a look to copy; keep the laptop awake with a self-ending helper during long jobs
+- [Never stuck on one picture](feedback-never-stuck-on-one-picture.md) — What's the Catch?: every new fact arrives with its own movement; the self-check fails a picture still for more than 3 s
+- [Catch drawings not good enough](feedback-catch-drawings-not-good-enough.md) — What's the Catch?: seal video's flat drawings and unattractive thumbnail; raise drawing quality (light, shade, detailed figures) with a look test before the next video
+- [Dilemma: hidden rules of life](project-dilemma-paused-focus-catch.md) — his only focus from 2026-11-08: the hidden rules that shape everything alive, each story in its own world; What's the Catch? left as it is
+- [Catch drawing bar](feedback-catch-drawing-bar.md) — the black-hole look test is the bar; proper drawings in every Short; research thumbnails for Shorts before designing
+- [Full-size parts](feedback-full-size-parts.md) — show each part already at full size so combining takes minutes; tell him before changing how we work
+- [Catch toned look (2)](project-catch-toned-look.md) — 2026-10-22 Biku picked no outlines, tones per shape; puppet switch built, worlds and props still to switch on
+- [Toolbox, not a recipe](feedback-toolbox-not-recipe.md) — Catch Shorts: counted clues, gauges, signposts only when the topic needs them; never the same structure twice in a row
+- [Continuous camera](feedback-continuous-camera.md) — Catch Shorts: one smooth camera through a connected world, only 2-3 hard cuts; separate sets joined by cuts felt odd
+- [Black history page](project-black-history-page.md) — 2026-10-24: Facebook Reels niche set up (format black-history), no video yet; page name, narrator, figure detail still his
+- [Script check, bar 9](feedback-script-check-9.md) — every Catch script: stranger test per line + eight scores, 9/10 or rewrite shown before building; script-check.md in the run
+- [History: map is the thread](feedback-history-map-is-the-thread.md) — Catch history Shorts go down from the map into 3+ drawn scenes, never one map picture
+- [Catch faces more serious](feedback-catch-faces-serious.md) — What's the Catch?: every face calm and according to the story, mascot too; the Black history test's part-strength faces are the example
+- [A niche must be felt](feedback-niche-must-be-felt.md) — game theory is a method, not a subject people feel; choose directions by felt stakes and wonder, like Kurzgesagt
+- [Openings from what viewers know](feedback-opening-from-what-viewers-know.md) — Rule Zero: first line a surprising claim about something familiar (your body), never a fraction or unknown creature first; guide v3.4
+- [Apply the bar before showing](feedback-apply-the-bar-before-showing.md) — Rule Zero: every new world gets painted backgrounds, light, depth, shaped animals; frames side by side with the last Short before showing any part
+- [Every script on the spine](feedback-every-script-on-the-spine.md) — all niches: hook, wrong idea, question aloud, point early, but/so chain, one turn, close answers hook; every guide carries it
+- [Covers immersive and mysterious](feedback-covers-immersive-mysterious.md) — Rule Zero covers: film-poster scenes from the video's world, one strong light, rim, mist, a mystery; flat cut-outs on rays rejected
+- [Good first, length second](feedback-good-first-length-second.md) — never cut words a viewer needs to fit the time; a Short may run longer; a player speaks only once introduced
+- [Rule Zero topics interesting first](feedback-rule-zero-topics-interesting-first.md) — a familiar thing with a strange true fact, rule as the answer; never dilemma-framed; finder v9.0
+- [Depth in every picture](feedback-depth-in-every-picture.md) — Rule Zero: he picked B2 (cells in three depths) and wants depth everywhere: far soft, middle sharp, near blurred, light between
+- [Real faces, style 2](feedback-real-faces-style-2.md) — Rule Zero people get true-to-life faces (picked 2026-11-17); full body, poses and side view still to build and show once
+- [Show what the story asks](feedback-show-what-the-story-asks.md) — Rule Zero: real people when the line is about people, cells when about cells, a travelling camera between them
+- [Life and sound, always](feedback-life-and-sound-always.md) — Rule Zero: picture matches the story at each moment; drawing, sound and movement together always immersive and alive
+- [Rule Zero world: Deep sea glow](project-rule-zero-world-deep-sea.md) — one signature palette for every Rule Zero video (picked 2026-11-17), never a new palette per video
+- [Not a picture turned into video](feedback-not-a-picture-turned-video.md) — Moon part 1 was one spinning Earth with labels; each line its own picture or place, real motion, near plane
+- [Samples generalize, not specialize](feedback-samples-generalize.md) — a video he shows is a sample of what works, never a topic type to narrow Rule Zero to
+- [Story over drawing](feedback-story-over-drawing.md) — 2026-11-18: simple drawings with interesting stories win; idea and first second first, drawing quick from the kit
+- [Catch paused; Rule Zero goes dark too](project-catch-paused.md) — 2026-11-17: What's the Catch? paused; Rule Zero takes dark, mystery, history and what-if topics (finder v9.3), answer always about life
+- [Show the dark thing itself](feedback-show-the-dark-thing-itself.md) — dark topics thrill by showing the menace (the plague) early; never open on an object the words never name (the tooth)
+- [Smooth within a subject](feedback-smooth-within-a-subject.md) — camera and movements run on across shots while the subject stays; cut only at a real change of subject (plague crowd jumped)
+- [Draw the action, not a symbol](feedback-draw-the-action-not-a-symbol.md) — each picture acts out its line between the things it names (pass down = person to person to you), never a line of light
+- [Too fast to immerse](feedback-too-fast-to-immerse.md) — plague part 1 changed place every 3.7 s; fewer places, each held longer with slow movement, lines of one thought sharing a picture
+- [Show the narration plainly; palette settled](feedback-show-the-narration-plainly.md) — never propose a palette change; each phrase one big literal thing or acted metaphor on a plain ground, steady frame, faces (phrase study 2026-11-23)
+- [Choose the treatment per moment](feedback-choose-the-treatment-per-moment.md) — plain big subject for explaining, dark anonymous crowd for mass death; the plague is smoke with red eyes; keep what he liked
+- [Direct the video first](feedback-direct-the-video-first.md) — theme from the story's emotion inside the fixed palette (mood, light, camera, menace, arc); treatment.md shown before drawing
+- [No stray edges](feedback-no-stray-edges.md) — a background layer ending in a straight line looks like a stray shadow; fade it; check frames between captions
+- [Plague Short felt random](feedback-plague-felt-random.md) — 2026-11-25: story and animation nowhere near Kurzgesagt, "so random"; settle the change with him before building more
+- [Studio runs on a Mac](project-runs-on-mac.md) — works on his brother's Mac; ordered MacBook Pro M6 16 GB 1 TB (2026-11-27); ANGLE rendering is now the default (2x faster)
+- [Long videos are topic journeys](feedback-long-videos-are-topic-journeys.md) — Rule Zero 8-10 min wide videos: immersive deep dive on one topic like Kurzgesagt's long videos, not the Shorts' hidden-rule formula
+- [Jupiter part 1 bland and silent](feedback-jupiter-part1-bland-silent.md) — 2026-11-28: planet and rocket too big, only two things, storms and rain unclear; effects were 37 dB under the voice: measure sound before showing
+- [Sound of each thing](feedback-sound-of-each-thing.md) — long videos: every visible thing makes its own sound, several scene sounds, music very small, a subtle bed only where nothing sounds; the music itself must sound different at each event (no same low note throughout); decide it myself
+- [3D only where it matters](feedback-3d-only-where-it-matters.md) — three.js for things whose depth, turning or light is the point (Jupiter, the rocket); everything else stays drawn; test side by side first
+- [Rocket keeps moving](feedback-rocket-keeps-moving.md) — Jupiter: the rocket parked at one place looked bad; it travels a path through each part, nose along its way
+- [Jupiter part 4 simple and pasted on](feedback-jupiter-part4-simple-pasted.md) — clouds too simple, rocket and labels felt stuck on top; the rocket must be lit and tinted by each scene, clouds pass in front
+- [Jupiter: inside the rocket, like a movie](feedback-jupiter-inside-like-a-movie.md) — from part 3 on, mostly through the cockpit window, outside only for the fire and big moments; info on the ship screens; redo parts 3 and 4

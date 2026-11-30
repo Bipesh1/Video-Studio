@@ -87,9 +87,9 @@ Some things live only on the Windows laptop. Copy them with a USB stick, an exte
 
 1. **Finished videos and recorded voices.** Copy the `runs` folder from the Windows laptop (`F:\Video Studio\runs`) over the `runs` folder in `~/Video-Studio`. You need this to carry on with a video you started (Jupiter, for example). Without it, the voices would have to be recorded again and would sound slightly different.
 2. **Claude's memory of how you work:** your rules, your picks and the decisions so far.
-   - On Windows it is in `C:\Users\Dell\.claude\projects\f--Video-Studio\memory`.
-   - On the Mac, open Claude Code in `~/Video-Studio` once. That makes a folder for the project inside `~/.claude/projects/`, named after where the project is (something like `-Users-<you>-Video-Studio`).
-   - Make a `memory` folder inside it, and copy all the memory files into it.
+   - A copy is in the project itself, in the `claude-memory` folder, so it came with the clone.
+   - On the Mac, open Claude Code in `~/Video-Studio` once and ask it: "copy claude-memory into your memory folder for this project". It knows where that is (a folder inside `~/.claude/projects/`, named after where the project is).
+   - The notes keep growing on the Windows laptop. Before switching, ask Claude there to copy the newest ones into `claude-memory` and push again.
 
 ---
 
