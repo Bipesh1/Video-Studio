@@ -7,3 +7,4 @@ styles/ink-stick/guide.md
 package-lock.json
 .claude
 styles/ink-stick/tokens.json
+claude-memory/
