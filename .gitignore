@@ -17,7 +17,7 @@ engine/out/
 
 # video runs: keep the data files (json, md, py, txt), not the heavy media.
 # Every picture, sound and video in a run is written by the tools and can be made again.
-runs/**/audio/
+runs/**/audio/*
 runs/**/stills/
 runs/**/preview/
 runs/**/qa/
@@ -31,6 +31,11 @@ runs/**/*.jpeg
 runs/**/*.webp
 runs/**/*.gif
 runs/**/*.log
+# ...except the voices of the video in progress: a voice can't be recorded again the same way,
+# and the Mac rebuilds everything else from these (2026-11-30, moving to the Mac)
+!runs/2026-11-27-falling-into-jupiter/part-*/audio/voice.wav
+!runs/2026-11-27-falling-into-jupiter/part-*/audio/timings.json
+!runs/2026-11-27-falling-into-jupiter/part-*/audio/voice.hash
 
 # video and sound anywhere else (screen recordings, exports); the reference voices in
 # voices/samples/ and the engine's textures stay tracked

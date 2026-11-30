@@ -1,0 +1,843 @@
+{
+  "version": 1,
+  "audioFile": "voice.wav",
+  "sampleRate": 24000,
+  "durationMs": 42459,
+  "timingSource": "heard",
+  "loudnessLufs": -17.21,
+  "lines": [
+    {
+      "id": "l01",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "Jupiter has no ground. If you fell into it, you would drop through thunderstorms, an ocean of liquid metal, and a rain unlike anything on Earth, and you would never land.",
+      "startMs": 300,
+      "endMs": 10229
+    },
+    {
+      "id": "l02",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "So let's fall.",
+      "startMs": 11100,
+      "endMs": 12057
+    },
+    {
+      "id": "l03",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "Right now, you are floating in the dark, a few hours away from Jupiter. Your ship is made of something that cannot melt, break or be crushed. It's the only way anyone could make this trip.",
+      "startMs": 13263,
+      "endMs": 24603
+    },
+    {
+      "id": "l04",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "From here, Jupiter doesn't look like a planet anymore. It looks like a wall. Orange and white storms stretch from one side of your window to the other, and they're still growing.",
+      "startMs": 25474,
+      "endMs": 36555
+    },
+    {
+      "id": "l05",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "It is huge. You could line up eleven Earths across it.",
+      "startMs": 37426,
+      "endMs": 40688
+    }
+  ],
+  "words": [
+    {
+      "text": "Jupiter",
+      "startMs": 300,
+      "endMs": 520,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "has",
+      "startMs": 520,
+      "endMs": 860,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "no",
+      "startMs": 860,
+      "endMs": 1080,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "ground.",
+      "startMs": 1080,
+      "endMs": 2000,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "If",
+      "startMs": 2100,
+      "endMs": 2120,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "you",
+      "startMs": 2120,
+      "endMs": 2200,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "fell",
+      "startMs": 2200,
+      "endMs": 2420,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "into",
+      "startMs": 2420,
+      "endMs": 2700,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "it,",
+      "startMs": 2700,
+      "endMs": 3280,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "you",
+      "startMs": 3280,
+      "endMs": 3420,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "would",
+      "startMs": 3420,
+      "endMs": 3520,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "drop",
+      "startMs": 3520,
+      "endMs": 3760,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "through",
+      "startMs": 3760,
+      "endMs": 4000,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "thunderstorms,",
+      "startMs": 4000,
+      "endMs": 4960,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "an",
+      "startMs": 4960,
+      "endMs": 5000,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "ocean",
+      "startMs": 5000,
+      "endMs": 5260,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "of",
+      "startMs": 5260,
+      "endMs": 5520,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "liquid",
+      "startMs": 5520,
+      "endMs": 5720,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "metal,",
+      "startMs": 5720,
+      "endMs": 6680,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "and",
+      "startMs": 6680,
+      "endMs": 6760,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "startMs": 6900,
+      "endMs": 6900,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "rain",
+      "startMs": 6900,
+      "endMs": 7060,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "unlike",
+      "startMs": 7060,
+      "endMs": 7380,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "anything",
+      "startMs": 7380,
+      "endMs": 7980,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "on",
+      "startMs": 7980,
+      "endMs": 8320,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "Earth,",
+      "startMs": 8320,
+      "endMs": 9080,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "and",
+      "startMs": 9080,
+      "endMs": 9220,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "you",
+      "startMs": 9220,
+      "endMs": 9300,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "would",
+      "startMs": 9300,
+      "endMs": 9400,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "never",
+      "startMs": 9400,
+      "endMs": 9580,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "land.",
+      "startMs": 9580,
+      "endMs": 10200,
+      "lineId": "l01",
+      "emphasis": false
+    },
+    {
+      "text": "So",
+      "startMs": 11100,
+      "endMs": 11280,
+      "lineId": "l02",
+      "emphasis": false
+    },
+    {
+      "text": "let's",
+      "startMs": 11280,
+      "endMs": 11560,
+      "lineId": "l02",
+      "emphasis": false
+    },
+    {
+      "text": "fall.",
+      "startMs": 11560,
+      "endMs": 12040,
+      "lineId": "l02",
+      "emphasis": false
+    },
+    {
+      "text": "Right",
+      "startMs": 13263,
+      "endMs": 13343,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "now,",
+      "startMs": 13343,
+      "endMs": 13903,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "you",
+      "startMs": 13903,
+      "endMs": 14043,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "are",
+      "startMs": 14043,
+      "endMs": 14143,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "floating",
+      "startMs": 14143,
+      "endMs": 14383,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "in",
+      "startMs": 14383,
+      "endMs": 14663,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "the",
+      "startMs": 14663,
+      "endMs": 14763,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "dark,",
+      "startMs": 14763,
+      "endMs": 15243,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "startMs": 15423,
+      "endMs": 15423,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "few",
+      "startMs": 15423,
+      "endMs": 15543,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "hours",
+      "startMs": 15543,
+      "endMs": 15803,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "away",
+      "startMs": 15803,
+      "endMs": 16083,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "from",
+      "startMs": 16083,
+      "endMs": 16403,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "Jupiter.",
+      "startMs": 16403,
+      "endMs": 17583,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "Your",
+      "startMs": 17643,
+      "endMs": 17703,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "ship",
+      "startMs": 17703,
+      "endMs": 17963,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "is",
+      "startMs": 17963,
+      "endMs": 18163,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "made",
+      "startMs": 18163,
+      "endMs": 18363,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "of",
+      "startMs": 18363,
+      "endMs": 18503,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "something",
+      "startMs": 18503,
+      "endMs": 18943,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "that",
+      "startMs": 18943,
+      "endMs": 19203,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "cannot",
+      "startMs": 19203,
+      "endMs": 19463,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "melt,",
+      "startMs": 19463,
+      "endMs": 20223,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "break",
+      "startMs": 20563,
+      "endMs": 20803,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "or",
+      "startMs": 20803,
+      "endMs": 21043,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "be",
+      "startMs": 21043,
+      "endMs": 21183,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "crushed.",
+      "startMs": 21183,
+      "endMs": 22223,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "It's",
+      "startMs": 22263,
+      "endMs": 22403,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "the",
+      "startMs": 22403,
+      "endMs": 22503,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "only",
+      "startMs": 22503,
+      "endMs": 22663,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "way",
+      "startMs": 22663,
+      "endMs": 22983,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "anyone",
+      "startMs": 22983,
+      "endMs": 23343,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "could",
+      "startMs": 23343,
+      "endMs": 23663,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "make",
+      "startMs": 23663,
+      "endMs": 23863,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "this",
+      "startMs": 23863,
+      "endMs": 24123,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "trip.",
+      "startMs": 24123,
+      "endMs": 24583,
+      "lineId": "l03",
+      "emphasis": false
+    },
+    {
+      "text": "From",
+      "startMs": 25474,
+      "endMs": 25574,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "here,",
+      "startMs": 25574,
+      "endMs": 25834,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "Jupiter",
+      "startMs": 25834,
+      "endMs": 26134,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "doesn't",
+      "startMs": 26134,
+      "endMs": 26574,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "look",
+      "startMs": 26574,
+      "endMs": 26714,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "like",
+      "startMs": 26714,
+      "endMs": 26834,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "startMs": 26834,
+      "endMs": 26954,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "planet",
+      "startMs": 26954,
+      "endMs": 27134,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "anymore.",
+      "startMs": 27134,
+      "endMs": 28134,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "It",
+      "startMs": 28294,
+      "endMs": 28354,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "looks",
+      "startMs": 28354,
+      "endMs": 28554,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "like",
+      "startMs": 28554,
+      "endMs": 28754,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "startMs": 28754,
+      "endMs": 28874,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "wall.",
+      "startMs": 28874,
+      "endMs": 30894,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "Orange",
+      "startMs": 31794,
+      "endMs": 32034,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "and",
+      "startMs": 32034,
+      "endMs": 32174,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "white",
+      "startMs": 32174,
+      "endMs": 32374,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "storms",
+      "startMs": 32374,
+      "endMs": 32714,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "stretch",
+      "startMs": 32714,
+      "endMs": 33154,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "from",
+      "startMs": 33154,
+      "endMs": 33434,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "one",
+      "startMs": 33434,
+      "endMs": 33634,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "side",
+      "startMs": 33634,
+      "endMs": 33994,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "of",
+      "startMs": 34074,
+      "endMs": 34154,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "your",
+      "startMs": 34154,
+      "endMs": 34234,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "window",
+      "startMs": 34234,
+      "endMs": 34514,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "to",
+      "startMs": 34514,
+      "endMs": 34774,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "the",
+      "startMs": 34774,
+      "endMs": 34894,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "other,",
+      "startMs": 34894,
+      "endMs": 35474,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "and",
+      "startMs": 35474,
+      "endMs": 35614,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "they're",
+      "startMs": 35614,
+      "endMs": 35734,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "still",
+      "startMs": 35734,
+      "endMs": 35934,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "growing.",
+      "startMs": 35934,
+      "endMs": 36534,
+      "lineId": "l04",
+      "emphasis": false
+    },
+    {
+      "text": "It",
+      "startMs": 37426,
+      "endMs": 37506,
+      "lineId": "l05",
+      "emphasis": false
+    },
+    {
+      "text": "is",
+      "startMs": 37506,
+      "endMs": 37566,
+      "lineId": "l05",
+      "emphasis": false
+    },
+    {
+      "text": "huge.",
+      "startMs": 37566,
+      "endMs": 38246,
+      "lineId": "l05",
+      "emphasis": false
+    },
+    {
+      "text": "You",
+      "startMs": 38246,
+      "endMs": 38346,
+      "lineId": "l05",
+      "emphasis": false
+    },
+    {
+      "text": "could",
+      "startMs": 38346,
+      "endMs": 38486,
+      "lineId": "l05",
+      "emphasis": false
+    },
+    {
+      "text": "line",
+      "startMs": 38486,
+      "endMs": 38666,
+      "lineId": "l05",
+      "emphasis": false
+    },
+    {
+      "text": "up",
+      "startMs": 38666,
+      "endMs": 38866,
+      "lineId": "l05",
+      "emphasis": false
+    },
+    {
+      "text": "eleven",
+      "startMs": 38866,
+      "endMs": 39326,
+      "lineId": "l05",
+      "emphasis": false
+    },
+    {
+      "text": "Earths",
+      "startMs": 39326,
+      "endMs": 39926,
+      "lineId": "l05",
+      "emphasis": false
+    },
+    {
+      "text": "across",
+      "startMs": 39926,
+      "endMs": 40166,
+      "lineId": "l05",
+      "emphasis": false
+    },
+    {
+      "text": "it.",
+      "startMs": 40166,
+      "endMs": 40666,
+      "lineId": "l05",
+      "emphasis": false
+    }
+  ]
+}

@@ -81,15 +81,13 @@ It lists every tool with a tick or a cross. If anything shows a cross, ask Claud
 
 ---
 
-## 8. Copy across what is not in GitHub
+## 8. What came with the clone, and what to do with it
 
-Some things live only on the Windows laptop. Copy them with a USB stick, an external drive, or a cloud folder.
-
-1. **Finished videos and recorded voices.** Copy the `runs` folder from the Windows laptop (`F:\Video Studio\runs`) over the `runs` folder in `~/Video-Studio`. You need this to carry on with a video you started (Jupiter, for example). Without it, the voices would have to be recorded again and would sound slightly different.
+1. **The Jupiter video's voices.** The recorded voices for parts 1 to 5 are already in the project (they came with the clone). The finished videos are not: ask Claude to build parts 1 to 5 again from those voices (`--time --sound --video`, never `--voice`, which would record a different take). Nothing has to be redone by hand.
 2. **Claude's memory of how you work:** your rules, your picks and the decisions so far.
    - A copy is in the project itself, in the `claude-memory` folder, so it came with the clone.
    - On the Mac, open Claude Code in `~/Video-Studio` once and ask it: "copy claude-memory into your memory folder for this project". It knows where that is (a folder inside `~/.claude/projects/`, named after where the project is).
-   - The notes keep growing on the Windows laptop. Before switching, ask Claude there to copy the newest ones into `claude-memory` and push again.
+   - These are the notes as they were on 2026-11-30, when the studio moved to the Mac.
 
 ---
 

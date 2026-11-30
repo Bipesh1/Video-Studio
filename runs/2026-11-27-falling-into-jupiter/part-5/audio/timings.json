@@ -1,0 +1,949 @@
+{
+  "version": 1,
+  "audioFile": "voice.wav",
+  "sampleRate": 24000,
+  "durationMs": 48962,
+  "timingSource": "heard",
+  "loudnessLufs": -17.16,
+  "lines": [
+    {
+      "id": "l25",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "Something hits your window. Then again. Hailstones, as big as a softball, made of slush: water and ammonia mixed together. Scientists call them mushballs.",
+      "startMs": 300,
+      "endMs": 9934
+    },
+    {
+      "id": "l26",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "They're falling with you. Down, into the dark.",
+      "startMs": 10805,
+      "endMs": 13419
+    },
+    {
+      "id": "l27",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "One hour later, the light from above is almost gone.",
+      "startMs": 14625,
+      "endMs": 17086
+    },
+    {
+      "id": "l28",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "The air outside is thick now, and it's getting hot. It's pressing on your ship twenty times harder than the air on Earth presses on you.",
+      "startMs": 17957,
+      "endMs": 24968
+    },
+    {
+      "id": "l29",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "No machine has ever sent us a message from deeper than this.",
+      "startMs": 25839,
+      "endMs": 28870
+    },
+    {
+      "id": "l30",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "In 1995, a small robot spacecraft called Galileo fell through these same clouds. It hung on a parachute, sending messages home for about an hour. Right about here, at this depth and this heat, its radio went silent. Then it melted, and then it turned into gas.",
+      "startMs": 29741,
+      "endMs": 47191
+    }
+  ],
+  "words": [
+    {
+      "text": "Something",
+      "startMs": 300,
+      "endMs": 620,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "hits",
+      "startMs": 620,
+      "endMs": 820,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "your",
+      "startMs": 820,
+      "endMs": 1000,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "window.",
+      "startMs": 1000,
+      "endMs": 1920,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "Then",
+      "startMs": 2080,
+      "endMs": 2080,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "again.",
+      "startMs": 2080,
+      "endMs": 2900,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "Hailstones,",
+      "startMs": 2900,
+      "endMs": 3740,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "as",
+      "startMs": 3740,
+      "endMs": 3860,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "big",
+      "startMs": 3860,
+      "endMs": 4060,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "as",
+      "startMs": 4060,
+      "endMs": 4200,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "startMs": 4200,
+      "endMs": 4280,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "softball,",
+      "startMs": 4280,
+      "endMs": 5100,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "made",
+      "startMs": 5300,
+      "endMs": 5300,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "of",
+      "startMs": 5300,
+      "endMs": 5400,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "slush:",
+      "startMs": 5400,
+      "endMs": 6080,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "water",
+      "startMs": 6080,
+      "endMs": 6560,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "and",
+      "startMs": 6560,
+      "endMs": 6660,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "ammonia",
+      "startMs": 6660,
+      "endMs": 6920,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "mixed",
+      "startMs": 6920,
+      "endMs": 7340,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "together.",
+      "startMs": 7340,
+      "endMs": 8220,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "Scientists",
+      "startMs": 8620,
+      "endMs": 8620,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "call",
+      "startMs": 8620,
+      "endMs": 8940,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "them",
+      "startMs": 8940,
+      "endMs": 9120,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "mushballs.",
+      "startMs": 9120,
+      "endMs": 9920,
+      "lineId": "l25",
+      "emphasis": false
+    },
+    {
+      "text": "They're",
+      "startMs": 10805,
+      "endMs": 10865,
+      "lineId": "l26",
+      "emphasis": false
+    },
+    {
+      "text": "falling",
+      "startMs": 10865,
+      "endMs": 11205,
+      "lineId": "l26",
+      "emphasis": false
+    },
+    {
+      "text": "with",
+      "startMs": 11205,
+      "endMs": 11485,
+      "lineId": "l26",
+      "emphasis": false
+    },
+    {
+      "text": "you.",
+      "startMs": 11485,
+      "endMs": 12045,
+      "lineId": "l26",
+      "emphasis": false
+    },
+    {
+      "text": "Down,",
+      "startMs": 12045,
+      "endMs": 12285,
+      "lineId": "l26",
+      "emphasis": false
+    },
+    {
+      "text": "into",
+      "startMs": 12285,
+      "endMs": 12825,
+      "lineId": "l26",
+      "emphasis": false
+    },
+    {
+      "text": "the",
+      "startMs": 12825,
+      "endMs": 12945,
+      "lineId": "l26",
+      "emphasis": false
+    },
+    {
+      "text": "dark.",
+      "startMs": 12945,
+      "endMs": 13405,
+      "lineId": "l26",
+      "emphasis": false
+    },
+    {
+      "text": "One",
+      "startMs": 14625,
+      "endMs": 14725,
+      "lineId": "l27",
+      "emphasis": false
+    },
+    {
+      "text": "hour",
+      "startMs": 14725,
+      "endMs": 14905,
+      "lineId": "l27",
+      "emphasis": false
+    },
+    {
+      "text": "later,",
+      "startMs": 14905,
+      "endMs": 15465,
+      "lineId": "l27",
+      "emphasis": false
+    },
+    {
+      "text": "the",
+      "startMs": 15465,
+      "endMs": 15585,
+      "lineId": "l27",
+      "emphasis": false
+    },
+    {
+      "text": "light",
+      "startMs": 15585,
+      "endMs": 15725,
+      "lineId": "l27",
+      "emphasis": false
+    },
+    {
+      "text": "from",
+      "startMs": 15725,
+      "endMs": 15865,
+      "lineId": "l27",
+      "emphasis": false
+    },
+    {
+      "text": "above",
+      "startMs": 15865,
+      "endMs": 16165,
+      "lineId": "l27",
+      "emphasis": false
+    },
+    {
+      "text": "is",
+      "startMs": 16165,
+      "endMs": 16345,
+      "lineId": "l27",
+      "emphasis": false
+    },
+    {
+      "text": "almost",
+      "startMs": 16345,
+      "endMs": 16545,
+      "lineId": "l27",
+      "emphasis": false
+    },
+    {
+      "text": "gone.",
+      "startMs": 16545,
+      "endMs": 17065,
+      "lineId": "l27",
+      "emphasis": false
+    },
+    {
+      "text": "The",
+      "startMs": 17957,
+      "endMs": 18037,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "air",
+      "startMs": 18037,
+      "endMs": 18197,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "outside",
+      "startMs": 18197,
+      "endMs": 18397,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "is",
+      "startMs": 18397,
+      "endMs": 18797,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "thick",
+      "startMs": 18797,
+      "endMs": 18997,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "now,",
+      "startMs": 18997,
+      "endMs": 19537,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "and",
+      "startMs": 19537,
+      "endMs": 19657,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "it's",
+      "startMs": 19657,
+      "endMs": 19817,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "getting",
+      "startMs": 19817,
+      "endMs": 19957,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "hot.",
+      "startMs": 19957,
+      "endMs": 20757,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "It's",
+      "startMs": 20877,
+      "endMs": 20937,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "pressing",
+      "startMs": 20937,
+      "endMs": 21157,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "on",
+      "startMs": 21157,
+      "endMs": 21477,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "your",
+      "startMs": 21477,
+      "endMs": 21597,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "ship",
+      "startMs": 21597,
+      "endMs": 21837,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "twenty",
+      "startMs": 21837,
+      "endMs": 22177,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "times",
+      "startMs": 22177,
+      "endMs": 22617,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "harder",
+      "startMs": 22617,
+      "endMs": 22897,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "than",
+      "startMs": 22997,
+      "endMs": 23157,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "the",
+      "startMs": 23157,
+      "endMs": 23297,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "air",
+      "startMs": 23297,
+      "endMs": 23457,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "on",
+      "startMs": 23457,
+      "endMs": 23657,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "Earth",
+      "startMs": 23657,
+      "endMs": 23837,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "presses",
+      "startMs": 23837,
+      "endMs": 24237,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "on",
+      "startMs": 24237,
+      "endMs": 24537,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "you.",
+      "startMs": 24537,
+      "endMs": 24957,
+      "lineId": "l28",
+      "emphasis": false
+    },
+    {
+      "text": "No",
+      "startMs": 25839,
+      "endMs": 25939,
+      "lineId": "l29",
+      "emphasis": false
+    },
+    {
+      "text": "machine",
+      "startMs": 25939,
+      "endMs": 26199,
+      "lineId": "l29",
+      "emphasis": false
+    },
+    {
+      "text": "has",
+      "startMs": 26199,
+      "endMs": 26519,
+      "lineId": "l29",
+      "emphasis": false
+    },
+    {
+      "text": "ever",
+      "startMs": 26519,
+      "endMs": 26759,
+      "lineId": "l29",
+      "emphasis": false
+    },
+    {
+      "text": "sent",
+      "startMs": 26759,
+      "endMs": 26979,
+      "lineId": "l29",
+      "emphasis": false
+    },
+    {
+      "text": "us",
+      "startMs": 26979,
+      "endMs": 27159,
+      "lineId": "l29",
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "startMs": 27159,
+      "endMs": 27259,
+      "lineId": "l29",
+      "emphasis": false
+    },
+    {
+      "text": "message",
+      "startMs": 27259,
+      "endMs": 27539,
+      "lineId": "l29",
+      "emphasis": false
+    },
+    {
+      "text": "from",
+      "startMs": 27539,
+      "endMs": 27839,
+      "lineId": "l29",
+      "emphasis": false
+    },
+    {
+      "text": "deeper",
+      "startMs": 27839,
+      "endMs": 28059,
+      "lineId": "l29",
+      "emphasis": false
+    },
+    {
+      "text": "than",
+      "startMs": 28059,
+      "endMs": 28379,
+      "lineId": "l29",
+      "emphasis": false
+    },
+    {
+      "text": "this.",
+      "startMs": 28379,
+      "endMs": 28859,
+      "lineId": "l29",
+      "emphasis": false
+    },
+    {
+      "text": "In",
+      "startMs": 29741,
+      "endMs": 29821,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "1995,",
+      "startMs": 29821,
+      "endMs": 29995,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "startMs": 29995,
+      "endMs": 30168,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "small",
+      "startMs": 30168,
+      "endMs": 30921,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "robot",
+      "startMs": 30921,
+      "endMs": 31141,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "spacecraft",
+      "startMs": 31141,
+      "endMs": 32021,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "called",
+      "startMs": 32021,
+      "endMs": 32641,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "Galileo",
+      "startMs": 32641,
+      "endMs": 32981,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "fell",
+      "startMs": 32981,
+      "endMs": 33661,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "through",
+      "startMs": 33661,
+      "endMs": 33961,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "these",
+      "startMs": 33961,
+      "endMs": 34181,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "same",
+      "startMs": 34181,
+      "endMs": 34421,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "clouds.",
+      "startMs": 34421,
+      "endMs": 35621,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "It",
+      "startMs": 35741,
+      "endMs": 35741,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "hung",
+      "startMs": 35741,
+      "endMs": 35881,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "on",
+      "startMs": 35881,
+      "endMs": 36061,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "startMs": 36061,
+      "endMs": 36141,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "parachute,",
+      "startMs": 36141,
+      "endMs": 36481,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "sending",
+      "startMs": 36481,
+      "endMs": 37141,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "messages",
+      "startMs": 37141,
+      "endMs": 37501,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "home",
+      "startMs": 37501,
+      "endMs": 37901,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "for",
+      "startMs": 37901,
+      "endMs": 38261,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "about",
+      "startMs": 38261,
+      "endMs": 38481,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "an",
+      "startMs": 38481,
+      "endMs": 38681,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "hour.",
+      "startMs": 38681,
+      "endMs": 39641,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "Right",
+      "startMs": 39901,
+      "endMs": 40061,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "about",
+      "startMs": 40061,
+      "endMs": 40321,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "here,",
+      "startMs": 40321,
+      "endMs": 40921,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "at",
+      "startMs": 40921,
+      "endMs": 41041,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "this",
+      "startMs": 41041,
+      "endMs": 41181,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "depth",
+      "startMs": 41181,
+      "endMs": 41501,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "and",
+      "startMs": 41501,
+      "endMs": 41821,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "this",
+      "startMs": 41821,
+      "endMs": 41961,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "heat,",
+      "startMs": 41961,
+      "endMs": 42621,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "its",
+      "startMs": 42621,
+      "endMs": 42781,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "radio",
+      "startMs": 42781,
+      "endMs": 43121,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "went",
+      "startMs": 43121,
+      "endMs": 43421,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "silent.",
+      "startMs": 43421,
+      "endMs": 44661,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "Then",
+      "startMs": 44801,
+      "endMs": 44801,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "it",
+      "startMs": 44801,
+      "endMs": 44901,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "melted,",
+      "startMs": 44901,
+      "endMs": 45841,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "and",
+      "startMs": 45841,
+      "endMs": 45941,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "then",
+      "startMs": 45941,
+      "endMs": 46021,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "it",
+      "startMs": 46021,
+      "endMs": 46101,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "turned",
+      "startMs": 46101,
+      "endMs": 46321,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "into",
+      "startMs": 46321,
+      "endMs": 46481,
+      "lineId": "l30",
+      "emphasis": false
+    },
+    {
+      "text": "gas.",
+      "startMs": 46481,
+      "endMs": 47161,
+      "lineId": "l30",
+      "emphasis": false
+    }
+  ]
+}

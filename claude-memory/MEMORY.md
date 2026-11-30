@@ -56,7 +56,7 @@
 - [Direct the video first](feedback-direct-the-video-first.md) — theme from the story's emotion inside the fixed palette (mood, light, camera, menace, arc); treatment.md shown before drawing
 - [No stray edges](feedback-no-stray-edges.md) — a background layer ending in a straight line looks like a stray shadow; fade it; check frames between captions
 - [Plague Short felt random](feedback-plague-felt-random.md) — 2026-11-25: story and animation nowhere near Kurzgesagt, "so random"; settle the change with him before building more
-- [Studio runs on a Mac](project-runs-on-mac.md) — works on his brother's Mac; ordered MacBook Pro M6 16 GB 1 TB (2026-11-27); ANGLE rendering is now the default (2x faster)
+- [Studio runs on a Mac](project-runs-on-mac.md) — from 2026-11-30 he works on the Mac; everything pushed to GitHub with SETUP.md, these notes and the Jupiter voices; first job there: the port (SETUP.md section 9), rebuild Jupiter 1-5 from the voices, never re-voice
 - [Long videos are topic journeys](feedback-long-videos-are-topic-journeys.md) — Rule Zero 8-10 min wide videos: immersive deep dive on one topic like Kurzgesagt's long videos, not the Shorts' hidden-rule formula
 - [Jupiter part 1 bland and silent](feedback-jupiter-part1-bland-silent.md) — 2026-11-28: planet and rocket too big, only two things, storms and rain unclear; effects were 37 dB under the voice: measure sound before showing
 - [Sound of each thing](feedback-sound-of-each-thing.md) — long videos: every visible thing makes its own sound, several scene sounds, music very small, a subtle bed only where nothing sounds; the music itself must sound different at each event (no same low note throughout); decide it myself

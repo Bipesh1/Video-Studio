@@ -1,0 +1,823 @@
+{
+  "version": 1,
+  "audioFile": "voice.wav",
+  "sampleRate": 24000,
+  "durationMs": 40560,
+  "timingSource": "estimated",
+  "loudnessLufs": -17.2,
+  "lines": [
+    {
+      "id": "l06",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "Down there, there's no rock. No ocean you could stand on. Just clouds, and under the clouds, more clouds.",
+      "startMs": 300,
+      "endMs": 7219
+    },
+    {
+      "id": "l07",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "Your ship's alarms start, one after another. The space around you is full of invisible radiation, strong enough to break most machines.",
+      "startMs": 8090,
+      "endMs": 15846
+    },
+    {
+      "id": "l08",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "Then your ship starts to drift toward it. Slowly at first, as if the planet has noticed you.",
+      "startMs": 16717,
+      "endMs": 21568
+    },
+    {
+      "id": "l09",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "You switch off the engines. From this second on, nothing can stop what happens next.",
+      "startMs": 22439,
+      "endMs": 26577
+    },
+    {
+      "id": "l10",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "You are going to fall into Jupiter. And you are going to keep falling for a very long time.",
+      "startMs": 27448,
+      "endMs": 31892
+    },
+    {
+      "id": "l11",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "For a while, it's almost peaceful. You're just falling, faster and faster, as Jupiter pulls harder.",
+      "startMs": 32763,
+      "endMs": 38789
+    }
+  ],
+  "words": [
+    {
+      "text": "Down",
+      "startMs": 300,
+      "endMs": 440,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "there,",
+      "startMs": 440,
+      "endMs": 1040,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "there's",
+      "startMs": 1040,
+      "endMs": 1280,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "no",
+      "startMs": 1280,
+      "endMs": 1440,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "rock.",
+      "startMs": 1440,
+      "endMs": 2340,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "No",
+      "startMs": 2420,
+      "endMs": 2540,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "ocean",
+      "startMs": 2540,
+      "endMs": 2960,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "you",
+      "startMs": 2960,
+      "endMs": 3180,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "could",
+      "startMs": 3180,
+      "endMs": 3300,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "stand",
+      "startMs": 3300,
+      "endMs": 3560,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "on.",
+      "startMs": 3560,
+      "endMs": 4400,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "Just",
+      "startMs": 4400,
+      "endMs": 4560,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "clouds,",
+      "startMs": 4560,
+      "endMs": 5380,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "and",
+      "startMs": 5380,
+      "endMs": 5480,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "under",
+      "startMs": 5480,
+      "endMs": 5580,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "the",
+      "startMs": 5580,
+      "endMs": 5760,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "clouds,",
+      "startMs": 5760,
+      "endMs": 6220,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "more",
+      "startMs": 6220,
+      "endMs": 6520,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "clouds.",
+      "startMs": 6520,
+      "endMs": 7200,
+      "lineId": "l06",
+      "emphasis": false
+    },
+    {
+      "text": "Your",
+      "startMs": 8090,
+      "endMs": 8170,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "ship's",
+      "startMs": 8170,
+      "endMs": 8510,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "alarms",
+      "startMs": 8510,
+      "endMs": 8730,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "start,",
+      "startMs": 8730,
+      "endMs": 9190,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "one",
+      "startMs": 9190,
+      "endMs": 9590,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "after",
+      "startMs": 9590,
+      "endMs": 9890,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "another.",
+      "startMs": 9890,
+      "endMs": 10750,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "The",
+      "startMs": 10850,
+      "endMs": 10870,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "space",
+      "startMs": 10870,
+      "endMs": 11070,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "around",
+      "startMs": 11070,
+      "endMs": 11430,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "you",
+      "startMs": 11430,
+      "endMs": 11690,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "is",
+      "startMs": 11690,
+      "endMs": 11890,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "full",
+      "startMs": 11890,
+      "endMs": 12150,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "of",
+      "startMs": 12150,
+      "endMs": 12390,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "invisible",
+      "startMs": 12390,
+      "endMs": 12670,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "radiation,",
+      "startMs": 12670,
+      "endMs": 13270,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "strong",
+      "startMs": 13610,
+      "endMs": 13870,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "enough",
+      "startMs": 13870,
+      "endMs": 14130,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "to",
+      "startMs": 14130,
+      "endMs": 14410,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "break",
+      "startMs": 14410,
+      "endMs": 14610,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "most",
+      "startMs": 14610,
+      "endMs": 14930,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "machines.",
+      "startMs": 14930,
+      "endMs": 15830,
+      "lineId": "l07",
+      "emphasis": false
+    },
+    {
+      "text": "Then",
+      "startMs": 16717,
+      "endMs": 16817,
+      "lineId": "l08",
+      "emphasis": false
+    },
+    {
+      "text": "your",
+      "startMs": 16817,
+      "endMs": 16937,
+      "lineId": "l08",
+      "emphasis": false
+    },
+    {
+      "text": "ship",
+      "startMs": 16937,
+      "endMs": 17197,
+      "lineId": "l08",
+      "emphasis": false
+    },
+    {
+      "text": "starts",
+      "startMs": 17197,
+      "endMs": 17437,
+      "lineId": "l08",
+      "emphasis": false
+    },
+    {
+      "text": "to",
+      "startMs": 17437,
+      "endMs": 17697,
+      "lineId": "l08",
+      "emphasis": false
+    },
+    {
+      "text": "drift",
+      "startMs": 17697,
+      "endMs": 17817,
+      "lineId": "l08",
+      "emphasis": false
+    },
+    {
+      "text": "toward",
+      "startMs": 17817,
+      "endMs": 18157,
+      "lineId": "l08",
+      "emphasis": false
+    },
+    {
+      "text": "it.",
+      "startMs": 18157,
+      "endMs": 18797,
+      "lineId": "l08",
+      "emphasis": false
+    },
+    {
+      "text": "Slowly",
+      "startMs": 18797,
+      "endMs": 19177,
+      "lineId": "l08",
+      "emphasis": false
+    },
+    {
+      "text": "at",
+      "startMs": 19177,
+      "endMs": 19437,
+      "lineId": "l08",
+      "emphasis": false
+    },
+    {
+      "text": "first,",
+      "startMs": 19437,
+      "endMs": 20017,
+      "lineId": "l08",
+      "emphasis": false
+    },
+    {
+      "text": "as",
+      "startMs": 20017,
+      "endMs": 20117,
+      "lineId": "l08",
+      "emphasis": false
+    },
+    {
+      "text": "if",
+      "startMs": 20117,
+      "endMs": 20257,
+      "lineId": "l08",
+      "emphasis": false
+    },
+    {
+      "text": "the",
+      "startMs": 20257,
+      "endMs": 20377,
+      "lineId": "l08",
+      "emphasis": false
+    },
+    {
+      "text": "planet",
+      "startMs": 20377,
+      "endMs": 20637,
+      "lineId": "l08",
+      "emphasis": false
+    },
+    {
+      "text": "has",
+      "startMs": 20637,
+      "endMs": 20837,
+      "lineId": "l08",
+      "emphasis": false
+    },
+    {
+      "text": "noticed",
+      "startMs": 20837,
+      "endMs": 21137,
+      "lineId": "l08",
+      "emphasis": false
+    },
+    {
+      "text": "you.",
+      "startMs": 21137,
+      "endMs": 21557,
+      "lineId": "l08",
+      "emphasis": false
+    },
+    {
+      "text": "You",
+      "startMs": 22449,
+      "endMs": 22641,
+      "lineId": "l09",
+      "emphasis": false
+    },
+    {
+      "text": "switch",
+      "startMs": 22641,
+      "endMs": 22976,
+      "lineId": "l09",
+      "emphasis": false
+    },
+    {
+      "text": "off",
+      "startMs": 22976,
+      "endMs": 23168,
+      "lineId": "l09",
+      "emphasis": false
+    },
+    {
+      "text": "the",
+      "startMs": 23168,
+      "endMs": 23359,
+      "lineId": "l09",
+      "emphasis": false
+    },
+    {
+      "text": "engines.",
+      "startMs": 23359,
+      "endMs": 23790,
+      "lineId": "l09",
+      "emphasis": false
+    },
+    {
+      "text": "From",
+      "startMs": 23790,
+      "endMs": 24030,
+      "lineId": "l09",
+      "emphasis": false
+    },
+    {
+      "text": "this",
+      "startMs": 24030,
+      "endMs": 24269,
+      "lineId": "l09",
+      "emphasis": false
+    },
+    {
+      "text": "second",
+      "startMs": 24269,
+      "endMs": 24604,
+      "lineId": "l09",
+      "emphasis": false
+    },
+    {
+      "text": "on,",
+      "startMs": 24604,
+      "endMs": 24796,
+      "lineId": "l09",
+      "emphasis": false
+    },
+    {
+      "text": "nothing",
+      "startMs": 24796,
+      "endMs": 25179,
+      "lineId": "l09",
+      "emphasis": false
+    },
+    {
+      "text": "can",
+      "startMs": 25179,
+      "endMs": 25370,
+      "lineId": "l09",
+      "emphasis": false
+    },
+    {
+      "text": "stop",
+      "startMs": 25370,
+      "endMs": 25610,
+      "lineId": "l09",
+      "emphasis": false
+    },
+    {
+      "text": "what",
+      "startMs": 25610,
+      "endMs": 25849,
+      "lineId": "l09",
+      "emphasis": false
+    },
+    {
+      "text": "happens",
+      "startMs": 25849,
+      "endMs": 26232,
+      "lineId": "l09",
+      "emphasis": false
+    },
+    {
+      "text": "next.",
+      "startMs": 26232,
+      "endMs": 26519,
+      "lineId": "l09",
+      "emphasis": false
+    },
+    {
+      "text": "You",
+      "startMs": 27448,
+      "endMs": 27528,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "are",
+      "startMs": 27528,
+      "endMs": 27668,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "going",
+      "startMs": 27668,
+      "endMs": 27868,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "to",
+      "startMs": 27868,
+      "endMs": 27988,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "fall",
+      "startMs": 27988,
+      "endMs": 28228,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "into",
+      "startMs": 28228,
+      "endMs": 28468,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "Jupiter.",
+      "startMs": 28468,
+      "endMs": 29248,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "And",
+      "startMs": 29348,
+      "endMs": 29448,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "you",
+      "startMs": 29448,
+      "endMs": 29548,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "are",
+      "startMs": 29548,
+      "endMs": 29648,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "going",
+      "startMs": 29648,
+      "endMs": 29788,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "to",
+      "startMs": 29788,
+      "endMs": 29908,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "keep",
+      "startMs": 29908,
+      "endMs": 30088,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "falling",
+      "startMs": 30088,
+      "endMs": 30488,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "for",
+      "startMs": 30488,
+      "endMs": 30708,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "startMs": 30708,
+      "endMs": 30808,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "very",
+      "startMs": 30808,
+      "endMs": 31068,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "long",
+      "startMs": 31068,
+      "endMs": 31308,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "time.",
+      "startMs": 31308,
+      "endMs": 31868,
+      "lineId": "l10",
+      "emphasis": false
+    },
+    {
+      "text": "For",
+      "startMs": 32763,
+      "endMs": 32823,
+      "lineId": "l11",
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "startMs": 32823,
+      "endMs": 32943,
+      "lineId": "l11",
+      "emphasis": false
+    },
+    {
+      "text": "while,",
+      "startMs": 32943,
+      "endMs": 33203,
+      "lineId": "l11",
+      "emphasis": false
+    },
+    {
+      "text": "it's",
+      "startMs": 33203,
+      "endMs": 33443,
+      "lineId": "l11",
+      "emphasis": false
+    },
+    {
+      "text": "almost",
+      "startMs": 33443,
+      "endMs": 33543,
+      "lineId": "l11",
+      "emphasis": false
+    },
+    {
+      "text": "peaceful.",
+      "startMs": 33543,
+      "endMs": 34743,
+      "lineId": "l11",
+      "emphasis": false
+    },
+    {
+      "text": "You're",
+      "startMs": 34763,
+      "endMs": 34883,
+      "lineId": "l11",
+      "emphasis": false
+    },
+    {
+      "text": "just",
+      "startMs": 34883,
+      "endMs": 35043,
+      "lineId": "l11",
+      "emphasis": false
+    },
+    {
+      "text": "falling,",
+      "startMs": 35043,
+      "endMs": 35343,
+      "lineId": "l11",
+      "emphasis": false
+    },
+    {
+      "text": "faster",
+      "startMs": 35343,
+      "endMs": 36023,
+      "lineId": "l11",
+      "emphasis": false
+    },
+    {
+      "text": "and",
+      "startMs": 36023,
+      "endMs": 36483,
+      "lineId": "l11",
+      "emphasis": false
+    },
+    {
+      "text": "faster,",
+      "startMs": 36483,
+      "endMs": 36823,
+      "lineId": "l11",
+      "emphasis": false
+    },
+    {
+      "text": "as",
+      "startMs": 37503,
+      "endMs": 37583,
+      "lineId": "l11",
+      "emphasis": false
+    },
+    {
+      "text": "Jupiter",
+      "startMs": 37583,
+      "endMs": 37823,
+      "lineId": "l11",
+      "emphasis": false
+    },
+    {
+      "text": "pulls",
+      "startMs": 37823,
+      "endMs": 38203,
+      "lineId": "l11",
+      "emphasis": false
+    },
+    {
+      "text": "harder.",
+      "startMs": 38203,
+      "endMs": 38763,
+      "lineId": "l11",
+      "emphasis": false
+    }
+  ]
+}

@@ -1,0 +1,894 @@
+{
+  "version": 1,
+  "audioFile": "voice.wav",
+  "sampleRate": 24000,
+  "durationMs": 44206,
+  "timingSource": "estimated",
+  "loudnessLufs": -17.19,
+  "lines": [
+    {
+      "id": "l12",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "The stripes below you are moving. They're winds, racing around the planet, some of them faster than the strongest hurricane on Earth.",
+      "startMs": 300,
+      "endMs": 6944
+    },
+    {
+      "id": "l13",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "Then you see it, off to one side. A huge red eye in the clouds. The Great Red Spot. It's a storm wider than the whole Earth, and people have watched it spinning for about two hundred years.",
+      "startMs": 7815,
+      "endMs": 19672
+    },
+    {
+      "id": "l14",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "It's getting closer. Bigger.",
+      "startMs": 20542,
+      "endMs": 22278
+    },
+    {
+      "id": "l15",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "By the time you reach the top of Jupiter's sky, you're moving at about sixty kilometres every second.",
+      "startMs": 23484,
+      "endMs": 28665
+    },
+    {
+      "id": "l16",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "One second later, the air in front of you bursts into fire.",
+      "startMs": 29536,
+      "endMs": 32553
+    },
+    {
+      "id": "l17",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "Your window glows white. The whole ship shakes. Outside, it's hotter than the surface of the Sun.",
+      "startMs": 33424,
+      "endMs": 38496
+    },
+    {
+      "id": "l18",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "text": "And then, just as suddenly, it's over.",
+      "startMs": 39367,
+      "endMs": 42100
+    }
+  ],
+  "words": [
+    {
+      "text": "The",
+      "startMs": 300,
+      "endMs": 360,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "stripes",
+      "startMs": 360,
+      "endMs": 500,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "below",
+      "startMs": 500,
+      "endMs": 920,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "you",
+      "startMs": 920,
+      "endMs": 1160,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "are",
+      "startMs": 1160,
+      "endMs": 1280,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "moving.",
+      "startMs": 1280,
+      "endMs": 2020,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "They're",
+      "startMs": 2140,
+      "endMs": 2200,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "winds,",
+      "startMs": 2200,
+      "endMs": 2380,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "racing",
+      "startMs": 2380,
+      "endMs": 3000,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "around",
+      "startMs": 3000,
+      "endMs": 3360,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "the",
+      "startMs": 3360,
+      "endMs": 3500,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "planet,",
+      "startMs": 3500,
+      "endMs": 4300,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "some",
+      "startMs": 4360,
+      "endMs": 4520,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "of",
+      "startMs": 4520,
+      "endMs": 4640,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "them",
+      "startMs": 4640,
+      "endMs": 4760,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "faster",
+      "startMs": 4760,
+      "endMs": 5020,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "than",
+      "startMs": 5020,
+      "endMs": 5380,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "the",
+      "startMs": 5380,
+      "endMs": 5480,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "strongest",
+      "startMs": 5480,
+      "endMs": 5840,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "hurricane",
+      "startMs": 5840,
+      "endMs": 6280,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "on",
+      "startMs": 6280,
+      "endMs": 6620,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "Earth.",
+      "startMs": 6620,
+      "endMs": 6920,
+      "lineId": "l12",
+      "emphasis": false
+    },
+    {
+      "text": "Then",
+      "startMs": 7815,
+      "endMs": 7935,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "you",
+      "startMs": 7935,
+      "endMs": 8094,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "see",
+      "startMs": 8094,
+      "endMs": 8314,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "it,",
+      "startMs": 8314,
+      "endMs": 8654,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "off",
+      "startMs": 8654,
+      "endMs": 8834,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "to",
+      "startMs": 8834,
+      "endMs": 8994,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "one",
+      "startMs": 8994,
+      "endMs": 9135,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "side.",
+      "startMs": 9135,
+      "endMs": 9875,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "A",
+      "startMs": 9974,
+      "endMs": 9994,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "huge",
+      "startMs": 9994,
+      "endMs": 10254,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "red",
+      "startMs": 10254,
+      "endMs": 10515,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "eye",
+      "startMs": 10515,
+      "endMs": 10754,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "in",
+      "startMs": 10754,
+      "endMs": 10914,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "the",
+      "startMs": 10914,
+      "endMs": 10994,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "clouds.",
+      "startMs": 10994,
+      "endMs": 12015,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "The",
+      "startMs": 12035,
+      "endMs": 12135,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "Great",
+      "startMs": 12135,
+      "endMs": 12375,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "Red",
+      "startMs": 12375,
+      "endMs": 12594,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "Spot.",
+      "startMs": 12594,
+      "endMs": 13515,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "It's",
+      "startMs": 13675,
+      "endMs": 13855,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "startMs": 13855,
+      "endMs": 13914,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "storm",
+      "startMs": 13914,
+      "endMs": 14254,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "wider",
+      "startMs": 14254,
+      "endMs": 14974,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "than",
+      "startMs": 14974,
+      "endMs": 15314,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "the",
+      "startMs": 15314,
+      "endMs": 15434,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "whole",
+      "startMs": 15434,
+      "endMs": 15635,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "Earth,",
+      "startMs": 15635,
+      "endMs": 16495,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "and",
+      "startMs": 16594,
+      "endMs": 16675,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "people",
+      "startMs": 16675,
+      "endMs": 16934,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "have",
+      "startMs": 16934,
+      "endMs": 17094,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "watched",
+      "startMs": 17094,
+      "endMs": 17394,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "it",
+      "startMs": 17394,
+      "endMs": 17574,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "spinning",
+      "startMs": 17574,
+      "endMs": 17894,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "for",
+      "startMs": 17894,
+      "endMs": 18175,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "about",
+      "startMs": 18175,
+      "endMs": 18315,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "two",
+      "startMs": 18315,
+      "endMs": 18495,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "hundred",
+      "startMs": 18495,
+      "endMs": 18675,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "years.",
+      "startMs": 18675,
+      "endMs": 19654,
+      "lineId": "l13",
+      "emphasis": false
+    },
+    {
+      "text": "It's",
+      "startMs": 20542,
+      "endMs": 20682,
+      "lineId": "l14",
+      "emphasis": false
+    },
+    {
+      "text": "getting",
+      "startMs": 20682,
+      "endMs": 20782,
+      "lineId": "l14",
+      "emphasis": false
+    },
+    {
+      "text": "closer.",
+      "startMs": 20782,
+      "endMs": 21782,
+      "lineId": "l14",
+      "emphasis": false
+    },
+    {
+      "text": "Bigger.",
+      "startMs": 21782,
+      "endMs": 22262,
+      "lineId": "l14",
+      "emphasis": false
+    },
+    {
+      "text": "By",
+      "startMs": 23484,
+      "endMs": 23635,
+      "lineId": "l15",
+      "emphasis": false
+    },
+    {
+      "text": "the",
+      "startMs": 23635,
+      "endMs": 23837,
+      "lineId": "l15",
+      "emphasis": false
+    },
+    {
+      "text": "time",
+      "startMs": 23837,
+      "endMs": 24089,
+      "lineId": "l15",
+      "emphasis": false
+    },
+    {
+      "text": "you",
+      "startMs": 24089,
+      "endMs": 24290,
+      "lineId": "l15",
+      "emphasis": false
+    },
+    {
+      "text": "reach",
+      "startMs": 24290,
+      "endMs": 24593,
+      "lineId": "l15",
+      "emphasis": false
+    },
+    {
+      "text": "the",
+      "startMs": 24593,
+      "endMs": 24794,
+      "lineId": "l15",
+      "emphasis": false
+    },
+    {
+      "text": "top",
+      "startMs": 24794,
+      "endMs": 24996,
+      "lineId": "l15",
+      "emphasis": false
+    },
+    {
+      "text": "of",
+      "startMs": 24996,
+      "endMs": 25147,
+      "lineId": "l15",
+      "emphasis": false
+    },
+    {
+      "text": "Jupiter's",
+      "startMs": 25147,
+      "endMs": 25651,
+      "lineId": "l15",
+      "emphasis": false
+    },
+    {
+      "text": "sky,",
+      "startMs": 25651,
+      "endMs": 25903,
+      "lineId": "l15",
+      "emphasis": false
+    },
+    {
+      "text": "you're",
+      "startMs": 25903,
+      "endMs": 26256,
+      "lineId": "l15",
+      "emphasis": false
+    },
+    {
+      "text": "moving",
+      "startMs": 26256,
+      "endMs": 26609,
+      "lineId": "l15",
+      "emphasis": false
+    },
+    {
+      "text": "at",
+      "startMs": 26609,
+      "endMs": 26760,
+      "lineId": "l15",
+      "emphasis": false
+    },
+    {
+      "text": "about",
+      "startMs": 26760,
+      "endMs": 27062,
+      "lineId": "l15",
+      "emphasis": false
+    },
+    {
+      "text": "sixty",
+      "startMs": 27062,
+      "endMs": 27364,
+      "lineId": "l15",
+      "emphasis": false
+    },
+    {
+      "text": "kilometres",
+      "startMs": 27364,
+      "endMs": 27919,
+      "lineId": "l15",
+      "emphasis": false
+    },
+    {
+      "text": "every",
+      "startMs": 27919,
+      "endMs": 28221,
+      "lineId": "l15",
+      "emphasis": false
+    },
+    {
+      "text": "second.",
+      "startMs": 28221,
+      "endMs": 28624,
+      "lineId": "l15",
+      "emphasis": false
+    },
+    {
+      "text": "One",
+      "startMs": 29556,
+      "endMs": 29754,
+      "lineId": "l16",
+      "emphasis": false
+    },
+    {
+      "text": "second",
+      "startMs": 29754,
+      "endMs": 30100,
+      "lineId": "l16",
+      "emphasis": false
+    },
+    {
+      "text": "later,",
+      "startMs": 30100,
+      "endMs": 30447,
+      "lineId": "l16",
+      "emphasis": false
+    },
+    {
+      "text": "the",
+      "startMs": 30447,
+      "endMs": 30645,
+      "lineId": "l16",
+      "emphasis": false
+    },
+    {
+      "text": "air",
+      "startMs": 30645,
+      "endMs": 30843,
+      "lineId": "l16",
+      "emphasis": false
+    },
+    {
+      "text": "in",
+      "startMs": 30843,
+      "endMs": 30991,
+      "lineId": "l16",
+      "emphasis": false
+    },
+    {
+      "text": "front",
+      "startMs": 30991,
+      "endMs": 31288,
+      "lineId": "l16",
+      "emphasis": false
+    },
+    {
+      "text": "of",
+      "startMs": 31288,
+      "endMs": 31437,
+      "lineId": "l16",
+      "emphasis": false
+    },
+    {
+      "text": "you",
+      "startMs": 31437,
+      "endMs": 31635,
+      "lineId": "l16",
+      "emphasis": false
+    },
+    {
+      "text": "bursts",
+      "startMs": 31635,
+      "endMs": 31981,
+      "lineId": "l16",
+      "emphasis": false
+    },
+    {
+      "text": "into",
+      "startMs": 31981,
+      "endMs": 32229,
+      "lineId": "l16",
+      "emphasis": false
+    },
+    {
+      "text": "fire.",
+      "startMs": 32229,
+      "endMs": 32526,
+      "lineId": "l16",
+      "emphasis": false
+    },
+    {
+      "text": "Your",
+      "startMs": 33424,
+      "endMs": 33504,
+      "lineId": "l17",
+      "emphasis": false
+    },
+    {
+      "text": "window",
+      "startMs": 33504,
+      "endMs": 33724,
+      "lineId": "l17",
+      "emphasis": false
+    },
+    {
+      "text": "glows",
+      "startMs": 33724,
+      "endMs": 34044,
+      "lineId": "l17",
+      "emphasis": false
+    },
+    {
+      "text": "white.",
+      "startMs": 34044,
+      "endMs": 34704,
+      "lineId": "l17",
+      "emphasis": false
+    },
+    {
+      "text": "The",
+      "startMs": 34704,
+      "endMs": 34844,
+      "lineId": "l17",
+      "emphasis": false
+    },
+    {
+      "text": "whole",
+      "startMs": 34844,
+      "endMs": 34984,
+      "lineId": "l17",
+      "emphasis": false
+    },
+    {
+      "text": "ship",
+      "startMs": 34984,
+      "endMs": 35244,
+      "lineId": "l17",
+      "emphasis": false
+    },
+    {
+      "text": "shakes.",
+      "startMs": 35244,
+      "endMs": 36124,
+      "lineId": "l17",
+      "emphasis": false
+    },
+    {
+      "text": "Outside,",
+      "startMs": 36604,
+      "endMs": 36604,
+      "lineId": "l17",
+      "emphasis": false
+    },
+    {
+      "text": "it's",
+      "startMs": 36604,
+      "endMs": 36964,
+      "lineId": "l17",
+      "emphasis": false
+    },
+    {
+      "text": "hotter",
+      "startMs": 36964,
+      "endMs": 37124,
+      "lineId": "l17",
+      "emphasis": false
+    },
+    {
+      "text": "than",
+      "startMs": 37124,
+      "endMs": 37364,
+      "lineId": "l17",
+      "emphasis": false
+    },
+    {
+      "text": "the",
+      "startMs": 37364,
+      "endMs": 37464,
+      "lineId": "l17",
+      "emphasis": false
+    },
+    {
+      "text": "surface",
+      "startMs": 37464,
+      "endMs": 37684,
+      "lineId": "l17",
+      "emphasis": false
+    },
+    {
+      "text": "of",
+      "startMs": 37684,
+      "endMs": 37904,
+      "lineId": "l17",
+      "emphasis": false
+    },
+    {
+      "text": "the",
+      "startMs": 37904,
+      "endMs": 38044,
+      "lineId": "l17",
+      "emphasis": false
+    },
+    {
+      "text": "Sun.",
+      "startMs": 38044,
+      "endMs": 38484,
+      "lineId": "l17",
+      "emphasis": false
+    },
+    {
+      "text": "And",
+      "startMs": 39367,
+      "endMs": 39467,
+      "lineId": "l18",
+      "emphasis": false
+    },
+    {
+      "text": "then,",
+      "startMs": 39467,
+      "endMs": 39967,
+      "lineId": "l18",
+      "emphasis": false
+    },
+    {
+      "text": "just",
+      "startMs": 39967,
+      "endMs": 40347,
+      "lineId": "l18",
+      "emphasis": false
+    },
+    {
+      "text": "as",
+      "startMs": 40347,
+      "endMs": 40467,
+      "lineId": "l18",
+      "emphasis": false
+    },
+    {
+      "text": "suddenly,",
+      "startMs": 40467,
+      "endMs": 41287,
+      "lineId": "l18",
+      "emphasis": false
+    },
+    {
+      "text": "it's",
+      "startMs": 41287,
+      "endMs": 41647,
+      "lineId": "l18",
+      "emphasis": false
+    },
+    {
+      "text": "over.",
+      "startMs": 41647,
+      "endMs": 42087,
+      "lineId": "l18",
+      "emphasis": false
+    }
+  ]
+}
