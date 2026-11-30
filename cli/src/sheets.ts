@@ -6,6 +6,7 @@
  *   --only=expressions,poses   render just these sheets
  *   --video                    also render the walk and motion videos
  *   --golden                   copy the light stills into knowledge/golden/ as reference stills
+ *   --scale=2.37               render the full stills larger (a channel banner of 2560 pixels)
  */
 import { copyFileSync, mkdirSync } from 'node:fs';
 import os from 'node:os';
@@ -28,6 +29,8 @@ const only = args
   .split(',');
 const withVideo = args.includes('--video');
 const golden = args.includes('--golden');
+const scale =
+  Number(args.find((a) => a.startsWith('--scale='))?.slice('--scale='.length) ?? 1) || 1;
 
 const engineDir = path.join(projectRoot, 'engine');
 const outDir = path.join(engineDir, 'out', 'sandbox');
@@ -45,7 +48,7 @@ for (const sheet of sheets) {
     const composition = await selectComposition({ serveUrl, id, inputProps: {} });
     const full = path.join(outDir, `${sheet}-${bg}.png`);
     const phone = path.join(outDir, `${sheet}-${bg}-phone.png`);
-    await renderStill({ composition, serveUrl, output: full, inputProps: {} });
+    await renderStill({ composition, serveUrl, output: full, inputProps: {}, scale });
     await renderStill({ composition, serveUrl, output: phone, inputProps: {}, scale: 1 / 3 });
     console.log(`  ${path.relative(projectRoot, full)}`);
     if (golden && bg === 'light') {

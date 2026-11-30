@@ -1,0 +1,854 @@
+{
+  "version": 1,
+  "title": "How Haiti's Revolution Doubled the Size of America",
+  "request": "Biku's What's the Catch? history script (2026-10-28): his long script checked and cut to one Short with his yes ('yes to the changes', 'it's for Shorts', 'yes'); the long one is in script-original-long.md, the check in script-check.md. The first history Short: the map is the thread, the camera goes down into the scenes.",
+  "mode": "as-is",
+  "format": "fine-print",
+  "style": "ink-stick",
+  "brand": "fine-print",
+  "voice": "catch-narrator",
+  "seed": 58679,
+  "finish": {
+    "acting": "snappy",
+    "onTwos": false,
+    "shadows": false,
+    "grain": 0.2,
+    "vignette": 0.12,
+    "boil": 0.25
+  },
+  "sources": [
+    "US National Archives, Louisiana Purchase Treaty (1803): $15 million for about 828,000 square miles, under three cents an acre.",
+    "Founders Online, Robert R. Livingston to James Madison, 11 April 1803: asked what the US would give for the whole of Louisiana, a question he had not considered.",
+    "Bibliotheque nationale de France, 'The 1802 Expedition to Saint-Domingue (Haiti) and the Louisiana Purchase': Louisiana was to supply Saint-Domingue; Napoleon gave up his American plans when the expedition failed.",
+    "Laurent Dubois, Avengers of the New World (2004): the 1791 uprising, Louverture's rule by 1801, the plan to restore slavery, Leclerc's death of yellow fever in November 1802.",
+    "J. R. McNeill, Mosquito Empires (2010): most French deaths in Saint-Domingue were from yellow fever, tens of thousands in all.",
+    "Office of the Historian, US Department of State: Haiti's independence on 1 January 1804; US recognition in 1862."
+  ],
+  "appliedLessons": [],
+  "cast": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "chapter": 1,
+      "beat": "the-question",
+      "mood": "curious",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l01",
+          "speaker": "narrator",
+          "text": "In 1803, America sent two men to Paris to buy *one* city.",
+          "pauseAfterMs": 450
+        },
+        {
+          "id": "l02",
+          "speaker": "narrator",
+          "text": "France offered them all of Louisiana, about as big as their whole *country*.",
+          "pauseAfterMs": 1400
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s01",
+          "line": "l01",
+          "words": "In 1803, America sent two men to Paris to buy *one* city.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "at": "paris-street",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "purse",
+                "on": "america"
+              },
+              {
+                "item": "purse-tag",
+                "on": "buy"
+              }
+            ],
+            "title": {
+              "lines": [
+                "SENT TO BUY",
+                "ONE CITY"
+              ],
+              "stress": 1
+            }
+          },
+          "ambience": "cafe"
+        },
+        {
+          "id": "s02",
+          "line": "l02",
+          "words": "France offered them all of Louisiana, about as big as their whole *country*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -6
+            },
+            {
+              "name": "bloom",
+              "at": "middle",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "at": "map-1803",
+            "fly": "start",
+            "keep": [
+              "purse"
+            ],
+            "show": [
+              {
+                "item": "louisiana",
+                "on": "louisiana"
+              },
+              {
+                "item": "state",
+                "on": "about"
+              },
+              {
+                "item": "as-big",
+                "on": "country"
+              }
+            ],
+            "from": "paris-street"
+          },
+          "ambience": "dream"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "chapter": 1,
+      "beat": "the-moment",
+      "mood": "curious",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l03",
+          "speaker": "narrator",
+          "text": "So why would Napoleon sell a land that *big*?",
+          "pauseAfterMs": 500
+        },
+        {
+          "id": "l04",
+          "speaker": "narrator",
+          "text": "He wanted it to feed his richest colony, an island called *Saint-Domingue*.",
+          "pauseAfterMs": 600
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s03",
+          "line": "l03",
+          "words": "So why would Napoleon sell a land that *big*?",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -6
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "at": "study",
+            "fly": "start",
+            "keep": [
+              "louisiana"
+            ],
+            "show": [
+              {
+                "item": "napoleon",
+                "on": "napoleon"
+              }
+            ],
+            "from": "map-1803",
+            "title": {
+              "lines": [
+                "WHY SELL",
+                "A LAND THAT BIG?"
+              ],
+              "stress": 1
+            }
+          },
+          "ambience": "home"
+        },
+        {
+          "id": "s04",
+          "line": "l04",
+          "words": "He wanted it to feed his richest colony, an island called *Saint-Domingue*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -7
+            },
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "at": "map-gulf",
+            "fly": "start",
+            "keep": [
+              "louisiana"
+            ],
+            "show": [
+              {
+                "item": "supply",
+                "on": "feed"
+              },
+              {
+                "item": "island",
+                "on": "island"
+              }
+            ],
+            "from": "study"
+          },
+          "ambience": "dream"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "chapter": 1,
+      "beat": "follow-the-money",
+      "mood": "unease",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l05",
+          "speaker": "narrator",
+          "text": "In 1791, the island's *enslaved* people rose up, and ten years later they ran it.",
+          "speed": 0.93,
+          "pauseAfterMs": 550
+        },
+        {
+          "id": "l06",
+          "speaker": "narrator",
+          "text": "In 1802, Napoleon sent an army to retake it and restore *slavery*.",
+          "pauseAfterMs": 1400
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s05",
+          "line": "l05",
+          "words": "In 1791, the island's *enslaved* people rose up, and ten years later they ran it.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -7
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "at": "fields",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "torches",
+                "on": "rose"
+              },
+              {
+                "item": "flag-harbour",
+                "on": "ran",
+                "cam": "harbour"
+              }
+            ],
+            "from": "map-gulf"
+          },
+          "ambience": "night"
+        },
+        {
+          "id": "s06",
+          "line": "l06",
+          "words": "In 1802, Napoleon sent an army to retake it and restore *slavery*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -7
+            },
+            {
+              "name": "rise",
+              "at": "end",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "at": "map-atlantic",
+            "fly": "start",
+            "keep": [
+              "louisiana",
+              "supply",
+              "island",
+              "flag-harbour"
+            ],
+            "show": [
+              {
+                "item": "fleet",
+                "on": "army"
+              },
+              {
+                "item": "plan",
+                "on": "restore",
+                "cam": "bay"
+              }
+            ],
+            "from": "harbour"
+          },
+          "ambience": "waves"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "chapter": 2,
+      "beat": "the-trick",
+      "mood": "tense",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l07",
+          "speaker": "narrator",
+          "text": "The islanders fought back, and yellow fever, spread by *mosquitoes*, tore through the French.",
+          "pauseAfterMs": 500
+        },
+        {
+          "id": "l08",
+          "speaker": "narrator",
+          "text": "Tens of thousands of French soldiers *died*.",
+          "speed": 0.9,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "l09",
+          "speaker": "narrator",
+          "text": "Without the island, and facing war with Britain, he wanted *cash* more than land.",
+          "pauseAfterMs": 500
+        },
+        {
+          "id": "l10",
+          "speaker": "narrator",
+          "text": "America's man in Paris wrote that he'd never even *thought* of buying it all.",
+          "pauseAfterMs": 1400
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s07",
+          "line": "l07",
+          "words": "The islanders fought back, and yellow fever, spread by *mosquitoes*, tore through the French.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "middle",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "at": "bay",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "camps",
+                "on": "fought"
+              },
+              {
+                "item": "mosquito",
+                "on": "yellow",
+                "cam": "hospital"
+              }
+            ]
+          },
+          "ambience": "waves",
+          "drop": true
+        },
+        {
+          "id": "s08",
+          "line": "l08",
+          "words": "Tens of thousands of French soldiers *died*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "at": "room",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "shutters",
+                "on": "died"
+              }
+            ],
+            "from": "hospital"
+          },
+          "ambience": "wind"
+        },
+        {
+          "id": "s09",
+          "line": "l09",
+          "words": "Without the island, and facing war with Britain, he wanted *cash* more than land.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -7
+            },
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "at": "map-atlantic",
+            "fly": "start",
+            "keep": [
+              "louisiana",
+              "supply",
+              "island",
+              "shutters"
+            ],
+            "show": [
+              {
+                "item": "supply-fade",
+                "on": "without"
+              },
+              {
+                "item": "britain",
+                "on": "britain",
+                "cam": "map-europe"
+              },
+              {
+                "item": "cash",
+                "on": "cash"
+              }
+            ],
+            "from": "room"
+          },
+          "ambience": "dream"
+        },
+        {
+          "id": "s10",
+          "line": "l10",
+          "words": "America's man in Paris wrote that he'd never even *thought* of buying it all.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -7
+            },
+            {
+              "name": "coins",
+              "at": "end",
+              "gainDb": -10
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "at": "office",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "letter",
+                "on": "wrote"
+              },
+              {
+                "item": "purse-open",
+                "on": "thought"
+              }
+            ],
+            "from": "map-europe"
+          },
+          "ambience": "home"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "chapter": 2,
+      "beat": "the-proof",
+      "mood": "reflective",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l11",
+          "speaker": "narrator",
+          "text": "For about three cents an acre, the United States almost *doubled*.",
+          "pauseAfterMs": 500
+        },
+        {
+          "id": "l12",
+          "speaker": "narrator",
+          "text": "Months later, the island declared its freedom and a new name: *Haiti*.",
+          "pauseAfterMs": 550
+        },
+        {
+          "id": "l13",
+          "speaker": "narrator",
+          "text": "Yet the United States didn't recognize Haiti as a country until *1862*.",
+          "speed": 0.92,
+          "pauseAfterMs": 1400
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s11",
+          "line": "l11",
+          "words": "For about three cents an acre, the United States almost *doubled*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -7
+            },
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -7
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "at": "map-west",
+            "fly": "start",
+            "keep": [
+              "louisiana"
+            ],
+            "show": [
+              {
+                "item": "cents",
+                "on": "cents"
+              },
+              {
+                "item": "doubled",
+                "on": "doubled"
+              }
+            ],
+            "from": "office"
+          },
+          "ambience": "dream",
+          "drop": true
+        },
+        {
+          "id": "s12",
+          "line": "l12",
+          "words": "Months later, the island declared its freedom and a new name: *Haiti*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -7
+            },
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "at": "gonaives",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "flag-haiti",
+                "on": "declared"
+              },
+              {
+                "item": "island",
+                "on": "haiti"
+              }
+            ],
+            "from": "map-west"
+          },
+          "ambience": "crowd-murmur"
+        },
+        {
+          "id": "s13",
+          "line": "l13",
+          "words": "Yet the United States didn't recognize Haiti as a country until *1862*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "at": "map-island",
+            "fly": "start",
+            "keep": [
+              "louisiana",
+              "island"
+            ],
+            "show": [
+              {
+                "item": "1862",
+                "on": "until"
+              }
+            ],
+            "from": "gonaives"
+          },
+          "ambience": "dream"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "chapter": 2,
+      "beat": "your-move",
+      "mood": "hope",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l14",
+          "speaker": "narrator",
+          "text": "So look at the middle of America's map: it was partly drawn in *Haiti*.",
+          "speed": 0.92,
+          "pauseAfterMs": 900
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s14",
+          "line": "l14",
+          "words": "So look at the middle of America's map: it was partly drawn in *Haiti*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": -9
+            },
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -7
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "at": "map-1803",
+            "fly": "start",
+            "keep": [
+              "louisiana",
+              "island",
+              "doubled"
+            ],
+            "show": [
+              {
+                "item": "light",
+                "on": "middle"
+              }
+            ],
+            "from": "map-island",
+            "title": {
+              "lines": [
+                "PARTLY DRAWN",
+                "IN HAITI"
+              ],
+              "stress": 1
+            }
+          },
+          "ambience": "dream"
+        }
+      ]
+    }
+  ],
+  "explainerLook": "world",
+  "cover": {
+    "shot": "s02",
+    "at": 0.8
+  },
+  "score": {
+    "palette": "mystery",
+    "style": "atmos"
+  }
+}

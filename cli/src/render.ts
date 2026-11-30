@@ -19,8 +19,22 @@ type Browser = Awaited<ReturnType<typeof openBrowser>>;
 /** A browser's first start after a fresh build can take a while on this machine. */
 const PATIENCE_MS = 120_000;
 
+/**
+ * How the hidden browser draws: through ANGLE, so the graphics chip does the blurs and glows
+ * instead of the processor alone. Biku found it made rendering fast on a Mac; on his Windows
+ * laptop it rendered a test twice as fast with pictures the same to the eye (PSNR 46 dB), and he
+ * made it the normal setting (2026-11-27). `STUDIO_GL=default` lets the browser choose again;
+ * any other value (egl, swangle, swiftshader, vulkan) is passed on as it is.
+ */
+const GL_SETTING = process.env.STUDIO_GL ?? 'angle';
+const GL =
+  GL_SETTING === 'default'
+    ? undefined
+    : (GL_SETTING as 'angle' | 'egl' | 'swangle' | 'swiftshader' | 'vulkan');
+
 let shared: Promise<Browser> | null = null;
-const browser = (): Promise<Browser> => (shared ??= openBrowser('chrome'));
+const browser = (): Promise<Browser> =>
+  (shared ??= openBrowser('chrome', GL ? { chromiumOptions: { gl: GL } } : {}));
 
 export const bundle = remotionBundle;
 

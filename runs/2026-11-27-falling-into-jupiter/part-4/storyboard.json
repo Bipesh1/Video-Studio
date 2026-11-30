@@ -1,0 +1,882 @@
+{
+  "version": 1,
+  "title": "What If You Fell Into Jupiter?",
+  "request": "Rule Zero's first long video, Falling Into Jupiter (script-v6.md), as written: Biku's chosen voice (inside the fall, with time steps, simple words), checked against NASA, Juno and published research (research.md).",
+  "mode": "as-is",
+  "format": "dilemma-explainer",
+  "style": "ink-stick",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "seed": 23632,
+  "finish": {
+    "acting": "gentle",
+    "onTwos": false,
+    "shadows": true,
+    "grain": 0.25,
+    "vignette": 0.2,
+    "boil": 0.1
+  },
+  "explainerLook": "world",
+  "score": {
+    "palette": "mystery",
+    "style": "cinema"
+  },
+  "sources": [
+    "See research.md: NASA Jupiter facts; JPL on the Galileo probe; Juno gravity and dilute core papers (Militzer et al. 2022; Meier et al. 2025; Sandnes et al. 2025); JPL and UC Berkeley on shallow lightning and mushballs; NASA/Hubble on the Great Red Spot; JPL on the 3,000 km jet streams."
+  ],
+  "appliedLessons": [],
+  "cast": [],
+  "scenes": [
+    {
+      "id": "s4",
+      "chapter": 1,
+      "beat": "the-true-story",
+      "mood": "tense",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l19",
+          "speaker": "narrator",
+          "text": "One minute later, the fire is gone.",
+          "speed": 0.93,
+          "pauseAfterMs": 1800
+        },
+        {
+          "id": "l20",
+          "speaker": "narrator",
+          "text": "You're drifting down through a pale, freezing sky. Around you are white clouds of frozen ammonia, the sharp-smelling chemical in some cleaning liquids. It's colder here than anywhere on Earth.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l21",
+          "speaker": "narrator",
+          "text": "You feel heavy. Now the air is holding your ship up, and you feel how hard Jupiter pulls: two and a half times harder than Earth. Your arms feel like they're full of sand.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l22",
+          "speaker": "narrator",
+          "text": "You sink through the white clouds, into a brown layer below, and then into darker, taller clouds made of water.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l23",
+          "speaker": "narrator",
+          "text": "And now you hear it. Thunder.",
+          "speed": 0.93,
+          "pauseAfterMs": 1800
+        },
+        {
+          "id": "l24",
+          "speaker": "narrator",
+          "text": "Lightning flashes all around you, above you and below you.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "shots": [
+        {
+          "id": "s050",
+          "line": "l19",
+          "words": "One minute later, the fire is gone.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "click",
+              "at": "start",
+              "gainDb": -6,
+              "on": "minute",
+              "pan": 0.5
+            },
+            {
+              "name": "click",
+              "at": "start",
+              "gainDb": -6,
+              "on": "fire",
+              "pan": -0.4
+            },
+            {
+              "name": "wind",
+              "at": "start",
+              "gainDb": -2,
+              "on": "later",
+              "forMs": 3000
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "cool",
+                "on": "One"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "mood": "aftermath",
+          "transition": "cut",
+          "startMs": 0,
+          "endMs": 3411
+        },
+        {
+          "id": "s051",
+          "line": "l20",
+          "words": "You're drifting down through a pale, freezing sky.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -2,
+              "on": "down",
+              "pan": -0.4
+            },
+            {
+              "name": "glint",
+              "at": "start",
+              "gainDb": -2,
+              "on": "freezing",
+              "pan": 0.5
+            },
+            {
+              "name": "glint",
+              "at": "start",
+              "gainDb": -4,
+              "on": "sky",
+              "afterMs": 400,
+              "pan": -0.6
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "pale",
+                "on": "drifting"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "mood": "calm",
+          "transition": "cut",
+          "startMs": 3411,
+          "endMs": 6591
+        },
+        {
+          "id": "s052",
+          "line": "l20",
+          "words": "Around you are white clouds of frozen ammonia,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -2,
+              "on": "white",
+              "pan": 0.4
+            },
+            {
+              "name": "glint",
+              "at": "start",
+              "gainDb": -2,
+              "on": "ammonia",
+              "pan": -0.3
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "Around"
+              },
+              {
+                "item": "ammonia",
+                "on": "frozen"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 6591,
+          "endMs": 9051
+        },
+        {
+          "id": "s053",
+          "line": "l20",
+          "words": "the sharp-smelling chemical in some cleaning",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "pop",
+              "at": "start",
+              "gainDb": -4,
+              "on": "cleaning",
+              "pan": 0.3
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "the"
+              },
+              {
+                "item": "bottle",
+                "on": "cleaning"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 9051,
+          "endMs": 10981
+        },
+        {
+          "id": "s054",
+          "line": "l20",
+          "words": "liquids. It's colder here than anywhere on Earth.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "creak",
+              "at": "start",
+              "gainDb": -3,
+              "on": "colder",
+              "pan": -0.3
+            },
+            {
+              "name": "tick",
+              "at": "start",
+              "gainDb": -4,
+              "on": "anywhere",
+              "forMs": 1500,
+              "pan": 0.6
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "It's"
+              },
+              {
+                "item": "cold",
+                "on": "colder"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 10981,
+          "endMs": 14730
+        },
+        {
+          "id": "s055",
+          "line": "l21",
+          "words": "You feel heavy.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "clunk",
+              "at": "start",
+              "gainDb": -2,
+              "on": "heavy"
+            },
+            {
+              "name": "creak",
+              "at": "start",
+              "gainDb": -2,
+              "on": "heavy",
+              "afterMs": 300,
+              "pan": 0.4
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "You"
+              },
+              {
+                "item": "heavy",
+                "on": "heavy"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "mood": "unease",
+          "transition": "cut",
+          "startMs": 14730,
+          "endMs": 16060
+        },
+        {
+          "id": "s056",
+          "line": "l21",
+          "words": "Now the air is holding your ship up,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "wind",
+              "at": "start",
+              "gainDb": 2,
+              "on": "holding",
+              "forMs": 3200
+            },
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -4,
+              "on": "up",
+              "pan": -0.3
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "Now"
+              },
+              {
+                "item": "held",
+                "on": "holding"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 16060,
+          "endMs": 17740
+        },
+        {
+          "id": "s057",
+          "line": "l21",
+          "words": "and you feel how hard Jupiter pulls:",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "thud",
+              "at": "start",
+              "gainDb": -2,
+              "on": "pulls"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "and"
+              },
+              {
+                "item": "pull",
+                "on": "pulls"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 17740,
+          "endMs": 20010
+        },
+        {
+          "id": "s058",
+          "line": "l21",
+          "words": "two and a half times harder than Earth.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "thud",
+              "at": "start",
+              "gainDb": -4,
+              "on": "times",
+              "pan": 0.4
+            },
+            {
+              "name": "creak",
+              "at": "start",
+              "gainDb": -4,
+              "on": "harder",
+              "pan": -0.5
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "two"
+              },
+              {
+                "item": "times",
+                "on": "times"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 20010,
+          "endMs": 22280
+        },
+        {
+          "id": "s059",
+          "line": "l21",
+          "words": "Your arms feel like they're full of sand.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -4,
+              "on": "Your"
+            },
+            {
+              "name": "sand",
+              "at": "start",
+              "gainDb": 4,
+              "on": "feel",
+              "forMs": 3200
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "sand",
+                "on": "Your"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 22280,
+          "endMs": 25040
+        },
+        {
+          "id": "s060",
+          "line": "l22",
+          "words": "You sink through the white clouds,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -2,
+              "on": "sink"
+            },
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -4,
+              "on": "clouds",
+              "pan": 0.5
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "You"
+              },
+              {
+                "item": "sink",
+                "on": "sink"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 25040,
+          "endMs": 26530
+        },
+        {
+          "id": "s061",
+          "line": "l22",
+          "words": "into a brown layer below,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -4,
+              "on": "brown",
+              "pan": -0.5
+            },
+            {
+              "name": "boom",
+              "at": "start",
+              "gainDb": -6,
+              "on": "below"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "into"
+              },
+              {
+                "item": "brown",
+                "on": "brown"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 26530,
+          "endMs": 28320
+        },
+        {
+          "id": "s062",
+          "line": "l22",
+          "words": "and then into darker, taller clouds made of water.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rain",
+              "at": "start",
+              "gainDb": 0,
+              "on": "darker",
+              "forMs": 4500
+            },
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": -2,
+              "on": "taller"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "and"
+              },
+              {
+                "item": "water",
+                "on": "darker"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 28320,
+          "endMs": 31648
+        },
+        {
+          "id": "s063",
+          "line": "l23",
+          "words": "And now you hear it. Thunder.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "thunder",
+              "at": "start",
+              "gainDb": -2,
+              "on": "it",
+              "afterMs": 200,
+              "pan": -0.5
+            },
+            {
+              "name": "thunder-close",
+              "at": "start",
+              "gainDb": 4,
+              "on": "Thunder",
+              "afterMs": 400,
+              "pan": 0.2
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "And"
+              },
+              {
+                "item": "hear",
+                "on": "hear"
+              },
+              {
+                "item": "thunder",
+                "on": "Thunder"
+              }
+            ]
+          },
+          "ambience": "rain",
+          "mood": "tense",
+          "transition": "cut",
+          "startMs": 31648,
+          "endMs": 34720
+        },
+        {
+          "id": "s064",
+          "line": "l24",
+          "words": "Lightning flashes all around you,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "thunder-close",
+              "at": "start",
+              "gainDb": 0,
+              "on": "flashes",
+              "pan": 0.5
+            },
+            {
+              "name": "thunder",
+              "at": "start",
+              "gainDb": -2,
+              "on": "around",
+              "pan": -0.6
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "flash",
+                "on": "Lightning"
+              }
+            ]
+          },
+          "ambience": "rain",
+          "transition": "cut",
+          "startMs": 34720,
+          "endMs": 36610
+        },
+        {
+          "id": "s065",
+          "line": "l24",
+          "words": "above you and below you.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "thunder-close",
+              "at": "start",
+              "gainDb": 0,
+              "on": "above",
+              "pan": -0.2
+            },
+            {
+              "name": "thunder-close",
+              "at": "start",
+              "gainDb": 2,
+              "on": "below",
+              "pan": 0.3
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "above"
+              },
+              {
+                "item": "above",
+                "on": "above"
+              },
+              {
+                "item": "below",
+                "on": "below"
+              }
+            ]
+          },
+          "ambience": "rain",
+          "transition": "cut",
+          "startMs": 36610,
+          "endMs": 39643
+        }
+      ]
+    }
+  ]
+}

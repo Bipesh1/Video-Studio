@@ -1,0 +1,1045 @@
+{
+  "version": 1,
+  "title": "What If You Fell Into Jupiter?",
+  "request": "Rule Zero's first long video, Falling Into Jupiter (script-v6.md), as written: Biku's chosen voice (inside the fall, with time steps, simple words), checked against NASA, Juno and published research (research.md).",
+  "mode": "as-is",
+  "format": "dilemma-explainer",
+  "style": "ink-stick",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "seed": 23632,
+  "finish": {
+    "acting": "gentle",
+    "onTwos": false,
+    "shadows": true,
+    "grain": 0.25,
+    "vignette": 0.2,
+    "boil": 0.1
+  },
+  "explainerLook": "world",
+  "score": {
+    "palette": "mystery",
+    "style": "cinema"
+  },
+  "sources": [
+    "See research.md: NASA Jupiter facts; JPL on the Galileo probe; Juno gravity and dilute core papers (Militzer et al. 2022; Meier et al. 2025; Sandnes et al. 2025); JPL and UC Berkeley on shallow lightning and mushballs; NASA/Hubble on the Great Red Spot; JPL on the 3,000 km jet streams."
+  ],
+  "appliedLessons": [],
+  "cast": [],
+  "scenes": [
+    {
+      "id": "s5",
+      "chapter": 1,
+      "beat": "the-true-story",
+      "mood": "tense",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l25",
+          "speaker": "narrator",
+          "text": "Something hits your window. Then again. Hailstones, as big as a softball, made of slush: water and ammonia mixed together. Scientists call them mushballs.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l26",
+          "speaker": "narrator",
+          "text": "They're falling with you. Down, into the dark.",
+          "speed": 0.93,
+          "pauseAfterMs": 1800
+        },
+        {
+          "id": "l27",
+          "speaker": "narrator",
+          "text": "One hour later, the light from above is almost gone.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l28",
+          "speaker": "narrator",
+          "text": "The air outside is thick now, and it's getting hot. It's pressing on your ship twenty times harder than the air on Earth presses on you.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l29",
+          "speaker": "narrator",
+          "text": "No machine has ever sent us a message from deeper than this.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l30",
+          "speaker": "narrator",
+          "text": "In 1995, a small robot spacecraft called Galileo fell through these same clouds. It hung on a parachute, sending messages home for about an hour. Right about here, at this depth and this heat, its radio went silent. Then it melted, and then it turned into gas.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "shots": [
+        {
+          "id": "s066",
+          "line": "l25",
+          "words": "Something hits your window.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "hit",
+              "at": "start",
+              "gainDb": 0,
+              "on": "hits"
+            },
+            {
+              "name": "splash",
+              "at": "start",
+              "gainDb": -6,
+              "on": "hits",
+              "afterMs": 60
+            },
+            {
+              "name": "clunk",
+              "at": "start",
+              "gainDb": -6,
+              "on": "window",
+              "pan": -0.3
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "Something"
+              },
+              {
+                "item": "hit",
+                "on": "hits"
+              }
+            ]
+          },
+          "ambience": "rain",
+          "mood": "tense",
+          "transition": "cut",
+          "startMs": 0,
+          "endMs": 2030
+        },
+        {
+          "id": "s067",
+          "line": "l25",
+          "words": "Then again.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "hit",
+              "at": "start",
+              "gainDb": 2,
+              "on": "again",
+              "pan": 0.4
+            },
+            {
+              "name": "splash",
+              "at": "start",
+              "gainDb": -4,
+              "on": "again",
+              "afterMs": 60,
+              "pan": 0.4
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "Then"
+              },
+              {
+                "item": "again",
+                "on": "again"
+              }
+            ]
+          },
+          "ambience": "rain",
+          "transition": "cut",
+          "startMs": 2030,
+          "endMs": 2900
+        },
+        {
+          "id": "s068",
+          "line": "l25",
+          "words": "Hailstones, as big as a softball,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -4,
+              "on": "Hailstones",
+              "pan": -0.4
+            },
+            {
+              "name": "pop",
+              "at": "start",
+              "gainDb": -4,
+              "on": "softball",
+              "pan": 0.3
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "hail",
+                "on": "Hailstones"
+              },
+              {
+                "item": "softball",
+                "on": "softball"
+              }
+            ]
+          },
+          "ambience": "rain",
+          "transition": "cut",
+          "startMs": 2900,
+          "endMs": 5250
+        },
+        {
+          "id": "s069",
+          "line": "l25",
+          "words": "made of slush: water and ammonia mixed together.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bubbles",
+              "at": "start",
+              "gainDb": -6,
+              "on": "slush",
+              "forMs": 1500
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "made"
+              },
+              {
+                "item": "slush",
+                "on": "slush"
+              }
+            ]
+          },
+          "ambience": "rain",
+          "transition": "cut",
+          "startMs": 5250,
+          "endMs": 8570
+        },
+        {
+          "id": "s070",
+          "line": "l25",
+          "words": "Scientists call them mushballs.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "hit",
+              "at": "start",
+              "gainDb": -6,
+              "on": "mushballs",
+              "afterMs": 200,
+              "pan": -0.5
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "Scientists"
+              },
+              {
+                "item": "mush",
+                "on": "mushballs"
+              }
+            ]
+          },
+          "ambience": "rain",
+          "transition": "cut",
+          "startMs": 8570,
+          "endMs": 10655
+        },
+        {
+          "id": "s071",
+          "line": "l26",
+          "words": "They're falling with you.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": 0,
+              "on": "They're"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "with",
+                "on": "They're"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 10655,
+          "endMs": 12045
+        },
+        {
+          "id": "s072",
+          "line": "l26",
+          "words": "Down, into the dark.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": -2,
+              "on": "Down"
+            },
+            {
+              "name": "boom",
+              "at": "start",
+              "gainDb": -6,
+              "on": "dark"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "dark",
+                "on": "Down"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "mood": "unease",
+          "transition": "cut",
+          "startMs": 12045,
+          "endMs": 14475
+        },
+        {
+          "id": "s073",
+          "line": "l27",
+          "words": "One hour later, the light from above is almost gone.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "tick",
+              "at": "start",
+              "gainDb": -6,
+              "on": "One",
+              "forMs": 2400
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "hour",
+                "on": "One"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 14475,
+          "endMs": 17807
+        },
+        {
+          "id": "s074",
+          "line": "l28",
+          "words": "The air outside is thick now,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "creak",
+              "at": "start",
+              "gainDb": -2,
+              "on": "thick",
+              "pan": -0.4
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "The"
+              },
+              {
+                "item": "thick",
+                "on": "thick"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 17807,
+          "endMs": 19537
+        },
+        {
+          "id": "s075",
+          "line": "l28",
+          "words": "and it's getting hot.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "creak",
+              "at": "start",
+              "gainDb": -4,
+              "on": "hot",
+              "pan": 0.4
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "and"
+              },
+              {
+                "item": "hot",
+                "on": "hot"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 19537,
+          "endMs": 20827
+        },
+        {
+          "id": "s076",
+          "line": "l28",
+          "words": "It's pressing on your ship twenty times harder",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "clunk",
+              "at": "start",
+              "gainDb": -4,
+              "on": "pressing"
+            },
+            {
+              "name": "creak",
+              "at": "start",
+              "gainDb": 0,
+              "on": "twenty"
+            },
+            {
+              "name": "thud",
+              "at": "start",
+              "gainDb": -2,
+              "on": "twenty"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "It's"
+              },
+              {
+                "item": "press",
+                "on": "pressing"
+              },
+              {
+                "item": "twenty",
+                "on": "twenty"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 20827,
+          "endMs": 22947
+        },
+        {
+          "id": "s077",
+          "line": "l28",
+          "words": "than the air on Earth presses on you.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "creak",
+              "at": "start",
+              "gainDb": -4,
+              "on": "presses",
+              "pan": -0.5
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "than"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 22947,
+          "endMs": 25689
+        },
+        {
+          "id": "s078",
+          "line": "l29",
+          "words": "No machine has ever sent us",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "blip",
+              "at": "start",
+              "gainDb": -6,
+              "on": "machine",
+              "pan": 0.5
+            },
+            {
+              "name": "blip",
+              "at": "start",
+              "gainDb": -6,
+              "on": "us",
+              "pan": 0.5
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "No"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 25689,
+          "endMs": 27159
+        },
+        {
+          "id": "s079",
+          "line": "l29",
+          "words": "a message from deeper than this.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "blip",
+              "at": "start",
+              "gainDb": -8,
+              "on": "this",
+              "pan": 0.5
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "a"
+              },
+              {
+                "item": "deepest",
+                "on": "deeper"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 27159,
+          "endMs": 29591
+        },
+        {
+          "id": "s080",
+          "line": "l30",
+          "words": "In 1995, a small robot",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -2,
+              "on": "In"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "galileo",
+                "on": "In"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "mood": "reflective",
+          "transition": "cut",
+          "startMs": 29591,
+          "endMs": 31141
+        },
+        {
+          "id": "s081",
+          "line": "l30",
+          "words": "spacecraft called Galileo fell through these same clouds.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -6,
+              "on": "fell"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "spacecraft"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 31141,
+          "endMs": 35691
+        },
+        {
+          "id": "s082",
+          "line": "l30",
+          "words": "It hung on a parachute, sending",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -4,
+              "on": "parachute"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "It"
+              },
+              {
+                "item": "chute",
+                "on": "parachute"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 35691,
+          "endMs": 37141
+        },
+        {
+          "id": "s083",
+          "line": "l30",
+          "words": "messages home for about an hour.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "blip",
+              "at": "start",
+              "gainDb": -4,
+              "on": "messages"
+            },
+            {
+              "name": "blip",
+              "at": "start",
+              "gainDb": -4,
+              "on": "home"
+            },
+            {
+              "name": "blip",
+              "at": "start",
+              "gainDb": -4,
+              "on": "about"
+            },
+            {
+              "name": "blip",
+              "at": "start",
+              "gainDb": -4,
+              "on": "hour"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "messages",
+                "on": "messages"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 37141,
+          "endMs": 39851
+        },
+        {
+          "id": "s084",
+          "line": "l30",
+          "words": "Right about here, at this depth and this",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "blip",
+              "at": "start",
+              "gainDb": -6,
+              "on": "here"
+            },
+            {
+              "name": "blip",
+              "at": "start",
+              "gainDb": -8,
+              "on": "depth"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "Right"
+              },
+              {
+                "item": "here",
+                "on": "here"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 39851,
+          "endMs": 41961
+        },
+        {
+          "id": "s085",
+          "line": "l30",
+          "words": "heat, its radio went silent. Then",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "blip",
+              "at": "start",
+              "gainDb": -8,
+              "on": "radio"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "heat"
+              },
+              {
+                "item": "silent",
+                "on": "silent"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "mood": "aftermath",
+          "transition": "cut",
+          "startMs": 41961,
+          "endMs": 44801
+        },
+        {
+          "id": "s086",
+          "line": "l30",
+          "words": "it melted, and then it turned into gas.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "fire",
+              "at": "start",
+              "gainDb": -10,
+              "on": "melted",
+              "forMs": 2200
+            },
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -8,
+              "on": "gas"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "Then"
+              },
+              {
+                "item": "melt",
+                "on": "melted"
+              },
+              {
+                "item": "gas",
+                "on": "gas"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 44801,
+          "endMs": 48962
+        }
+      ]
+    }
+  ]
+}

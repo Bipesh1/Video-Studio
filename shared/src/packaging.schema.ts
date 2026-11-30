@@ -36,8 +36,8 @@ export const packagingSchema = z
     firstTenSeconds: z.string().min(10).max(300),
     /** Why a stranger scrolling past would click, in a sentence. Not "it is interesting". */
     whyClick: z.string().min(20).max(300),
-    /** The kind of topic: an everyday surprise, a big "what if", or a big question everyone has. */
-    kind: z.enum(['everyday', 'what-if', 'big-question']),
+    /** The kind of topic: an everyday surprise, a big "what if", a big question everyone has, or history with a catch. */
+    kind: z.enum(['everyday', 'what-if', 'big-question', 'history']),
   })
   .strict()
   .refine(

@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "title": "The Cancer That Outlived Its Dog",
+  "request": "Biku's Rule Zero script (2026-11-10, 'make a short for this script now'), checked against the guide v3.4 and rewritten in four lines where it scored below 9 (script-check.md); he said 'yes' to v2. Rule Zero's second Short.",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "speakers": [
+    {
+      "id": "saint",
+      "name": "The Saint",
+      "voice": "saint"
+    },
+    {
+      "id": "cheat",
+      "name": "The Cheat",
+      "voice": "cheat"
+    },
+    {
+      "id": "copycat",
+      "name": "The Copycat",
+      "voice": "copycat"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l01",
+      "speaker": "narrator",
+      "text": "This dog's *cancer* began in another dog, thousands of years ago.",
+      "beat": "the-strange-moment",
+      "chapter": 1
+    },
+    {
+      "id": "l02",
+      "speaker": "narrator",
+      "text": "Normally, you can't *catch* cancer: it dies with the body it grew in.",
+      "beat": "the-strange-moment",
+      "chapter": 1
+    },
+    {
+      "id": "l03",
+      "speaker": "narrator",
+      "text": "But this one *jumps* from dog to dog when they touch, as living cells.",
+      "beat": "the-strange-moment",
+      "chapter": 1
+    },
+    {
+      "id": "l04",
+      "speaker": "narrator",
+      "text": "So why doesn't the new dog's body *kill* them?",
+      "beat": "the-strange-moment",
+      "chapter": 1
+    },
+    {
+      "id": "l05",
+      "speaker": "narrator",
+      "text": "Because these cancer cells *cheat*: they hide from the body's police.",
+      "beat": "the-true-story",
+      "chapter": 1
+    },
+    {
+      "id": "l06",
+      "speaker": "narrator",
+      "text": "Tasmanian devils, island animals, pass their own cancer by *biting*.",
+      "beat": "the-true-story",
+      "chapter": 1
+    },
+    {
+      "id": "l07",
+      "speaker": "narrator",
+      "text": "Since 1996, it has killed most wild *devils*.",
+      "beat": "the-true-story",
+      "chapter": 1
+    },
+    {
+      "id": "l08",
+      "speaker": "narrator",
+      "text": "To see how the cancer hides, we go inside a devil's *wound*.",
+      "beat": "the-hidden-rule",
+      "chapter": 1,
+      "speed": 0.95
+    },
+    {
+      "id": "l09",
+      "speaker": "narrator",
+      "text": "Every cell wears a *name tag* saying which body it belongs to.",
+      "beat": "the-hidden-rule",
+      "chapter": 1
+    },
+    {
+      "id": "l10",
+      "speaker": "narrator",
+      "text": "The body's police, immune cells, kill any cell with a *stranger's* tag.",
+      "beat": "the-hidden-rule",
+      "chapter": 1
+    },
+    {
+      "id": "l11",
+      "speaker": "saint",
+      "text": "Tag, *please*.",
+      "beat": "the-hidden-rule",
+      "chapter": 1
+    },
+    {
+      "id": "l12",
+      "speaker": "narrator",
+      "text": "But these cancer cells stop *making* their tags.",
+      "beat": "the-hidden-rule",
+      "chapter": 1
+    },
+    {
+      "id": "l13",
+      "speaker": "cheat",
+      "text": "What *tag*?",
+      "beat": "the-hidden-rule",
+      "chapter": 1
+    },
+    {
+      "id": "l14",
+      "speaker": "narrator",
+      "text": "So the police pass them by, and the next *bite* carries them on.",
+      "beat": "the-hidden-rule",
+      "chapter": 2
+    },
+    {
+      "id": "l15",
+      "speaker": "narrator",
+      "text": "But in 2016, scientists found cancers jumping between *shellfish* too.",
+      "beat": "the-twist",
+      "chapter": 2
+    },
+    {
+      "id": "l16",
+      "speaker": "narrator",
+      "text": "Yet the devils are fighting *back*.",
+      "beat": "the-twist",
+      "chapter": 2
+    },
+    {
+      "id": "l17",
+      "speaker": "narrator",
+      "text": "Within a few generations, survivors began evolving police that look *harder*.",
+      "beat": "the-twist",
+      "chapter": 2
+    },
+    {
+      "id": "l18",
+      "speaker": "copycat",
+      "text": "You hid. We look *harder*.",
+      "beat": "the-twist",
+      "chapter": 2
+    },
+    {
+      "id": "l19",
+      "speaker": "narrator",
+      "text": "Rule two: every body must keep catching its cheating cells, because they keep finding new ways to *hide*.",
+      "beat": "the-rule",
+      "chapter": 2,
+      "speed": 0.92,
+      "pauseAfterMs": 700
+    },
+    {
+      "id": "l20",
+      "speaker": "narrator",
+      "text": "Long ago, in one dog, the police missed one *cell*.",
+      "beat": "the-rule",
+      "chapter": 2
+    },
+    {
+      "id": "l21",
+      "speaker": "narrator",
+      "text": "Inside you, they catch cells like it every day, and you never *notice*.",
+      "beat": "the-rule",
+      "chapter": 2,
+      "speed": 0.9,
+      "pauseAfterMs": 900
+    }
+  ],
+  "sources": [
+    "Murchison and others, 'Transmissible dog cancer genome reveals the origin and history of an ancient cell lineage', Science, 2014: the dog cancer began in one dog, about 11,000 years ago (other studies: 4,000 to 8,500).",
+    "Pearse and Swift, 'Allograft theory: transmission of devil facial-tumour disease', Nature, 2006: the devil cancer passes from devil to devil as living cells, by biting.",
+    "Siddle and others, PNAS, 2013: devil tumour cells switch off the surface markers (MHC) the immune system checks.",
+    "Cunningham and others, Ecology Letters, 2021 (University of Tasmania, https://www.utas.edu.au/about/news-and-stories/articles/2021/1116-study-quantifies-devils-decline-due-to-facial-tumour-disease): first seen in 1996; about 53,000 devils then, about 17,000 now.",
+    "Metzger and others, 'Widespread transmission of independent cancer lineages within multiple bivalve species', Nature, 2016 (https://www.nature.com/articles/nature18599): transmissible cancers in mussels, cockles and golden carpet shell clams.",
+    "Epstein and others, 'Rapid evolutionary response to a transmissible cancer in Tasmanian devils', Nature Communications, 2016: changes in immune genes within four to six generations."
+  ],
+  "changes": [
+    "'pass a second cancer by biting' became 'pass a cancer of their own by biting', so it does not sound like a second cancer in the same devil.",
+    "'And this is not one freak.' became 'And dogs and devils are not alone.'.",
+    "'Rule N: every body is a team that must police its own cheaters, because cheaters keep adapting.' became 'Rule two: every body must keep catching its cheaters, because cheaters keep learning to hide.' (the story's own word, and the next free number).",
+    "'That dog's cancer began when, in one dog, the police missed one cell.' became 'It all began when, in one dog long ago, the police missed one cell.'.",
+    "'To see how a cancer outlives its body, follow it.' became 'To see how, we'll follow this cancer back in time.' (2026-11-11: 'follow it' did not say what is followed or how; a stranger heard nothing to picture).",
+    "'But this one passes between dogs as living cells.' became 'But this one jumps from dog to dog when they touch, as living cells.' (2026-11-11: it never said how the cancer passes between dogs (by close contact, mostly when they mate)).",
+    "'Here's the strange part, inside a bite.' became 'Here's the strange part, inside the wound.' (2026-11-11: 'inside a bite' is odd to hear; the camera goes into a wound).",
+    "'Rule two: every body must keep catching its cheaters, because cheaters keep learning to hide.' became 'Rule two: every body must keep catching its cheating cells, because they keep finding new ways to hide.' (2026-11-11: the narrator had never called the tumour cells 'cheaters'; only the Cheat's face said it).",
+    "'Every day, your body's police catch cells like it, unnoticed.' became 'Every day, your body's police catch cells like it, and you never notice.' (2026-11-11: 'unnoticed' left open who does not notice, you or the cells; the last line must be the clearest).",
+    "2026-11-11, v4: the whole script rebuilt on the spine of the best explainers (Biku: 'the script should be well structured, first research how explainer videos write the script'; guide v4.0): the wrong idea named ('Normally, you can't catch cancer'), the question said aloud, the answer in one sentence at about 20 s ('these cancer cells cheat: they hide from the body's police'), three steps joined by but and so, one turn, a close that goes back to the first dog. Every fact as before; 'most wild devils' kept. Draft and check: script-v4-draft.md."
+  ],
+  "masterPrompt": "prompts/dilemma-explainer.md"
+}

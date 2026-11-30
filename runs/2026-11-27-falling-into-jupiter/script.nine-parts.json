@@ -1,0 +1,604 @@
+{
+  "version": 1,
+  "title": "What If You Fell Into Jupiter?",
+  "request": "Rule Zero's first long video, Falling Into Jupiter (script-v6.md), as written: Biku's chosen voice (inside the fall, with time steps, simple words), checked against NASA, Juno and published research (research.md).",
+  "mode": "as-is",
+  "format": "dilemma-explainer",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "speakers": [],
+  "masterPrompt": "prompts/dilemma-explainer.md",
+  "sources": [
+    "See research.md: NASA Jupiter facts; JPL on the Galileo probe; Juno gravity and dilute core papers (Militzer et al. 2022; Meier et al. 2025; Sandnes et al. 2025); JPL and UC Berkeley on shallow lightning and mushballs; NASA/Hubble on the Great Red Spot; JPL on the 3,000 km jet streams."
+  ],
+  "lines": [
+    {
+      "id": "l01",
+      "speaker": "narrator",
+      "text": "Jupiter has no ground. If you fell into it, you would drop through thunderstorms, an ocean of liquid metal, and a rain unlike anything on Earth, and you would never land.",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l02",
+      "speaker": "narrator",
+      "text": "So let's fall.",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "speed": 0.93,
+      "pauseAfterMs": 1800
+    },
+    {
+      "id": "l03",
+      "speaker": "narrator",
+      "text": "Right now, you are floating in the dark, a few hours away from Jupiter. Your ship is made of something that cannot melt, break or be crushed. It's the only way anyone could make this trip.",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l04",
+      "speaker": "narrator",
+      "text": "From here, Jupiter doesn't look like a planet anymore. It looks like a wall. Orange and white storms stretch from one side of your window to the other, and they're still growing.",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l05",
+      "speaker": "narrator",
+      "text": "It is huge. You could line up eleven Earths across it.",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l06",
+      "speaker": "narrator",
+      "text": "Down there, there's no rock. No ocean you could stand on. Just clouds, and under the clouds, more clouds.",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l07",
+      "speaker": "narrator",
+      "text": "Your ship's alarms start, one after another. The space around you is full of invisible radiation, strong enough to break most machines.",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l08",
+      "speaker": "narrator",
+      "text": "Then your ship starts to drift toward it. Slowly at first, as if the planet has noticed you.",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l09",
+      "speaker": "narrator",
+      "text": "You switch off the engines. From this second on, nothing can stop what happens next.",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l10",
+      "speaker": "narrator",
+      "text": "You are going to fall into Jupiter. And you are going to keep falling for a very long time.",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l11",
+      "speaker": "narrator",
+      "text": "For a while, it's almost peaceful. You're just falling, faster and faster, as Jupiter pulls harder.",
+      "beat": "the-strange-moment",
+      "chapter": 2,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l12",
+      "speaker": "narrator",
+      "text": "The stripes below you are moving. They're winds, racing around the planet, some of them faster than the strongest hurricane on Earth.",
+      "beat": "the-strange-moment",
+      "chapter": 2,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l13",
+      "speaker": "narrator",
+      "text": "Then you see it, off to one side. A huge red eye in the clouds. The Great Red Spot. It's a storm wider than the whole Earth, and people have watched it spinning for about two hundred years.",
+      "beat": "the-strange-moment",
+      "chapter": 2,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l14",
+      "speaker": "narrator",
+      "text": "It's getting closer. Bigger.",
+      "beat": "the-strange-moment",
+      "chapter": 2,
+      "speed": 0.93,
+      "pauseAfterMs": 1800
+    },
+    {
+      "id": "l15",
+      "speaker": "narrator",
+      "text": "By the time you reach the top of Jupiter's sky, you're moving at about sixty kilometres every second.",
+      "beat": "the-strange-moment",
+      "chapter": 2,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l16",
+      "speaker": "narrator",
+      "text": "One second later, the air in front of you bursts into fire.",
+      "beat": "the-strange-moment",
+      "chapter": 2,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l17",
+      "speaker": "narrator",
+      "text": "Your window glows white. The whole ship shakes. Outside, it's hotter than the surface of the Sun.",
+      "beat": "the-strange-moment",
+      "chapter": 2,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l18",
+      "speaker": "narrator",
+      "text": "And then, just as suddenly, it's over.",
+      "beat": "the-strange-moment",
+      "chapter": 2,
+      "speed": 0.93,
+      "pauseAfterMs": 1800
+    },
+    {
+      "id": "l19",
+      "speaker": "narrator",
+      "text": "One minute later, the fire is gone.",
+      "beat": "the-true-story",
+      "chapter": 3,
+      "speed": 0.93,
+      "pauseAfterMs": 1800
+    },
+    {
+      "id": "l20",
+      "speaker": "narrator",
+      "text": "You're drifting down through a pale, freezing sky. Around you are white clouds of frozen ammonia, the sharp-smelling chemical in some cleaning liquids. It's colder here than anywhere on Earth.",
+      "beat": "the-true-story",
+      "chapter": 3,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l21",
+      "speaker": "narrator",
+      "text": "You feel heavy. Now the air is holding your ship up, and you feel how hard Jupiter pulls: two and a half times harder than Earth. Your arms feel like they're full of sand.",
+      "beat": "the-true-story",
+      "chapter": 3,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l22",
+      "speaker": "narrator",
+      "text": "You sink through the white clouds, into a brown layer below, and then into darker, taller clouds made of water.",
+      "beat": "the-true-story",
+      "chapter": 3,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l23",
+      "speaker": "narrator",
+      "text": "And now you hear it. Thunder.",
+      "beat": "the-true-story",
+      "chapter": 3,
+      "speed": 0.93,
+      "pauseAfterMs": 1800
+    },
+    {
+      "id": "l24",
+      "speaker": "narrator",
+      "text": "Lightning flashes all around you, above you and below you.",
+      "beat": "the-true-story",
+      "chapter": 3,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l25",
+      "speaker": "narrator",
+      "text": "Something hits your window. Then again. Hailstones, as big as a softball, made of slush: water and ammonia mixed together. Scientists call them mushballs.",
+      "beat": "the-true-story",
+      "chapter": 3,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l26",
+      "speaker": "narrator",
+      "text": "They're falling with you. Down, into the dark.",
+      "beat": "the-true-story",
+      "chapter": 3,
+      "speed": 0.93,
+      "pauseAfterMs": 1800
+    },
+    {
+      "id": "l27",
+      "speaker": "narrator",
+      "text": "One hour later, the light from above is almost gone.",
+      "beat": "the-true-story",
+      "chapter": 4,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l28",
+      "speaker": "narrator",
+      "text": "The air outside is thick now, and it's getting hot. It's pressing on your ship twenty times harder than the air on Earth presses on you.",
+      "beat": "the-true-story",
+      "chapter": 4,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l29",
+      "speaker": "narrator",
+      "text": "No machine has ever sent us a message from deeper than this.",
+      "beat": "the-true-story",
+      "chapter": 4,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l30",
+      "speaker": "narrator",
+      "text": "In 1995, a small robot spacecraft called Galileo fell through these same clouds. It hung on a parachute, sending messages home for about an hour. Right about here, at this depth and this heat, its radio went silent. Then it melted, and then it turned into gas.",
+      "beat": "the-true-story",
+      "chapter": 4,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l31",
+      "speaker": "narrator",
+      "text": "Nobody has ever seen what's below you.",
+      "beat": "the-true-story",
+      "chapter": 4,
+      "speed": 0.93,
+      "pauseAfterMs": 1800
+    },
+    {
+      "id": "l32",
+      "speaker": "narrator",
+      "text": "Everything we know about the rest of Jupiter comes from watching it from outside, and measuring how it pulls on the spacecraft that fly past it.",
+      "beat": "the-true-story",
+      "chapter": 4,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l33",
+      "speaker": "narrator",
+      "text": "Your ship keeps going. Past the deepest place we've ever heard from.",
+      "beat": "the-true-story",
+      "chapter": 4,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l34",
+      "speaker": "narrator",
+      "text": "Hours later, it's completely dark.",
+      "beat": "the-hidden-rule",
+      "chapter": 5,
+      "speed": 0.93,
+      "pauseAfterMs": 1800
+    },
+    {
+      "id": "l35",
+      "speaker": "narrator",
+      "text": "You switch on your ship's lights. Outside, the air is squeezed so tight that it starts to feel like a liquid. Your lights don't reach far. It's like sinking through thick, hot fog.",
+      "beat": "the-hidden-rule",
+      "chapter": 5,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l36",
+      "speaker": "narrator",
+      "text": "You wait for the moment you splash into an ocean. It never comes.",
+      "beat": "the-hidden-rule",
+      "chapter": 5,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l37",
+      "speaker": "narrator",
+      "text": "That's the strange thing about Jupiter. There's no line where the sky stops and the sea begins. The gas just keeps getting thicker and hotter, until somewhere around you, without you noticing, it has become a sea.",
+      "beat": "the-hidden-rule",
+      "chapter": 5,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l38",
+      "speaker": "narrator",
+      "text": "Far above you, the stripes you saw from space are still racing around the planet. They reach about three thousand kilometres down. Below that, everything turns together, like one giant spinning ball.",
+      "beat": "the-hidden-rule",
+      "chapter": 5,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l39",
+      "speaker": "narrator",
+      "text": "Outside your window, it's now hotter than lava. And you're still falling.",
+      "beat": "the-hidden-rule",
+      "chapter": 5,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l40",
+      "speaker": "narrator",
+      "text": "Much later, thousands of kilometres down, the pressure outside is more than a million times Earth's air.",
+      "beat": "the-hidden-rule",
+      "chapter": 6,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l41",
+      "speaker": "narrator",
+      "text": "And here, something strange happens.",
+      "beat": "the-hidden-rule",
+      "chapter": 6,
+      "speed": 0.93,
+      "pauseAfterMs": 1800
+    },
+    {
+      "id": "l42",
+      "speaker": "narrator",
+      "text": "Hydrogen, the lightest gas there is, is squeezed so hard that it turns into metal. A liquid metal, flowing all around you, carrying electricity.",
+      "beat": "the-hidden-rule",
+      "chapter": 6,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l43",
+      "speaker": "narrator",
+      "text": "Your ship is now sinking through an ocean of metal, deeper than any ocean on Earth, wrapped all the way around the planet.",
+      "beat": "the-hidden-rule",
+      "chapter": 6,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l44",
+      "speaker": "narrator",
+      "text": "As this metal swirls, it turns Jupiter into a giant magnet, the strongest of any planet. Its invisible magnetic bubble is so big that if we could see it from Earth, it would look bigger than the full Moon.",
+      "beat": "the-hidden-rule",
+      "chapter": 6,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l45",
+      "speaker": "narrator",
+      "text": "And something else is falling with you. Rain.",
+      "beat": "the-hidden-rule",
+      "chapter": 6,
+      "speed": 0.93,
+      "pauseAfterMs": 1800
+    },
+    {
+      "id": "l46",
+      "speaker": "narrator",
+      "text": "Not water. Helium, the gas we put in party balloons. Down here, scientists think, helium can't mix with the metal. So it gathers into drops, and the drops fall, like rain, deeper into the planet.",
+      "beat": "the-hidden-rule",
+      "chapter": 6,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l47",
+      "speaker": "narrator",
+      "text": "Days later, you're tens of thousands of kilometres down. Outside, it's hotter than the surface of the Sun.",
+      "beat": "the-twist",
+      "chapter": 7,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l48",
+      "speaker": "narrator",
+      "text": "You're waiting to hit the core. For a long time, that's what scientists expected you'd find down here: a solid ball of rock and ice, a few times bigger than Earth.",
+      "beat": "the-twist",
+      "chapter": 7,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l49",
+      "speaker": "narrator",
+      "text": "But there's nothing to hit.",
+      "beat": "the-twist",
+      "chapter": 7,
+      "speed": 0.93,
+      "pauseAfterMs": 1800
+    },
+    {
+      "id": "l50",
+      "speaker": "narrator",
+      "text": "When NASA's Juno spacecraft measured Jupiter's pull very carefully, it found that the rock and ice don't seem to be packed into a ball at all. They seem to be spread out, mixed into the metal, across a huge part of the planet.",
+      "beat": "the-twist",
+      "chapter": 7,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l51",
+      "speaker": "narrator",
+      "text": "Scientists call it a fuzzy core. All around you, the metal just gets heavier and heavier. Nobody knows if there's anything solid down here at all.",
+      "beat": "the-twist",
+      "chapter": 7,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l52",
+      "speaker": "narrator",
+      "text": "Why is it like this? Nobody knows for sure. Scientists once thought another planet might have crashed into Jupiter and mixed up its middle. But newer research suggests Jupiter may have grown this way from the very beginning.",
+      "beat": "the-twist",
+      "chapter": 7,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l53",
+      "speaker": "narrator",
+      "text": "And then, finally, your ship slows down. It stops.",
+      "beat": "the-twist",
+      "chapter": 8,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l54",
+      "speaker": "narrator",
+      "text": "You've reached the very centre of Jupiter, seventy thousand kilometres below the clouds.",
+      "beat": "the-twist",
+      "chapter": 8,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l55",
+      "speaker": "narrator",
+      "text": "You didn't hit the ground. Down here, Jupiter pulls on you equally from every side. There's nowhere left to fall. Every direction is now up. The whole planet is above you, pressing in from every side, tens of millions of times harder than Earth's air.",
+      "beat": "the-twist",
+      "chapter": 8,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l56",
+      "speaker": "narrator",
+      "text": "Not a single ray of sunlight reaches you here. It's thousands of degrees hotter than the surface of the Sun. And completely silent.",
+      "beat": "the-twist",
+      "chapter": 8,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l57",
+      "speaker": "narrator",
+      "text": "People sometimes call Jupiter a failed star, but it would need to be eighty times heavier to start burning like the Sun.",
+      "beat": "the-twist",
+      "chapter": 8,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l58",
+      "speaker": "narrator",
+      "text": "Still, down here, you can feel it glowing. Jupiter is still hot from when it was born, so hot that it gives off more heat than it gets from the Sun.",
+      "beat": "the-twist",
+      "chapter": 8,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l59",
+      "speaker": "narrator",
+      "text": "Look up, through all that metal and fog and cloud, toward the sky you came from.",
+      "beat": "the-rule",
+      "chapter": 9,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l60",
+      "speaker": "narrator",
+      "text": "Jupiter was one of the first planets to form. It grew so big that its pull reached across the whole young solar system. Some scientists think it moved around in those early days, pushing rock and ice out of its way, and helped decide where planets like Earth would form.",
+      "beat": "the-rule",
+      "chapter": 9,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l61",
+      "speaker": "narrator",
+      "text": "Even now, it throws comets around. Some away from us. Some toward us.",
+      "beat": "the-rule",
+      "chapter": 9,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l62",
+      "speaker": "narrator",
+      "text": "So the giant you just fell through, with its storms, its sea with no surface, its ocean of metal and its fuzzy core, may be part of the reason Earth is where it is.",
+      "beat": "the-rule",
+      "chapter": 9,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l63",
+      "speaker": "narrator",
+      "text": "Next time you see a bright, steady point of light in the night sky, it might be Jupiter.",
+      "beat": "the-rule",
+      "chapter": 9,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l64",
+      "speaker": "narrator",
+      "text": "Somewhere under those clouds, right now, it may be raining helium.",
+      "beat": "the-rule",
+      "chapter": 9,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l65",
+      "speaker": "narrator",
+      "text": "And there is no ground. Only deeper.",
+      "beat": "the-rule",
+      "chapter": 9,
+      "speed": 0.93,
+      "pauseAfterMs": 1800
+    }
+  ],
+  "changes": [
+    "2026-11-28: from script-v6.md, one line per paragraph, nine parts; short lines get a longer breath."
+  ]
+}

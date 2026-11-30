@@ -1,0 +1,1022 @@
+{
+  "version": 1,
+  "title": "What If the Moon Never Formed?",
+  "request": "Biku's Rule Zero script ('make the short on that given script', 2026-11-18), checked against the guide v4.4 (script-check.md). He chose the plain first line ('Take away the Moon, and the way Earth leans could start to change': option 1, after asking what 'tilt' and 'wander' meant), kept 'simulated' and 'Picture Earth with no tilt', and the check's added links (life runs on the seasons like a clock; why the slow change matters; the crops that grow your food).",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "style": "ink-stick",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "seed": 46886,
+  "finish": {
+    "acting": "gentle",
+    "onTwos": false,
+    "shadows": true,
+    "grain": 0.25,
+    "vignette": 0.2,
+    "boil": 0.1
+  },
+  "sources": [
+    "Laskar, Joutel and Robutel, 'Stabilization of the Earth's obliquity by the Moon', Nature 361, 615, 1993: with the Moon the tilt varies about 1.3 degrees either side of 23.3; without it the chaotic zone runs from nearly 0 to about 85 degrees.",
+    "Lissauer and others, NASA Ames abstract 'Obliquity Variations of Extrasolar Terrestrial Planets', NTRS 20040068133, 2004: a moonless Earth's tilt 'appears to be confined to the range of approximately 12 - 38 degrees' over 100 million years (tentative, so said as 'might').",
+    "Lissauer, Barnes and Chambers, 'Obliquity variations of a moonless Earth', Icarus 217, 77, 2012: moonless Earths simulated for up to 4 billion years.",
+    "Space.com, 'Earth's Moon May Not Be Critical to Life': the time scale, hundreds of thousands of years.",
+    "Barnes and others, 'Exo-Milankovitch Cycles I', arXiv 1712.10060, 2017: with the Moon about 2.5 degrees over about 40,000 years; without it about 20 degrees over about 1 million years.",
+    "Li and Batygin, 2014: a moonless Earth's tilt changes chaotically but slowly.",
+    "Kreyche and others, arXiv 2003.13864, 2020: near 90 degrees the poles get extreme seasons and the equator the least sunlight; at 85 degrees the summer pole's day gets about three times the equator's best (geometry, without air or ice).",
+    "Armstrong and others, Astrobiology, 2014: large tilt swings need not end habitability (supports 'neither answer looks like a dead planet', no more).",
+    "Simplified: the Moon steadies the tilt by speeding up the axis's own wobble, said as holding it against the planets' tugs; birds time their flights by day length and also by temperature and food."
+  ],
+  "appliedLessons": [],
+  "cast": [
+    {
+      "id": "saint",
+      "name": "The Saint",
+      "voice": "saint"
+    },
+    {
+      "id": "copycat",
+      "name": "The Copycat",
+      "voice": "copycat"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "chapter": 1,
+      "beat": "the-strange-moment",
+      "mood": "curious",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l01",
+          "speaker": "narrator",
+          "text": "Take away the *Moon*, and the way Earth leans could start to change.",
+          "speed": 0.95
+        },
+        {
+          "id": "l02",
+          "speaker": "narrator",
+          "text": "Scientists still disagree on how *far*."
+        },
+        {
+          "id": "l03",
+          "speaker": "narrator",
+          "text": "That disagreement is the *best* part.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "id": "l04",
+          "speaker": "narrator",
+          "text": "Earth spins leaning over by *twenty-three* degrees, about a quarter of the way to lying on its side."
+        },
+        {
+          "id": "l05",
+          "speaker": "narrator",
+          "text": "That lean is called its tilt, and it makes the *seasons*."
+        },
+        {
+          "id": "l06",
+          "speaker": "narrator",
+          "text": "Your half of the world leans toward the Sun in *summer*, and away in winter."
+        },
+        {
+          "id": "l07",
+          "speaker": "narrator",
+          "text": "You might think the tilt is just *built in*."
+        },
+        {
+          "id": "l08",
+          "speaker": "narrator",
+          "text": "But *nothing* locks it in place.",
+          "say": "But... nothing locks it in place."
+        },
+        {
+          "id": "l09",
+          "speaker": "narrator",
+          "text": "So how *far* would it change without the Moon?",
+          "pauseAfterMs": 700
+        }
+      ],
+      "shots": [
+        {
+          "id": "s1a",
+          "line": "l01",
+          "words": "Take away the *Moon*,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "overlay": {
+            "kind": "title",
+            "text": "What If the Moon Never Formed?"
+          },
+          "transition": "cut"
+        },
+        {
+          "id": "s1b",
+          "line": "l01",
+          "words": "and the way Earth leans could start to change.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1c",
+          "line": "l02",
+          "words": "Scientists still disagree on how *far*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1d",
+          "line": "l03",
+          "words": "That disagreement is the *best* part.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1e",
+          "line": "l04",
+          "words": "Earth spins leaning over by *twenty-three* degrees,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1f",
+          "line": "l04",
+          "words": "about a quarter of the way to lying on its side.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1g",
+          "line": "l05",
+          "words": "That lean is called its tilt, and it makes the *seasons*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1h",
+          "line": "l06",
+          "words": "Your half of the world leans toward the Sun in *summer*,",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1i",
+          "line": "l06",
+          "words": "and away in winter.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1j",
+          "line": "l07",
+          "words": "You might think the tilt is just *built in*.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1k",
+          "line": "l08",
+          "words": "But *nothing* locks it in place.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1l",
+          "line": "l09",
+          "words": "So how *far* would it change without the Moon?",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "chapter": 1,
+      "beat": "the-true-story",
+      "mood": "curious",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l10",
+          "speaker": "narrator",
+          "text": "In *1993*, astronomer Jacques Laskar's team simulated an Earth with no Moon."
+        },
+        {
+          "id": "l11",
+          "speaker": "narrator",
+          "text": "They found the *Moon's* pull holds Earth's tilt steady against the tugs of the other planets."
+        }
+      ],
+      "shots": [
+        {
+          "id": "s2a",
+          "line": "l10",
+          "words": "In *1993*, astronomer Jacques Laskar's team simulated an Earth with no Moon.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s2b",
+          "line": "l11",
+          "words": "They found the *Moon's* pull holds Earth's tilt steady",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s2c",
+          "line": "l11",
+          "words": "against the tugs of the other planets.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "chapter": 2,
+      "beat": "the-true-story",
+      "mood": "curious",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l12",
+          "speaker": "narrator",
+          "text": "With the Moon, the tilt drifts only a *degree* or so, over tens of thousands of years."
+        }
+      ],
+      "shots": [
+        {
+          "id": "s3a",
+          "line": "l12",
+          "words": "With the Moon, the tilt drifts only a *degree* or so,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3b",
+          "line": "l12",
+          "words": "over tens of thousands of years.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "chapter": 2,
+      "beat": "the-hidden-rule",
+      "mood": "curious",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l13",
+          "speaker": "narrator",
+          "text": "But without the Moon, nothing stops those *tugs*."
+        },
+        {
+          "id": "l14",
+          "speaker": "saint",
+          "text": "Don't mind *me*."
+        },
+        {
+          "id": "l15",
+          "speaker": "narrator",
+          "text": "So the tilt could swing from nearly *zero* to about eighty-five degrees, almost lying on its side."
+        },
+        {
+          "id": "l16",
+          "speaker": "narrator",
+          "text": "So at *midsummer*, a pole would get more sunlight than the equator ever does.",
+          "pauseAfterMs": 1400
+        }
+      ],
+      "shots": [
+        {
+          "id": "s4a",
+          "line": "l13",
+          "words": "But without the Moon, nothing stops those *tugs*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s4b",
+          "line": "l14",
+          "words": "Don't mind *me*.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [
+            {
+              "character": "saint",
+              "pose": "stand",
+              "expression": "todo",
+              "facing": "right",
+              "headTurn": "three-quarter",
+              "lookAt": "ahead",
+              "back": false,
+              "then": []
+            }
+          ],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s4c",
+          "line": "l15",
+          "words": "So the tilt could swing from nearly *zero* to about eighty-five degrees,",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s4d",
+          "line": "l15",
+          "words": "almost lying on its side.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s4e",
+          "line": "l16",
+          "words": "So at *midsummer*, a pole would get more sunlight",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s4f",
+          "line": "l16",
+          "words": "than the equator ever does.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "chapter": 2,
+      "beat": "the-twist",
+      "mood": "tense",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l17",
+          "speaker": "narrator",
+          "text": "But when a *NASA* team ran the simulation again, the swing shrank."
+        },
+        {
+          "id": "l18",
+          "speaker": "narrator",
+          "text": "They found the tilt might stay between about *twelve* and thirty-eight degrees, for a hundred million years."
+        },
+        {
+          "id": "l19",
+          "speaker": "narrator",
+          "text": "Either way, the tilt would move *slowly*, over hundreds of thousands of years."
+        },
+        {
+          "id": "l20",
+          "speaker": "narrator",
+          "text": "Neither answer looks like a *dead* planet.",
+          "speed": 0.92,
+          "pauseAfterMs": 900
+        }
+      ],
+      "shots": [
+        {
+          "id": "s5a",
+          "line": "l17",
+          "words": "But when a *NASA* team ran the simulation again, the swing shrank.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s5b",
+          "line": "l18",
+          "words": "They found the tilt might stay between about *twelve* and thirty-eight degrees,",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s5c",
+          "line": "l18",
+          "words": "for a hundred million years.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s5d",
+          "line": "l19",
+          "words": "Either way, the tilt would move *slowly*,",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s5e",
+          "line": "l19",
+          "words": "over hundreds of thousands of years.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s5f",
+          "line": "l20",
+          "words": "Neither answer looks like a *dead* planet.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "chapter": 3,
+      "beat": "the-rule",
+      "mood": "hope",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l21",
+          "speaker": "narrator",
+          "text": "But the tilt still matters to *you*, because life runs on the seasons like a clock."
+        },
+        {
+          "id": "l22",
+          "speaker": "narrator",
+          "text": "Right now, *somewhere*, a bird is leaving because the days are getting shorter."
+        },
+        {
+          "id": "l23",
+          "speaker": "narrator",
+          "text": "It leaves when it left last year, because the seasons are a *rhythm* it has learned."
+        },
+        {
+          "id": "l24",
+          "speaker": "copycat",
+          "text": "Works every *time*.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "id": "l25",
+          "speaker": "narrator",
+          "text": "Picture Earth with no *tilt*: every day the same length."
+        },
+        {
+          "id": "l26",
+          "speaker": "narrator",
+          "text": "How would that *bird* know when to go?",
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "l27",
+          "speaker": "narrator",
+          "text": "Life can only learn a *rhythm* that stays the same long enough.",
+          "speed": 0.9,
+          "say": "Life can only learn... a rhythm that stays the same long enough."
+        },
+        {
+          "id": "l28",
+          "speaker": "narrator",
+          "text": "That is why the slow change *matters*."
+        },
+        {
+          "id": "l29",
+          "speaker": "narrator",
+          "text": "Even on a wild Earth, the seasons would repeat for thousands of *generations*."
+        },
+        {
+          "id": "l30",
+          "speaker": "narrator",
+          "text": "It is true for that bird, for the crops that grow your food, and for all *life*."
+        },
+        {
+          "id": "l31",
+          "speaker": "narrator",
+          "text": "Take away the *Moon*, and the tilt may change a little or a lot, and nobody knows which.",
+          "speed": 0.88,
+          "pauseAfterMs": 1200
+        }
+      ],
+      "shots": [
+        {
+          "id": "s6a",
+          "line": "l21",
+          "words": "But the tilt still matters to *you*,",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6b",
+          "line": "l21",
+          "words": "because life runs on the seasons like a clock.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6c",
+          "line": "l22",
+          "words": "Right now, *somewhere*, a bird is leaving",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6d",
+          "line": "l22",
+          "words": "because the days are getting shorter.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6e",
+          "line": "l23",
+          "words": "It leaves when it left last year,",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6f",
+          "line": "l23",
+          "words": "because the seasons are a *rhythm* it has learned.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6g",
+          "line": "l24",
+          "words": "Works every *time*.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [
+            {
+              "character": "copycat",
+              "pose": "stand",
+              "expression": "todo",
+              "facing": "right",
+              "headTurn": "three-quarter",
+              "lookAt": "ahead",
+              "back": false,
+              "then": []
+            }
+          ],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6h",
+          "line": "l25",
+          "words": "Picture Earth with no *tilt*: every day the same length.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6i",
+          "line": "l26",
+          "words": "How would that *bird* know when to go?",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6j",
+          "line": "l27",
+          "words": "Life can only learn a *rhythm* that",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6k",
+          "line": "l27",
+          "words": "stays the same long enough.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6l",
+          "line": "l28",
+          "words": "That is why the slow change *matters*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6m",
+          "line": "l29",
+          "words": "Even on a wild Earth,",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6n",
+          "line": "l29",
+          "words": "the seasons would repeat for thousands of *generations*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6o",
+          "line": "l30",
+          "words": "It is true for that bird,",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6p",
+          "line": "l30",
+          "words": "for the crops that grow your food, and for all *life*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6q",
+          "line": "l31",
+          "words": "Take away the *Moon*, and the tilt may change a little",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6r",
+          "line": "l31",
+          "words": "or a lot, and nobody knows which.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    }
+  ]
+}

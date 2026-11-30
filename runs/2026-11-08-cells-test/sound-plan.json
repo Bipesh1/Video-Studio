@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "score": {
+    "seed": 30,
+    "shift": 0,
+    "tempo": 1.0,
+    "palette": "body",
+    "profile": "short",
+    "style": "atmos"
+  },
+  "durationMs": 13525,
+  "music": [
+    {
+      "mood": "curious",
+      "startMs": 0
+    },
+    {
+      "mood": "unease",
+      "startMs": 8571
+    }
+  ],
+  "sfx": [
+    {
+      "name": "dream",
+      "atMs": 0,
+      "durationMs": 13525,
+      "gainDb": 0,
+      "pan": 0,
+      "seed": 1
+    },
+    {
+      "name": "bloom",
+      "atMs": 1380,
+      "gainDb": -9,
+      "pan": 0,
+      "seed": 2
+    },
+    {
+      "name": "swish",
+      "atMs": 680,
+      "gainDb": -10,
+      "pan": 0,
+      "seed": 3
+    },
+    {
+      "name": "glint",
+      "atMs": 5257,
+      "gainDb": -12,
+      "pan": 0.2,
+      "seed": 4
+    },
+    {
+      "name": "glint",
+      "atMs": 6757,
+      "gainDb": -13,
+      "pan": -0.2,
+      "seed": 5
+    },
+    {
+      "name": "rise",
+      "atMs": 8691,
+      "gainDb": -6,
+      "pan": 0,
+      "seed": 6
+    },
+    {
+      "name": "bloom",
+      "atMs": 10312,
+      "gainDb": -8,
+      "pan": 0,
+      "seed": 7
+    }
+  ],
+  "musicGainDb": 0,
+  "hush": [
+    {
+      "fromMs": 7971,
+      "toMs": 9591,
+      "sharp": true
+    }
+  ]
+}

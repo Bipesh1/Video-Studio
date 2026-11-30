@@ -1,0 +1,283 @@
+{
+  "version": 1,
+  "score": {
+    "seed": 23632,
+    "shift": -3,
+    "tempo": 0.97,
+    "palette": "mystery",
+    "profile": "long",
+    "style": "cinema"
+  },
+  "music": [
+    {
+      "mood": "reflective",
+      "startMs": 0
+    },
+    {
+      "mood": "tense",
+      "startMs": 7640
+    },
+    {
+      "mood": "unease",
+      "startMs": 16267
+    },
+    {
+      "mood": "aftermath",
+      "startMs": 23490
+    },
+    {
+      "mood": "closing-in",
+      "startMs": 34443
+    }
+  ],
+  "sfx": [
+    {
+      "name": "hum",
+      "atMs": 0,
+      "durationMs": 16567,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 0
+    },
+    {
+      "name": "rocket",
+      "atMs": 300,
+      "durationMs": 12500,
+      "gainDb": -12,
+      "pan": 0,
+      "seed": 1
+    },
+    {
+      "name": "rise",
+      "atMs": 300,
+      "gainDb": -6,
+      "pan": 0,
+      "seed": 2
+    },
+    {
+      "name": "blip",
+      "atMs": 1440,
+      "gainDb": -6,
+      "pan": -0.6,
+      "seed": 3
+    },
+    {
+      "name": "blip",
+      "atMs": 3300,
+      "gainDb": -6,
+      "pan": -0.6,
+      "seed": 4
+    },
+    {
+      "name": "swish",
+      "atMs": 5480,
+      "gainDb": -4,
+      "pan": 0,
+      "seed": 6
+    },
+    {
+      "name": "thunder",
+      "atMs": 5760,
+      "gainDb": -16,
+      "pan": -0.4,
+      "seed": 5
+    },
+    {
+      "name": "swish",
+      "atMs": 6220,
+      "gainDb": -6,
+      "pan": 0.4,
+      "seed": 7
+    },
+    {
+      "name": "thunder",
+      "atMs": 6720,
+      "gainDb": -18,
+      "pan": 0.5,
+      "seed": 8
+    },
+    {
+      "name": "alarm",
+      "atMs": 8510,
+      "durationMs": 5200,
+      "gainDb": 0,
+      "pan": 0,
+      "seed": 9
+    },
+    {
+      "name": "clunk",
+      "atMs": 8510,
+      "gainDb": -4,
+      "pan": 0,
+      "seed": 10
+    },
+    {
+      "name": "click",
+      "atMs": 12390,
+      "gainDb": -3,
+      "pan": -0.7,
+      "seed": 11
+    },
+    {
+      "name": "click",
+      "atMs": 12650,
+      "gainDb": -4,
+      "pan": 0.5,
+      "seed": 12
+    },
+    {
+      "name": "click",
+      "atMs": 12670,
+      "gainDb": -3,
+      "pan": 0.1,
+      "seed": 13
+    },
+    {
+      "name": "click",
+      "atMs": 14410,
+      "gainDb": -4,
+      "pan": -0.4,
+      "seed": 14
+    },
+    {
+      "name": "boom",
+      "atMs": 14930,
+      "gainDb": -8,
+      "pan": 0,
+      "seed": 15
+    },
+    {
+      "name": "rocket",
+      "atMs": 16567,
+      "durationMs": 5722,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 16
+    },
+    {
+      "name": "whoosh",
+      "atMs": 17017,
+      "gainDb": 0,
+      "pan": 0,
+      "seed": 17
+    },
+    {
+      "name": "thunder",
+      "atMs": 20377,
+      "gainDb": -10,
+      "pan": 0,
+      "seed": 18
+    },
+    {
+      "name": "rise",
+      "atMs": 20837,
+      "gainDb": -2,
+      "pan": 0,
+      "seed": 19
+    },
+    {
+      "name": "boom",
+      "atMs": 21137,
+      "gainDb": -6,
+      "pan": 0,
+      "seed": 20
+    },
+    {
+      "name": "rocket",
+      "atMs": 22449,
+      "durationMs": 1800,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 22
+    },
+    {
+      "name": "clunk",
+      "atMs": 22641,
+      "gainDb": 2,
+      "pan": 0,
+      "seed": 21
+    },
+    {
+      "name": "heartbeat",
+      "atMs": 23790,
+      "durationMs": 11500,
+      "gainDb": -6,
+      "pan": 0,
+      "seed": 23
+    },
+    {
+      "name": "boom",
+      "atMs": 25370,
+      "gainDb": -4,
+      "pan": 0,
+      "seed": 24
+    },
+    {
+      "name": "rise",
+      "atMs": 27988,
+      "gainDb": 0,
+      "pan": 0,
+      "seed": 25
+    },
+    {
+      "name": "swish",
+      "atMs": 30088,
+      "gainDb": -4,
+      "pan": -0.5,
+      "seed": 26
+    },
+    {
+      "name": "whoosh",
+      "atMs": 31068,
+      "gainDb": -2,
+      "pan": 0.4,
+      "seed": 27
+    },
+    {
+      "name": "dream",
+      "atMs": 32763,
+      "durationMs": 4200,
+      "gainDb": -2,
+      "pan": 0,
+      "seed": 28
+    },
+    {
+      "name": "heartbeat-rising",
+      "atMs": 35043,
+      "durationMs": 6000,
+      "gainDb": -4,
+      "pan": 0,
+      "seed": 29
+    },
+    {
+      "name": "whoosh",
+      "atMs": 35343,
+      "gainDb": -4,
+      "pan": -0.6,
+      "seed": 30
+    },
+    {
+      "name": "whoosh",
+      "atMs": 36043,
+      "gainDb": -2,
+      "pan": 0.6,
+      "seed": 31
+    },
+    {
+      "name": "whoosh",
+      "atMs": 37583,
+      "gainDb": 0,
+      "pan": -0.2,
+      "seed": 32
+    },
+    {
+      "name": "rise",
+      "atMs": 38203,
+      "gainDb": 0,
+      "pan": 0,
+      "seed": 33
+    }
+  ],
+  "musicGainDb": 0,
+  "hush": []
+}

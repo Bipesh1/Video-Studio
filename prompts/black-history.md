@@ -1,8 +1,10 @@
 # Black history page: how to write a script
 
-## Script guide (v1.0, 2026-10-24)
+## Script guide (v1.1, 2026-11-11)
 
 For Biku: paste everything under the line into whichever AI writes the script (one that can search the web, if you can), and fill in the INPUTS at the bottom. This page is its own: nothing from What's the Catch? or the game theory videos applies here.
+
+What changed from v1.0 (2026-11-11): Biku asked that every script be well structured, the way the best explainers and storytellers build theirs (`knowledge/playbooks/explainer-scripts.md`). A true story keeps its own shapes (section 4); under them now runs the chain every strong script uses: each event caused by the one before ("but" and "so", never "and then", the rule Trey Parker and Matt Stone gave for any story), one question the viewer holds from the first seconds and the ending that answers it, every word explained where it first appears. Sections 3, 4 and 6 say how. v1.0 is in `prompts/old/black-history-v1.0.md`.
 
 ---
 
@@ -45,11 +47,14 @@ Good stories for this page (see `prompts/black-history-topics.md`): escapes and 
 4. Numbers said the way people say them, with what they count.
 5. Specialist words explained in the same sentence ("the Union blockade, the Northern warships waiting outside the harbor").
 6. Use the words of the time only where needed and explained; never use slurs, even quoted.
-7. No em dashes, no emoji. Mark one important word a line with asterisks for the captions.
+7. **But and so, never "and then."** Each event is caused by the one before or pushes back against it ("so he...", "but the guard..."). If a line only follows ("and then"), cut it or rewrite it. Every link is said aloud.
+8. **Verbs a person could draw:** "he steers the ship past the fort", never "he handles it".
+9. **Every "how?" the story raises is answered** a line or two later (how did he get the uniform? how did they pass the guns?).
+10. No em dashes, no emoji. Mark one important word a line with asterisks for the captions.
 
 ## 4. The shape: chosen for the story
 
-Only two things are fixed: **the boldest true moment comes first, and what happened next comes last.** Between them, use what this story needs, never the same build twice in a row:
+Only two things are fixed: **the boldest true moment comes first, and what happened next comes last.** Under every shape the sentences go in this order: the boldest moment (one sentence); by ten seconds, who, where, when and what they want or risk; **the one question the viewer will hold, said aloud or made plain** ("Could an enslaved man steal a warship?"); then the events, each caused by the one before; one turn; and an ending that answers that question in one plain sentence. Between them, use what this story needs, never the same build twice in a row:
 
 | Shape                 | Good for                                   | How it goes                                                                    |
 | --------------------- | ------------------------------------------ | ------------------------------------------------------------------------------ |
@@ -82,8 +87,10 @@ Hardship is shown by its traces, never in detail (see the page's style guide).
 3. Do I know who, where and when by ten seconds?
 4. Is the person the one acting in the story, not only suffering?
 5. Is anything played for shock or laughs that should not be?
-6. Is it about 180 to 220 words, and does the ending say what happened next?
+6. Is it about 180 to 220 words with no step cut to get there (longer is fine when every line is needed; Biku, 2026-11-14: "don't cut the words to fit the time duration"), and does the ending say what happened next?
 7. Does every line name what its picture shows?
+8. **The chain:** is every line joined to the one before by "but" or "so", with no "and then" and no missing step? Is every "how?" the story raises answered?
+9. **The stranger, line by line:** read only the words, once each, never filling a gap with what you know; for every line write what a stranger hears, and mark any word not yet explained, any vague verb, any "it" that could point at two things, and a last line that could be read two ways. Rewrite every marked line.
 
 ## 7. The layout to deliver
 

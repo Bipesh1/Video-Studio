@@ -1,0 +1,11 @@
+
+> video-studio@0.1.0 make
+> tsx cli/src/make.ts --run=2026-11-21-plague-genes --part=3 --video
+
+part 3 of 4, 9:16: 2 scenes, 15 shots
+video: start
+bundle: start
+bundle: done in 17.8 s
+  runs\2026-11-21-plague-genes\part-3\out\plague-genes-part-3-9x16-v4.mp4: 36.73 s of video, 1080x1920, in 577.5 s (15.72 s per video second)
+  runs\2026-11-21-plague-genes\part-3\out\plague-genes-part-3-9x16-v4.srt
+video: done in 599.6 s

@@ -3,8 +3,11 @@ node_modules/
 engine/node_modules/
 cli/node_modules/
 audio/.venv/
+.venv/
+venv/
 __pycache__/
 *.pyc
+*.egg-info/
 .pytest_cache/
 
 # build output
@@ -12,7 +15,8 @@ dist/
 engine/out/
 *.tsbuildinfo
 
-# video runs: keep the data files, not the heavy media
+# video runs: keep the data files (json, md, py, txt), not the heavy media.
+# Every picture, sound and video in a run is written by the tools and can be made again.
 runs/**/audio/
 runs/**/stills/
 runs/**/preview/
@@ -20,15 +24,47 @@ runs/**/qa/
 runs/**/out/
 runs/**/*.mp4
 runs/**/*.wav
+runs/**/*.mp3
+runs/**/*.png
+runs/**/*.jpg
+runs/**/*.jpeg
+runs/**/*.webp
+runs/**/*.gif
+runs/**/*.log
 
-# large model files and caches
+# video and sound anywhere else (screen recordings, exports); the reference voices in
+# voices/samples/ and the engine's textures stay tracked
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+voices/samples/*-v[0-9]*.wav
+
+# large model files, archives and caches
 audio/models/
 .cache/
 *.sf2
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.gguf
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# secrets and local settings
+.env
+.env.*
+.claude/settings.local.json
 
 # OS and editor
 .DS_Store
 Thumbs.db
+desktop.ini
 .vscode/*
 !.vscode/settings.json
 

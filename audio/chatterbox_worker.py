@@ -157,7 +157,15 @@ def main():
         for take in range(TAKES):
             torch.manual_seed(7 + 100 * take)
             with torch.inference_mode():
-                wav = model.generate(line["say"], audio_prompt_path=line["sample"], temperature=0.8)
+                # A line's delivery (2026-10-25): expressiveness (exaggeration, 0.5 as usual) and the
+                # pace weight (cfg, 0.5 as usual; lower is slower and more deliberate).
+                wav = model.generate(
+                    line["say"],
+                    audio_prompt_path=line["sample"],
+                    temperature=0.8,
+                    exaggeration=float(line.get("exaggeration", 0.5)),
+                    cfg_weight=float(line.get("cfg", 0.5)),
+                )
             audio = trim(wav.squeeze().cpu().numpy().astype(np.float32), sr)
             got = hear({"raw": audio, "sampling_rate": sr}, return_timestamps="word")
             words = [

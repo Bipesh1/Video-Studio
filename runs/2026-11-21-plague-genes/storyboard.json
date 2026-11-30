@@ -1,0 +1,2465 @@
+{
+  "version": 1,
+  "title": "Did a Plague Rewrite Your Immune System?",
+  "request": "Biku's Rule Zero script ('make a short on this', 2026-11-22), checked against the guide v4.4 (script-check.md); he took all three of the check's additions (buried; it is saving you; two hundred people are too few).",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "style": "ink-stick",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "seed": 62661,
+  "finish": {
+    "acting": "gentle",
+    "onTwos": false,
+    "shadows": true,
+    "grain": 0.25,
+    "vignette": 0.2,
+    "boil": 0.1
+  },
+  "sources": [
+    "Klunk, Vilgalys, Demeure and colleagues, 'Evolution of immune genes is associated with the Black Death', Nature 611, 312 to 319, 2022: ancient DNA from London and Denmark before, during and after the Black Death (206 extracts); rs2549794 near ERAP2 the strongest candidate, selection coefficient about 0.4 (95 percent interval 0.19 to 0.62); the Black Death killed up to 30 to 50 percent of Afro-Eurasia; ERAP2 trims protein pieces for the immune system's killer cells; the protective version overlaps a Crohn's disease risk variant. https://pmc.ncbi.nlm.nih.gov/articles/9580435",
+    "Barton and colleagues, Matters Arising in Nature, and the reply by Vilgalys, Klunk and colleagues: too small a sample and possible batch effects, against new tests that the authors say still hold. https://pmc.ncbi.nlm.nih.gov/articles/PMC11938207/ ; https://www.johnhawks.net/p/another-look-at-selection-and-the-black-death",
+    "Cross-checks: https://thepathologist.com/diagnostics/feeling-the-selective-pressure ; https://www.sciencedaily.com/releases/2022/10/221019111321.htm"
+  ],
+  "appliedLessons": [],
+  "cast": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "chapter": 1,
+      "beat": "the-strange-moment",
+      "mood": "tense",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l01",
+          "speaker": "narrator",
+          "text": "Your immune system *may* still carry the fingerprints of the Black Death.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l02",
+          "speaker": "narrator",
+          "text": "The people it spared left you a gift, and the gift has a *price*.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l03",
+          "speaker": "narrator",
+          "text": "Normally, a plague that ended nearly seven hundred years ago is just *history*.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l04",
+          "speaker": "narrator",
+          "text": "But the people who lived through it had children, so what did they pass down to *you*?",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s01",
+          "line": "l01",
+          "words": "Your immune system *may* still carry",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat-rising",
+              "at": "start",
+              "gainDb": -12
+            },
+            {
+              "name": "boom",
+              "at": "start",
+              "gainDb": -18
+            },
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -14
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-you",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "lens",
+                "on": "immune"
+              }
+            ],
+            "title": {
+              "lines": [
+                "YOUR IMMUNE SYSTEM MAY",
+                "CARRY THE BLACK DEATH"
+              ],
+              "stress": 1,
+              "now": true
+            }
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s02",
+          "line": "l01",
+          "words": "the fingerprints of the Black Death.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "thud",
+              "at": "middle",
+              "gainDb": -11
+            },
+            {
+              "name": "whoosh",
+              "at": "end",
+              "gainDb": -14
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-cell",
+            "fly": "start",
+            "keep": [
+              "lens"
+            ],
+            "show": [
+              {
+                "item": "grip",
+                "on": "the"
+              },
+              {
+                "item": "prints",
+                "on": "fingerprints"
+              },
+              {
+                "item": "death",
+                "on": "Black"
+              }
+            ],
+            "title": {
+              "lines": [
+                "YOUR IMMUNE SYSTEM MAY",
+                "CARRY THE BLACK DEATH"
+              ],
+              "stress": 1,
+              "now": true
+            }
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s03",
+          "line": "l02",
+          "words": "The people it spared left you",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "ding",
+              "at": "start",
+              "gainDb": -20
+            },
+            {
+              "name": "whoosh",
+              "at": "middle",
+              "gainDb": -12
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-spared",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "leave",
+                "on": "spared"
+              }
+            ]
+          },
+          "ambience": "wind"
+        },
+        {
+          "id": "s04",
+          "line": "l02",
+          "words": "a gift, and the gift has a *price*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "start",
+              "gainDb": -13
+            },
+            {
+              "name": "click",
+              "at": "end",
+              "gainDb": -14
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-spared",
+            "fly": "start",
+            "keep": [
+              "leave"
+            ],
+            "show": [
+              {
+                "item": "gift2",
+                "on": "gift"
+              },
+              {
+                "item": "tag2",
+                "on": "price"
+              }
+            ]
+          },
+          "ambience": "wind"
+        },
+        {
+          "id": "s05",
+          "line": "l03",
+          "words": "Normally, a plague that ended nearly",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "tick",
+              "at": "start",
+              "gainDb": -20
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-book",
+            "fly": "start",
+            "keep": [],
+            "show": []
+          },
+          "ambience": "home"
+        },
+        {
+          "id": "s06",
+          "line": "l03",
+          "words": "seven hundred years ago is just *history*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "paper",
+              "at": "start",
+              "gainDb": -12
+            },
+            {
+              "name": "thud",
+              "at": "end",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-book",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "ago",
+                "on": "seven"
+              },
+              {
+                "item": "shut",
+                "on": "just"
+              }
+            ]
+          },
+          "ambience": "home"
+        },
+        {
+          "id": "s07",
+          "line": "l04",
+          "words": "But the people who lived through it had children,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "start",
+              "gainDb": -18
+            },
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -13
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-mother",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "give",
+                "on": "children"
+              }
+            ]
+          },
+          "ambience": "night"
+        },
+        {
+          "id": "s08",
+          "line": "l04",
+          "words": "so what did they pass down to *you*?",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": -13
+            },
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -11
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-mother",
+            "fly": "start",
+            "keep": [
+              "give"
+            ],
+            "show": [
+              {
+                "item": "hop",
+                "on": "so",
+                "cam": "p-you-end"
+              }
+            ]
+          },
+          "ambience": "night"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "chapter": 1,
+      "beat": "the-true-story",
+      "mood": "unease",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l05",
+          "speaker": "narrator",
+          "text": "To find out, scientists read the DNA of over two hundred people *buried* in London and Denmark.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l06",
+          "speaker": "narrator",
+          "text": "Some died before the plague, some *during* it, and some after.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l07",
+          "speaker": "narrator",
+          "text": "That plague killed up to *half* of all people across Europe, Asia and Africa, but some lived.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s09",
+          "line": "l05",
+          "words": "To find out, scientists read the DNA",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "blip",
+              "at": "middle",
+              "gainDb": -14
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-read",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "dna",
+                "on": "scientists"
+              }
+            ]
+          },
+          "ambience": "office"
+        },
+        {
+          "id": "s10",
+          "line": "l05",
+          "words": "of over two hundred people *buried* in London and Denmark.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "ding",
+              "at": "start",
+              "gainDb": -18
+            },
+            {
+              "name": "wind",
+              "at": "start",
+              "gainDb": -16
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-grave",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "count",
+                "on": "over"
+              }
+            ]
+          },
+          "ambience": "office"
+        },
+        {
+          "id": "s11",
+          "line": "l06",
+          "words": "Some died before the plague,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "clunk",
+              "at": "end",
+              "gainDb": -16
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-three",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "before",
+                "on": "before"
+              }
+            ]
+          },
+          "ambience": "night"
+        },
+        {
+          "id": "s12",
+          "line": "l06",
+          "words": "some *during* it, and some after.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "start",
+              "gainDb": -16
+            },
+            {
+              "name": "clunk",
+              "at": "end",
+              "gainDb": -16
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-three",
+            "fly": "start",
+            "keep": [
+              "before"
+            ],
+            "show": [
+              {
+                "item": "during",
+                "on": "during"
+              },
+              {
+                "item": "after",
+                "on": "after"
+              }
+            ]
+          },
+          "ambience": "night"
+        },
+        {
+          "id": "s13",
+          "line": "l07",
+          "words": "That plague killed up to *half* of all",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "crowd-murmur",
+              "at": "start",
+              "gainDb": -16
+            },
+            {
+              "name": "thunder",
+              "at": "middle",
+              "gainDb": -13
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "crowd",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "half",
+                "on": "killed"
+              }
+            ]
+          },
+          "ambience": "wind"
+        },
+        {
+          "id": "s14",
+          "line": "l07",
+          "words": "people across Europe, Asia and",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat-rising",
+              "at": "start",
+              "gainDb": -14
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "crowd",
+            "fly": "start",
+            "keep": [
+              "half"
+            ],
+            "show": []
+          },
+          "ambience": "wind"
+        },
+        {
+          "id": "s15",
+          "line": "l07",
+          "words": "Africa, but some lived.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -11
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "crowd-close",
+            "fly": "start",
+            "keep": [
+              "half"
+            ],
+            "show": [
+              {
+                "item": "lived",
+                "on": "some"
+              }
+            ]
+          },
+          "ambience": "wind"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "chapter": 2,
+      "beat": "the-true-story",
+      "mood": "unease",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l08",
+          "speaker": "narrator",
+          "text": "Your genes are *recipes* your cells follow, and people carry slightly different versions.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l09",
+          "speaker": "narrator",
+          "text": "After the plague, one version of an immune gene was more *common*, which suggests it saved lives.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l10",
+          "speaker": "narrator",
+          "text": "So how can a gene *save* a life?",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s16",
+          "line": "l08",
+          "words": "Your genes are *recipes* your cells",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "start",
+              "gainDb": -13
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-gene",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "page",
+                "on": "genes"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s17",
+          "line": "l08",
+          "words": "follow, and people carry slightly different versions.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "paper",
+              "at": "middle",
+              "gainDb": -13
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-gene",
+            "fly": "start",
+            "keep": [
+              "page"
+            ],
+            "show": [
+              {
+                "item": "versions2",
+                "on": "different"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s18",
+          "line": "l09",
+          "words": "After the plague, one version of an immune",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "start",
+              "gainDb": -16
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "crowd-close",
+            "fly": "start",
+            "keep": [
+              "half",
+              "lived"
+            ],
+            "show": [
+              {
+                "item": "common",
+                "on": "After"
+              }
+            ]
+          },
+          "ambience": "wind"
+        },
+        {
+          "id": "s19",
+          "line": "l09",
+          "words": "gene was more *common*, which suggests it saved lives.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "middle",
+              "gainDb": -12
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "crowd-close",
+            "fly": "start",
+            "keep": [
+              "half",
+              "lived",
+              "common"
+            ],
+            "show": [
+              {
+                "item": "glow-a",
+                "on": "suggests"
+              }
+            ]
+          },
+          "ambience": "wind"
+        },
+        {
+          "id": "s20",
+          "line": "l10",
+          "words": "So how can a gene *save* a life?",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -13
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-you",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "quiet",
+                "on": "So"
+              },
+              {
+                "item": "lens",
+                "on": "gene"
+              }
+            ]
+          },
+          "ambience": "home"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "chapter": 2,
+      "beat": "the-hidden-rule",
+      "mood": "curious",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l11",
+          "speaker": "narrator",
+          "text": "Right now, somewhere in your body, a cell is *cutting* a germ into small pieces.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l12",
+          "speaker": "narrator",
+          "text": "It pins the pieces up like wanted *posters*, so your body's police know who to hunt.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l13",
+          "speaker": "narrator",
+          "text": "It has no idea it is saving you, and nobody will *thank* it.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l14",
+          "speaker": "narrator",
+          "text": "One gene that helps with the cutting is called *ERAP2*.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s21",
+          "line": "l11",
+          "words": "Right now, somewhere in your body, a",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat-rising",
+              "at": "start",
+              "gainDb": -15
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-body",
+            "fly": "start",
+            "keep": [
+              "quiet",
+              "lens"
+            ],
+            "show": [
+              {
+                "item": "germ",
+                "on": "somewhere"
+              }
+            ],
+            "from": "p-you"
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s22",
+          "line": "l11",
+          "words": "cell is *cutting* a germ into small pieces.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "hit",
+              "at": "middle",
+              "gainDb": -12
+            },
+            {
+              "name": "click",
+              "at": "end",
+              "gainDb": -12
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-body",
+            "fly": "start",
+            "keep": [
+              "germ"
+            ],
+            "show": [
+              {
+                "item": "grab",
+                "on": "cell"
+              },
+              {
+                "item": "cut",
+                "on": "cutting"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s23",
+          "line": "l12",
+          "words": "It pins the pieces up like wanted *posters*,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "paper",
+              "at": "start",
+              "gainDb": -12
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-body",
+            "fly": "start",
+            "keep": [
+              "germ",
+              "grab",
+              "cut"
+            ],
+            "show": [
+              {
+                "item": "posters",
+                "on": "pins"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s24",
+          "line": "l12",
+          "words": "so your body's police know who to hunt.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "footsteps",
+              "at": "middle",
+              "gainDb": -13
+            },
+            {
+              "name": "whoosh",
+              "at": "end",
+              "gainDb": -12
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-body",
+            "fly": "start",
+            "keep": [
+              "germ",
+              "grab",
+              "cut",
+              "posters"
+            ],
+            "show": [
+              {
+                "item": "police",
+                "on": "police"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s25",
+          "line": "l13",
+          "words": "It has no idea it is",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "pop",
+              "at": "start",
+              "gainDb": -16
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-body",
+            "fly": "start",
+            "keep": [
+              "germ",
+              "grab",
+              "cut",
+              "posters",
+              "police"
+            ],
+            "show": [
+              {
+                "item": "shrug",
+                "on": "idea"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s26",
+          "line": "l13",
+          "words": "saving you, and nobody will *thank* it.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-body",
+            "fly": "start",
+            "keep": [
+              "germ",
+              "grab",
+              "cut",
+              "posters",
+              "police",
+              "shrug"
+            ],
+            "show": []
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s27",
+          "line": "l14",
+          "words": "One gene that helps with the cutting is called *ERAP2*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "click",
+              "at": "end",
+              "gainDb": -11
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-body-close",
+            "fly": "start",
+            "keep": [
+              "germ",
+              "grab",
+              "cut",
+              "posters",
+              "police",
+              "shrug"
+            ],
+            "show": [
+              {
+                "item": "scissors",
+                "on": "gene"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "chapter": 3,
+      "beat": "the-hidden-rule",
+      "mood": "curious",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l15",
+          "speaker": "narrator",
+          "text": "One version seems to cut the plague germ *better*, so the police can hunt it faster.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l16",
+          "speaker": "narrator",
+          "text": "People with that version from both parents were about *forty* percent more likely to survive, the study estimated.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s28",
+          "line": "l15",
+          "words": "One version seems to cut the plague germ *better*,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -14
+            },
+            {
+              "name": "click",
+              "at": "end",
+              "gainDb": -12
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-two",
+            "fly": "start",
+            "keep": [
+              "germ",
+              "grab",
+              "cut",
+              "posters",
+              "police",
+              "shrug",
+              "scissors"
+            ],
+            "show": [
+              {
+                "item": "begin",
+                "on": "One"
+              },
+              {
+                "item": "better",
+                "on": "better"
+              }
+            ],
+            "from": "p-body-close"
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s29",
+          "line": "l15",
+          "words": "so the police can hunt it faster.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "footsteps",
+              "at": "start",
+              "gainDb": -13
+            },
+            {
+              "name": "whoosh",
+              "at": "end",
+              "gainDb": -13
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-two",
+            "fly": "start",
+            "keep": [
+              "better"
+            ],
+            "show": [
+              {
+                "item": "hunt",
+                "on": "police"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s30",
+          "line": "l16",
+          "words": "People with that version from both parents",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -12
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-family",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "People"
+              },
+              {
+                "item": "both",
+                "on": "both"
+              }
+            ]
+          },
+          "ambience": "wind"
+        },
+        {
+          "id": "s31",
+          "line": "l16",
+          "words": "were about *forty* percent more likely to survive,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "thunder",
+              "at": "middle",
+              "gainDb": -16
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-odds",
+            "fly": "start",
+            "keep": [
+              "both"
+            ],
+            "show": [
+              {
+                "item": "odds",
+                "on": "forty"
+              }
+            ]
+          },
+          "ambience": "wind"
+        },
+        {
+          "id": "s32",
+          "line": "l16",
+          "words": "the study estimated.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "ding",
+              "at": "start",
+              "gainDb": -16
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-odds",
+            "fly": "start",
+            "keep": [
+              "both",
+              "odds"
+            ],
+            "show": []
+          },
+          "ambience": "wind"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "chapter": 3,
+      "beat": "the-twist",
+      "mood": "tense",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l17",
+          "speaker": "narrator",
+          "text": "Picture one woman in London in 1349, holding her *newborn*.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l18",
+          "speaker": "narrator",
+          "text": "Say the better version *saved* her, so her baby got it too.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l19",
+          "speaker": "narrator",
+          "text": "About twenty generations later, the line ends with *you*, and you may carry it too.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l20",
+          "speaker": "narrator",
+          "text": "But the same version also raises the risk of *Crohn's* disease, where the body attacks its own gut.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l21",
+          "speaker": "narrator",
+          "text": "No one knows exactly why, but police who hunt hard can pick the *wrong* target.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s33",
+          "line": "l17",
+          "words": "Picture one woman in London in 1349, holding her *newborn*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -14
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-nest-close",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "Picture"
+              },
+              {
+                "item": "newborn",
+                "on": "newborn"
+              }
+            ],
+            "from": "p-nest"
+          },
+          "ambience": "night"
+        },
+        {
+          "id": "s34",
+          "line": "l18",
+          "words": "Say the better version *saved* her,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat-rising",
+              "at": "start",
+              "gainDb": -14
+            },
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -11
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-nest-close",
+            "fly": "start",
+            "keep": [
+              "newborn"
+            ],
+            "show": [
+              {
+                "item": "come",
+                "on": "Say"
+              },
+              {
+                "item": "saved",
+                "on": "saved"
+              }
+            ]
+          },
+          "ambience": "night"
+        },
+        {
+          "id": "s35",
+          "line": "l18",
+          "words": "so her baby got it too.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "glint",
+              "at": "middle",
+              "gainDb": -13
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-nest-close",
+            "fly": "start",
+            "keep": [
+              "newborn",
+              "come",
+              "saved"
+            ],
+            "show": [
+              {
+                "item": "begin",
+                "on": "so"
+              },
+              {
+                "item": "got",
+                "on": "got"
+              }
+            ]
+          },
+          "ambience": "night"
+        },
+        {
+          "id": "s36",
+          "line": "l19",
+          "words": "About twenty generations later,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -14
+            },
+            {
+              "name": "rise",
+              "at": "end",
+              "gainDb": -14
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-line",
+            "fly": "start",
+            "keep": [
+              "newborn",
+              "come",
+              "saved",
+              "got"
+            ],
+            "show": [
+              {
+                "item": "twenty",
+                "on": "twenty"
+              }
+            ],
+            "from": "p-nest-close"
+          },
+          "ambience": "wind"
+        },
+        {
+          "id": "s37",
+          "line": "l19",
+          "words": "the line ends with *you*,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -11
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-line-you",
+            "fly": "start",
+            "keep": [
+              "twenty"
+            ],
+            "show": [
+              {
+                "item": "begin",
+                "on": "the"
+              },
+              {
+                "item": "you",
+                "on": "you"
+              }
+            ]
+          },
+          "ambience": "wind"
+        },
+        {
+          "id": "s38",
+          "line": "l19",
+          "words": "and you may carry it too.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-line-you",
+            "fly": "start",
+            "keep": [
+              "twenty",
+              "you"
+            ],
+            "show": []
+          },
+          "ambience": "wind"
+        },
+        {
+          "id": "s39",
+          "line": "l20",
+          "words": "But the same version also raises the risk of *Crohn's* disease,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "start",
+              "gainDb": -16
+            },
+            {
+              "name": "boom",
+              "at": "end",
+              "gainDb": -18
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-line-you",
+            "fly": "start",
+            "keep": [
+              "twenty",
+              "you"
+            ],
+            "show": [
+              {
+                "item": "begin",
+                "on": "But"
+              },
+              {
+                "item": "crohns",
+                "on": "Crohn's"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s40",
+          "line": "l20",
+          "words": "where the body attacks its own gut.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -14
+            },
+            {
+              "name": "hit",
+              "at": "end",
+              "gainDb": -12
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-gut",
+            "fly": "start",
+            "keep": [
+              "twenty",
+              "you",
+              "crohns"
+            ],
+            "show": [
+              {
+                "item": "begin",
+                "on": "where"
+              },
+              {
+                "item": "attack",
+                "on": "attacks"
+              }
+            ],
+            "from": "p-line-you"
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s41",
+          "line": "l21",
+          "words": "No one knows exactly why, but police who hunt hard",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "footsteps",
+              "at": "end",
+              "gainDb": -13
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-gut",
+            "fly": "start",
+            "keep": [
+              "attack"
+            ],
+            "show": [
+              {
+                "item": "begin",
+                "on": "No"
+              },
+              {
+                "item": "search",
+                "on": "police"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s42",
+          "line": "l21",
+          "words": "can pick the *wrong* target.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "hit",
+              "at": "end",
+              "gainDb": -11
+            },
+            {
+              "name": "heartbeat",
+              "at": "end",
+              "gainDb": -17
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-gut-close",
+            "fly": "start",
+            "keep": [
+              "attack",
+              "search"
+            ],
+            "show": [
+              {
+                "item": "begin",
+                "on": "can"
+              },
+              {
+                "item": "wrong",
+                "on": "wrong"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "chapter": 4,
+      "beat": "the-twist",
+      "mood": "tense",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l22",
+          "speaker": "narrator",
+          "text": "That may be the *price*.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l23",
+          "speaker": "narrator",
+          "text": "But not every scientist is *convinced*.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l24",
+          "speaker": "narrator",
+          "text": "A second team says two hundred people are too *few* to be sure.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l25",
+          "speaker": "narrator",
+          "text": "The first team ran new tests and says its result still *holds*.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s43",
+          "line": "l22",
+          "words": "That may be the *price*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "recipe-down",
+            "fly": "start",
+            "keep": [
+              "page",
+              "versions",
+              "drop"
+            ],
+            "show": []
+          },
+          "ambience": "hum"
+        },
+        {
+          "id": "s44",
+          "line": "l23",
+          "words": "But not every scientist is *convinced*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "recipe-down",
+            "fly": "start",
+            "keep": [
+              "page",
+              "versions",
+              "drop"
+            ],
+            "show": []
+          },
+          "ambience": "hum"
+        },
+        {
+          "id": "s45",
+          "line": "l24",
+          "words": "A second team says two hundred",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "recipe-down",
+            "fly": "start",
+            "keep": [
+              "page",
+              "versions",
+              "drop"
+            ],
+            "show": []
+          },
+          "ambience": "hum"
+        },
+        {
+          "id": "s46",
+          "line": "l24",
+          "words": "people are too *few* to be sure.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "recipe-down",
+            "fly": "start",
+            "keep": [
+              "page",
+              "versions",
+              "drop"
+            ],
+            "show": []
+          },
+          "ambience": "hum"
+        },
+        {
+          "id": "s47",
+          "line": "l25",
+          "words": "The first team ran new tests",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "recipe-down",
+            "fly": "start",
+            "keep": [
+              "page",
+              "versions",
+              "drop"
+            ],
+            "show": []
+          },
+          "ambience": "hum"
+        },
+        {
+          "id": "s48",
+          "line": "l25",
+          "words": "and says its result still *holds*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "recipe-down",
+            "fly": "start",
+            "keep": [
+              "page",
+              "versions",
+              "drop"
+            ],
+            "show": []
+          },
+          "ambience": "hum"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "chapter": 4,
+      "beat": "the-rule",
+      "mood": "hope",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l26",
+          "speaker": "narrator",
+          "text": "Here is the rule: every body is built from *survivors*, and survival often has a price.",
+          "speed": 0.92,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l27",
+          "speaker": "narrator",
+          "text": "Every mother in your line survived something, all the way back to the first living *cell*.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l28",
+          "speaker": "narrator",
+          "text": "So your immune system may still carry the fingerprints of the Black *Death*.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l29",
+          "speaker": "narrator",
+          "text": "That is a gift from the people the plague spared, with a price we are still *counting*.",
+          "speed": 0.9,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s49",
+          "line": "l26",
+          "words": "Here is the rule: every body is built",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "recipe-down",
+            "fly": "start",
+            "keep": [
+              "page",
+              "versions",
+              "drop"
+            ],
+            "show": []
+          },
+          "ambience": "hum"
+        },
+        {
+          "id": "s50",
+          "line": "l26",
+          "words": "from *survivors*, and survival often has a price.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "recipe-down",
+            "fly": "start",
+            "keep": [
+              "page",
+              "versions",
+              "drop"
+            ],
+            "show": []
+          },
+          "ambience": "hum"
+        },
+        {
+          "id": "s51",
+          "line": "l27",
+          "words": "Every mother in your line survived something, all",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "recipe-down",
+            "fly": "start",
+            "keep": [
+              "page",
+              "versions",
+              "drop"
+            ],
+            "show": []
+          },
+          "ambience": "hum"
+        },
+        {
+          "id": "s52",
+          "line": "l27",
+          "words": "the way back to the first living *cell*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "recipe-down",
+            "fly": "start",
+            "keep": [
+              "page",
+              "versions",
+              "drop"
+            ],
+            "show": []
+          },
+          "ambience": "hum"
+        },
+        {
+          "id": "s53",
+          "line": "l28",
+          "words": "So your immune system may still",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "recipe-down",
+            "fly": "start",
+            "keep": [
+              "page",
+              "versions",
+              "drop"
+            ],
+            "show": []
+          },
+          "ambience": "hum"
+        },
+        {
+          "id": "s54",
+          "line": "l28",
+          "words": "carry the fingerprints of the Black *Death*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "recipe-down",
+            "fly": "start",
+            "keep": [
+              "page",
+              "versions",
+              "drop"
+            ],
+            "show": []
+          },
+          "ambience": "hum"
+        },
+        {
+          "id": "s55",
+          "line": "l29",
+          "words": "That is a gift from the people the",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "recipe-down",
+            "fly": "start",
+            "keep": [
+              "page",
+              "versions",
+              "drop"
+            ],
+            "show": []
+          },
+          "ambience": "hum"
+        },
+        {
+          "id": "s56",
+          "line": "l29",
+          "words": "plague spared, with a price we are still *counting*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "recipe-down",
+            "fly": "start",
+            "keep": [
+              "page",
+              "versions",
+              "drop"
+            ],
+            "show": []
+          },
+          "ambience": "hum"
+        }
+      ]
+    }
+  ],
+  "explainerLook": "world",
+  "cover": {
+    "shot": "s01",
+    "at": 0.8
+  },
+  "score": {
+    "palette": "mystery",
+    "style": "atmos"
+  }
+}

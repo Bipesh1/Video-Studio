@@ -1,0 +1,1360 @@
+{
+  "version": 1,
+  "title": "The Cancer That Outlived Its Dog",
+  "request": "Biku's Rule Zero script (2026-11-10, 'make a short for this script now'), checked against the guide v3.4 and rewritten in four lines where it scored below 9 (script-check.md); he said 'yes' to v2. Rule Zero's second Short.",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "style": "ink-stick",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "seed": 76125,
+  "finish": {
+    "acting": "gentle",
+    "onTwos": false,
+    "shadows": true,
+    "grain": 0.25,
+    "vignette": 0.2,
+    "boil": 0.1
+  },
+  "sources": [
+    "Murchison and others, 'Transmissible dog cancer genome reveals the origin and history of an ancient cell lineage', Science, 2014: the dog cancer began in one dog, about 11,000 years ago (other studies: 4,000 to 8,500).",
+    "Pearse and Swift, 'Allograft theory: transmission of devil facial-tumour disease', Nature, 2006: the devil cancer passes from devil to devil as living cells, by biting.",
+    "Siddle and others, PNAS, 2013: devil tumour cells switch off the surface markers (MHC) the immune system checks.",
+    "Cunningham and others, Ecology Letters, 2021 (University of Tasmania, https://www.utas.edu.au/about/news-and-stories/articles/2021/1116-study-quantifies-devils-decline-due-to-facial-tumour-disease): first seen in 1996; about 53,000 devils then, about 17,000 now.",
+    "Metzger and others, 'Widespread transmission of independent cancer lineages within multiple bivalve species', Nature, 2016 (https://www.nature.com/articles/nature18599): transmissible cancers in mussels, cockles and golden carpet shell clams.",
+    "Epstein and others, 'Rapid evolutionary response to a transmissible cancer in Tasmanian devils', Nature Communications, 2016: changes in immune genes within four to six generations."
+  ],
+  "appliedLessons": [],
+  "cast": [
+    {
+      "id": "saint",
+      "name": "The Saint",
+      "voice": "saint"
+    },
+    {
+      "id": "cheat",
+      "name": "The Cheat",
+      "voice": "cheat"
+    },
+    {
+      "id": "copycat",
+      "name": "The Copycat",
+      "voice": "copycat"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "chapter": 1,
+      "beat": "the-strange-moment",
+      "mood": "curious",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l01",
+          "speaker": "narrator",
+          "text": "This dog's *cancer* began in another dog, thousands of years ago."
+        },
+        {
+          "id": "l02",
+          "speaker": "narrator",
+          "text": "Normally, you can't *catch* cancer: it dies with the body it grew in."
+        },
+        {
+          "id": "l03",
+          "speaker": "narrator",
+          "text": "But this one *jumps* from dog to dog when they touch, as living cells."
+        },
+        {
+          "id": "l04",
+          "speaker": "narrator",
+          "text": "So why doesn't the new dog's body *kill* them?"
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s01",
+          "line": "l01",
+          "words": "This dog's *cancer* began in another dog, thousands of years ago.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "start",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "street",
+            "fly": "whole",
+            "keep": [],
+            "show": [],
+            "from": "street-wide",
+            "title": {
+              "lines": [
+                "THIS DOG'S CANCER",
+                "BEGAN IN ANOTHER DOG"
+              ],
+              "stress": 1,
+              "now": true
+            }
+          },
+          "ambience": "birds"
+        },
+        {
+          "id": "s02",
+          "line": "l02",
+          "words": "Normally, you can't *catch* cancer:",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "old-dog",
+            "fly": "start",
+            "keep": [],
+            "show": [],
+            "from": "street"
+          },
+          "ambience": "birds"
+        },
+        {
+          "id": "s03",
+          "line": "l02",
+          "words": "it dies with the body it grew in.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "old-dog",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "fade",
+                "on": "dies"
+              }
+            ]
+          },
+          "ambience": "birds"
+        },
+        {
+          "id": "s04",
+          "line": "l03",
+          "words": "But this one *jumps* from dog to dog",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "chain",
+            "fly": "start",
+            "keep": [
+              "fade"
+            ],
+            "show": [
+              {
+                "item": "hop",
+                "on": "jumps"
+              }
+            ],
+            "from": "old-dog"
+          },
+          "ambience": "dream"
+        },
+        {
+          "id": "s05",
+          "line": "l03",
+          "words": "when they touch, as living cells.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -10
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "chain",
+            "fly": "start",
+            "keep": [
+              "hop"
+            ],
+            "show": []
+          },
+          "ambience": "dream"
+        },
+        {
+          "id": "s06",
+          "line": "l04",
+          "words": "So why doesn't the new dog's body *kill* them?",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "street",
+            "fly": "start",
+            "keep": [],
+            "show": [],
+            "from": "chain"
+          },
+          "ambience": "birds"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "chapter": 1,
+      "beat": "the-true-story",
+      "mood": "unease",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l05",
+          "speaker": "narrator",
+          "text": "Because these cancer cells *cheat*: they hide from the body's police."
+        },
+        {
+          "id": "l06",
+          "speaker": "narrator",
+          "text": "Tasmanian devils, island animals, pass their own cancer by *biting*."
+        },
+        {
+          "id": "l07",
+          "speaker": "narrator",
+          "text": "Since 1996, it has killed most wild *devils*."
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s07",
+          "line": "l05",
+          "words": "Because these cancer cells *cheat*: they hide from the body's police.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bubbles",
+              "at": "start",
+              "gainDb": -12
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "inside",
+            "fly": "start",
+            "keep": [],
+            "show": [],
+            "from": "street"
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s08",
+          "line": "l06",
+          "words": "Tasmanian devils, island animals, pass their",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "island",
+            "fly": "whole",
+            "keep": [],
+            "show": [
+              {
+                "item": "devil-label",
+                "on": "tasmanian"
+              }
+            ],
+            "from": "island-wide"
+          },
+          "ambience": "night"
+        },
+        {
+          "id": "s09",
+          "line": "l06",
+          "words": "own cancer by *biting*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "clunk",
+              "at": "end",
+              "gainDb": -14
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "island",
+            "fly": "start",
+            "keep": [
+              "devil-label"
+            ],
+            "show": [
+              {
+                "item": "snap",
+                "on": "biting"
+              }
+            ]
+          },
+          "ambience": "night"
+        },
+        {
+          "id": "s10",
+          "line": "l07",
+          "words": "Since 1996, it has killed most wild *devils*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "map",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "dark",
+                "on": "since"
+              }
+            ],
+            "from": "island"
+          },
+          "ambience": "wind"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "chapter": 1,
+      "beat": "the-hidden-rule",
+      "mood": "curious",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l08",
+          "speaker": "narrator",
+          "text": "To see how the cancer hides, we go inside a devil's *wound*.",
+          "speed": 0.95
+        },
+        {
+          "id": "l09",
+          "speaker": "narrator",
+          "text": "Every cell wears a *name tag* saying which body it belongs to."
+        },
+        {
+          "id": "l10",
+          "speaker": "narrator",
+          "text": "The body's police, immune cells, kill any cell with a *stranger's* tag."
+        },
+        {
+          "id": "l11",
+          "speaker": "saint",
+          "text": "Tag, *please*."
+        },
+        {
+          "id": "l12",
+          "speaker": "narrator",
+          "text": "But these cancer cells stop *making* their tags."
+        },
+        {
+          "id": "l13",
+          "speaker": "cheat",
+          "text": "What *tag*?"
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s11",
+          "line": "l08",
+          "words": "To see how the cancer hides, we go inside a devil's *wound*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -8
+            },
+            {
+              "name": "bubbles",
+              "at": "end",
+              "gainDb": -12
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "face",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "scratch",
+                "on": "how"
+              },
+              {
+                "item": "lens",
+                "on": "go",
+                "cam": "inside"
+              }
+            ],
+            "from": "map"
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s12",
+          "line": "l09",
+          "words": "Every cell wears a *name tag* saying which body it belongs to.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "glint",
+              "at": "middle",
+              "gainDb": -10
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "inside",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "tags",
+                "on": "cell"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s13",
+          "line": "l10",
+          "words": "The body's police, immune cells, kill any cell with a *stranger's* tag.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": -11
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "inside",
+            "fly": "start",
+            "keep": [
+              "tags"
+            ],
+            "show": [
+              {
+                "item": "police",
+                "on": "police"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s14",
+          "line": "l11",
+          "words": "Tag, *please*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "check",
+            "fly": "start",
+            "keep": [
+              "tags",
+              "police"
+            ],
+            "show": [],
+            "talks": "saint",
+            "from": "inside"
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s15",
+          "line": "l12",
+          "words": "But these cancer cells stop *making* their tags.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "check",
+            "fly": "start",
+            "keep": [
+              "tags",
+              "police"
+            ],
+            "show": [
+              {
+                "item": "hide",
+                "on": "stop"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s16",
+          "line": "l13",
+          "words": "What *tag*?",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "check",
+            "fly": "start",
+            "keep": [
+              "tags",
+              "police",
+              "hide"
+            ],
+            "show": [],
+            "talks": "cheat"
+          },
+          "ambience": "underwater"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "chapter": 2,
+      "beat": "the-hidden-rule",
+      "mood": "curious",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l14",
+          "speaker": "narrator",
+          "text": "So the police pass them by, and the next *bite* carries them on."
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s17",
+          "line": "l14",
+          "words": "So the police pass them",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "inside",
+            "fly": "start",
+            "keep": [
+              "tags",
+              "police",
+              "hide"
+            ],
+            "show": [
+              {
+                "item": "spread",
+                "on": "police"
+              }
+            ],
+            "from": "check"
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s18",
+          "line": "l14",
+          "words": "by, and the next *bite* carries them on.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "inside",
+            "fly": "start",
+            "keep": [
+              "tags",
+              "police",
+              "hide",
+              "spread"
+            ],
+            "show": [
+              {
+                "item": "jump",
+                "on": "bite",
+                "cam": "island"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "chapter": 2,
+      "beat": "the-twist",
+      "mood": "tense",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l15",
+          "speaker": "narrator",
+          "text": "But in 2016, scientists found cancers jumping between *shellfish* too."
+        },
+        {
+          "id": "l16",
+          "speaker": "narrator",
+          "text": "Yet the devils are fighting *back*."
+        },
+        {
+          "id": "l17",
+          "speaker": "narrator",
+          "text": "Within a few generations, survivors began evolving police that look *harder*."
+        },
+        {
+          "id": "l18",
+          "speaker": "copycat",
+          "text": "You hid. We look *harder*."
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s19",
+          "line": "l15",
+          "words": "But in 2016, scientists found cancers",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "sea",
+            "fly": "start",
+            "keep": [
+              "dark"
+            ],
+            "show": [],
+            "from": "island"
+          },
+          "ambience": "underwater",
+          "drop": true
+        },
+        {
+          "id": "s20",
+          "line": "l15",
+          "words": "jumping between *shellfish* too.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bubbles",
+              "at": "start",
+              "gainDb": -12
+            },
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -10
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "seabed",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "shells",
+                "on": "jumping"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s21",
+          "line": "l16",
+          "words": "Yet the devils are fighting *back*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "map",
+            "fly": "start",
+            "keep": [
+              "dark"
+            ],
+            "show": [
+              {
+                "item": "relight",
+                "on": "devils"
+              }
+            ]
+          },
+          "ambience": "wind"
+        },
+        {
+          "id": "s22",
+          "line": "l17",
+          "words": "Within a few generations, survivors",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "dawn",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "healthy",
+                "on": "survivors"
+              }
+            ],
+            "from": "map"
+          },
+          "ambience": "birds"
+        },
+        {
+          "id": "s23",
+          "line": "l17",
+          "words": "began evolving police that look *harder*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "end",
+              "gainDb": -10
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "dawn",
+            "fly": "start",
+            "keep": [
+              "healthy"
+            ],
+            "show": []
+          },
+          "ambience": "birds"
+        },
+        {
+          "id": "s24",
+          "line": "l18",
+          "words": "You hid. We look *harder*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "check",
+            "fly": "start",
+            "keep": [
+              "tags",
+              "hide"
+            ],
+            "show": [
+              {
+                "item": "catch",
+                "on": "you"
+              }
+            ],
+            "talks": "copycat"
+          },
+          "ambience": "underwater"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "chapter": 2,
+      "beat": "the-rule",
+      "mood": "hope",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l19",
+          "speaker": "narrator",
+          "text": "Rule two: every body must keep catching its cheating cells, because they keep finding new ways to *hide*.",
+          "speed": 0.92,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "l20",
+          "speaker": "narrator",
+          "text": "Long ago, in one dog, the police missed one *cell*."
+        },
+        {
+          "id": "l21",
+          "speaker": "narrator",
+          "text": "Inside you, they catch cells like it every day, and you never *notice*.",
+          "speed": 0.9,
+          "pauseAfterMs": 900
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s25",
+          "line": "l19",
+          "words": "Rule two: every body must",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "start",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "inside",
+            "fly": "start",
+            "keep": [
+              "tags"
+            ],
+            "show": [
+              {
+                "item": "three",
+                "on": "rule"
+              }
+            ],
+            "title": {
+              "lines": [
+                "RULE 2"
+              ],
+              "now": true
+            }
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s26",
+          "line": "l19",
+          "words": "keep catching its cheating cells, because",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "check",
+            "fly": "whole",
+            "keep": [
+              "tags",
+              "three"
+            ],
+            "show": [],
+            "from": "inside"
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s27",
+          "line": "l19",
+          "words": "they keep finding new ways to *hide*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "inside",
+            "fly": "whole",
+            "keep": [
+              "tags",
+              "three"
+            ],
+            "show": [],
+            "from": "check"
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s28",
+          "line": "l20",
+          "words": "Long ago, in one dog, the",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "first-dog",
+            "fly": "start",
+            "keep": [],
+            "show": [],
+            "from": "inside"
+          },
+          "ambience": "dream"
+        },
+        {
+          "id": "s29",
+          "line": "l20",
+          "words": "police missed one *cell*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "first-dog-close",
+            "fly": "whole",
+            "keep": [],
+            "show": [
+              {
+                "item": "first-cell",
+                "on": "missed"
+              }
+            ],
+            "from": "first-dog"
+          },
+          "ambience": "dream"
+        },
+        {
+          "id": "s30",
+          "line": "l21",
+          "words": "Inside you, they catch",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "hand",
+            "fly": "start",
+            "keep": [
+              "first-cell"
+            ],
+            "show": [
+              {
+                "item": "scrape",
+                "on": "inside"
+              }
+            ],
+            "from": "first-dog-close"
+          },
+          "ambience": "home"
+        },
+        {
+          "id": "s31",
+          "line": "l21",
+          "words": "cells like it every day,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "inside",
+            "fly": "start",
+            "keep": [
+              "scrape"
+            ],
+            "show": [
+              {
+                "item": "human",
+                "on": "cells"
+              }
+            ],
+            "from": "hand"
+          },
+          "ambience": "home"
+        },
+        {
+          "id": "s32",
+          "line": "l21",
+          "words": "and you never *notice*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": -11
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "bite",
+            "at": "city",
+            "fly": "whole",
+            "keep": [
+              "human"
+            ],
+            "show": [],
+            "from": "inside"
+          },
+          "ambience": "home"
+        }
+      ]
+    }
+  ],
+  "explainerLook": "world",
+  "cover": {
+    "shot": "s08",
+    "at": 0.6
+  },
+  "score": {
+    "palette": "mystery",
+    "style": "atmos"
+  }
+}

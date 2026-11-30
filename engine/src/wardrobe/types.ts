@@ -21,6 +21,10 @@ export type PieceContext = {
   sway: Vec2;
   /** The character is seen from behind: headwear has no opening for a face. */
   back?: boolean;
+  /** Big hair under the headwear (an afro): a soft hat stretches to cover it. */
+  bigHair?: boolean;
+  /** How finely the figure is drawn (`FinishContext` in rig/tone.ts); left out, as before. */
+  finish?: number;
 };
 
 export type Piece = (ctx: PieceContext) => ReactNode;

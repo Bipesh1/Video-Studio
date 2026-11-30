@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "video": "falling-into-jupiter-part-1-16x9-v12.mp4",
+  "stills": {
+    "s001": "ok",
+    "s002": "ok",
+    "s003": "ok",
+    "s004": "ok",
+    "s005": "ok",
+    "s006": "ok",
+    "s007": "ok",
+    "s008": "ok",
+    "s009": "ok",
+    "s010": "ok",
+    "s011": "ok",
+    "s012": "ok",
+    "s013": "ok",
+    "s014": "ok",
+    "s015": "ok"
+  },
+  "strips": {},
+  "playbook": "ok",
+  "fixed": [
+    "Built under treatment.md, wide, one camera: Jupiter cut open, a tiny ship falling down a dotted line as the layers are named (lightning in the clouds, the metal glowing, drops falling), the line fading before any bottom; the slice closes and the camera swings out to your rocket, its engine burning, a shimmer over the hull on 'melt'; through the lit window into the cockpit, Jupiter filling the glass, eleven Earths popping up across it, the gauge counting down the distance to the clouds.",
+    "Stills: drawn tall at first (every step now takes --size=16:9); the big ship showed during the slice (now fades in on 'So let's fall'); the captions ran into the gauge (moved to the far right of the dashboard); a light blending inside the clipped planet drew a hatched patch (now a plain gradient).",
+    "v1: the picture hardly moved for 4 s at the start, 4 s in the slice and 8.5 s through the window; v2: a slow push in from the first second, the planet turning (its storms and the Great Red Spot moving round it instead of jumping back), the window view drifting closer and easing back on 'eleven' so the row fits.",
+    "v2: through the window still too calm for 7.7 s; v3: the ship rocks a little as it drifts (the view sways), the approach is quicker.",
+    "v4, rebuilt after Biku: 'not good at all' (planet and rocket too big, only two things, the storms and rain unclear, no sound). Look test 2 approved: a real place round Jupiter (moons, rings, auroras, dust, the Sun's glare, the rocket small); a circle opens from the clouds onto towering storms with lightning and rain, then onto the metal sea with helium rain; a real cockpit (three panes, ceiling switches, console with radar, path screen and gauge, stick and throttle). Sound: the video's own levels (band style, effects raised, a new rocket roar): loudest effects about 4 dB under the voice, music 14 dB under, beds 17 dB under, measured before rendering. The dive into the window now centres on the rocket before zooming.",
+    "v4: nearly black for 0.8 s after 'never land'; v5: the dark only 60 %, the falling ship stays lit above it.",
+    "v6, after Biku: the background music 'kills all the immersiveness with its funny sound' (the plucked 'curious' mood) and the thunder picture and sound could be better. He picked bed A of three: the new 'cinema' style (the immersive instruments, slow bowed strings, a cello, low piano, about 17 dB under the voice). New thunder-close sound (a tearing crack, a deep boom, a rolling rumble drifting across); storms redrawn as solid towers with flat dark bases and anvil tops, lit from inside by the lightning, rain falling from their bases.",
+    "v7 (pictures of v6, new sound), Biku: 'make the background a little bit small, like it is subtle': the music about 22 dB under the voice (was 17), the running beds 4 dB lower, single effects unchanged.",
+    "v8 (pictures of v6/v7, new sound), Biku: one background under everything is annoying; each thing should make its own sound, several immersive beds per scene like Kurzgesagt, each event's sound on its moment, the music very small. Now: the music about 29 dB under the voice; space hush; boom on 'Jupiter'; the slice opening; wind, rain and the thunderclap in the storm; the metal sea's deep hush, shimmer, sparks left and right, helium drops one by one; the fall away; the rocket's roar while it is on screen; in the cockpit the dive, the hatch, the cabin hum, the engine muffled, radar blips, a switch; eleven pops left to right for the Earths. 49 cues, each on its word (new: sounds placed on words, with lengths and pan).",
+    "v9, Biku: the background should change with the events as in Kurzgesagt. The music changes mood five times, blending: dark and vast (space), tense (storms), cold and eerie (metal sea, the fall), hopeful (back with the rocket), calm (cockpit); about 25 dB under the voice. Pictures as v6.",
+    "Biku, 2026-11-28: Jupiter is now a 3D globe (stripes wrapped round it, the Sun's light and shadow, the Great Red Spot turning into view) in every outside and window shot; the rocket redrawn as the classic design he picked (nose cone, three-pane window, portholes, swept fins, engine bell). Sound: the music changes texture with each event and sits about 29.6 dB under the voice.",
+    "Biku, 2026-11-29: the stretch after the thunderstorms (a small rocket in a pale haze with gold drops) redrawn as his pick 2: an ocean of liquid metal with heavy silver swells, a bigger rocket and its reflection; glassy rain at three depths splashing rings into the metal; on 'never' the rocket plunges and the camera follows it down through glowing metal with no bottom. A hard edge at the surface seen from below was softened into a bright rippling ceiling. Sounds: heavy waves, rain and splashes, the plunge and the muffled sinking."
+  ],
+  "notes": [
+    "Looked at: two still sheets of 16:9 stills at 0.6 of each shot, a one-frame-a-second sheet of v1.",
+    "Looked at again for the 3D globe and the new rocket: both still sheets of every shot at full size, and a moving frame of the fall at 0:36 of part 2.",
+    "Looked at the new stretch at full size: the stills of s003 and s004, and frames every 0.2 s through the plunge (10.2 to 10.8 s) and into 'So let's fall'."
+  ]
+}

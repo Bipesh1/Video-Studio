@@ -1,0 +1,176 @@
+2026-11-26T20:46:08.414Z  part 1  part 1 of 3, 9:16: 3 scenes, 18 shots
+2026-11-26T20:46:08.416Z  part 1  voice: start
+2026-11-26T21:07:31.848Z  part 1    voice.wav: 41.06 s, 118 words, timings from heard, -17.12 LUFS
+2026-11-26T21:07:31.856Z  part 1  voice: done in 1283.4 s
+2026-11-26T21:09:29.748Z  part 1  part 1 of 3, 9:16: 3 scenes, 18 shots
+2026-11-26T21:09:29.749Z  part 1  time: start
+2026-11-26T21:09:29.756Z  part 1    18 shots over 41.1 s: shortest 0.8 s, longest 4.1 s
+2026-11-26T21:09:29.757Z  part 1    note: shot "s11" is only 0.8 s long
+2026-11-26T21:09:29.758Z  part 1  time: done in 0.0 s
+2026-11-26T21:09:29.758Z  part 1  stills: start
+2026-11-26T21:09:29.759Z  part 1  bundle: start
+2026-11-26T21:10:28.129Z  part 1  bundle: done in 58.4 s
+2026-11-26T21:12:16.108Z  part 1    18 stills in runs\2026-11-26-plague-line\part-1\stills\9x16
+2026-11-26T21:12:18.538Z  part 1    runs\2026-11-26-plague-line\part-1\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-26T21:12:20.957Z  part 1    runs\2026-11-26-plague-line\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-26T21:12:21.903Z  part 1    runs\2026-11-26-plague-line\part-1\stills\sheet-9x16-2.png (6 shots, 2 rows)
+2026-11-26T21:12:21.903Z  part 1  stills: done in 172.1 s
+2026-11-26T21:13:52.456Z  part 1  part 1 of 3, 9:16: 3 scenes, 18 shots
+2026-11-26T21:13:52.456Z  part 1  stills: start
+2026-11-26T21:13:52.462Z  part 1  bundle: start
+2026-11-26T21:14:04.096Z  part 1  bundle: done in 11.6 s
+2026-11-26T21:15:22.646Z  part 1    18 stills in runs\2026-11-26-plague-line\part-1\stills\9x16
+2026-11-26T21:15:23.246Z  part 1    runs\2026-11-26-plague-line\part-1\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-26T21:15:25.113Z  part 1    runs\2026-11-26-plague-line\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-26T21:15:26.163Z  part 1    runs\2026-11-26-plague-line\part-1\stills\sheet-9x16-2.png (6 shots, 2 rows)
+2026-11-26T21:15:26.163Z  part 1  stills: done in 93.7 s
+2026-11-26T21:15:50.171Z  part 1  part 1 of 3, 9:16: 3 scenes, 18 shots
+2026-11-26T21:15:50.172Z  part 1  sound: start
+2026-11-26T21:16:28.478Z  part 1    F:\Video Studio\runs\2026-11-26-plague-line\part-1\audio\mix.wav: 41.06 s, -14.01 LUFS, true peak -1.28 dB, 3 music moods, 30 effects, music -31.8 dB under the voice
+2026-11-26T21:16:28.479Z  part 1  sound: done in 38.3 s
+2026-11-26T21:16:28.479Z  part 1  video: start
+2026-11-26T21:16:28.521Z  part 1  bundle: start
+2026-11-26T21:16:36.570Z  part 1  bundle: done in 8.0 s
+2026-11-26T21:48:51.214Z  part 1    runs\2026-11-26-plague-line\part-1\out\plague-line-part-1-9x16-v1.mp4: 41.07 s of video, 1080x1920, in 1928.5 s (46.96 s per video second)
+2026-11-26T21:48:51.219Z  part 1    runs\2026-11-26-plague-line\part-1\out\plague-line-part-1-9x16-v1.srt
+2026-11-26T21:48:51.234Z  part 1  video: done in 1942.8 s
+2026-11-26T21:51:00.880Z  part 1  part 1 of 3, 9:16: 3 scenes, 18 shots
+2026-11-26T21:51:00.881Z  part 1  stills: start
+2026-11-26T21:51:00.902Z  part 1  bundle: start
+2026-11-26T21:51:26.231Z  part 1  bundle: done in 25.3 s
+2026-11-26T21:52:46.576Z  part 1    18 stills in runs\2026-11-26-plague-line\part-1\stills\9x16
+2026-11-26T21:52:47.142Z  part 1    runs\2026-11-26-plague-line\part-1\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-26T21:52:49.349Z  part 1    runs\2026-11-26-plague-line\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-26T21:52:50.770Z  part 1    runs\2026-11-26-plague-line\part-1\stills\sheet-9x16-2.png (6 shots, 2 rows)
+2026-11-26T21:52:50.770Z  part 1  stills: done in 109.9 s
+2026-11-26T21:53:52.591Z  part 1  part 1 of 3, 9:16: 3 scenes, 18 shots
+2026-11-26T21:53:52.592Z  part 1  video: start
+2026-11-26T21:53:52.612Z  part 1  bundle: start
+2026-11-26T21:54:01.705Z  part 1  bundle: done in 9.1 s
+2026-11-26T22:11:56.639Z  part 1    runs\2026-11-26-plague-line\part-1\out\plague-line-part-1-9x16-v2.mp4: 41.07 s of video, 1080x1920, in 1067.5 s (25.99 s per video second)
+2026-11-26T22:11:56.642Z  part 1    runs\2026-11-26-plague-line\part-1\out\plague-line-part-1-9x16-v2.srt
+2026-11-26T22:11:56.656Z  part 1  video: done in 1084.1 s
+2026-11-27T15:37:00.674Z  part 2  part 2 of 3, 9:16: 1 scenes, 11 shots
+2026-11-27T15:37:00.688Z  part 2  voice: start
+2026-11-27T15:44:22.597Z  part 2    voice.wav: 24.93 s, 72 words, timings from estimated, -17.12 LUFS
+2026-11-27T15:44:22.603Z  part 2  voice: done in 441.9 s
+2026-11-27T15:44:40.153Z  part 2  part 2 of 3, 9:16: 1 scenes, 11 shots
+2026-11-27T15:44:40.154Z  part 2  time: start
+2026-11-27T15:44:40.168Z  part 2    11 shots over 24.9 s: shortest 0.9 s, longest 4.2 s
+2026-11-27T15:44:40.168Z  part 2    note: shot "s25" is only 1.4 s long
+2026-11-27T15:44:40.169Z  part 2    note: shot "s28" is only 0.9 s long
+2026-11-27T15:44:40.170Z  part 2  time: done in 0.0 s
+2026-11-27T15:44:40.170Z  part 2  stills: start
+2026-11-27T15:44:40.171Z  part 2  bundle: start
+2026-11-27T15:45:27.492Z  part 2  bundle: done in 47.3 s
+2026-11-27T15:46:23.480Z  part 2    11 stills in runs\2026-11-26-plague-line\part-2\stills\9x16
+2026-11-27T15:46:23.843Z  part 2    runs\2026-11-26-plague-line\part-2\stills\colours-9x16.png (the first shot of each of 1 scenes)
+2026-11-27T15:46:25.302Z  part 2    runs\2026-11-26-plague-line\part-2\stills\sheet-9x16-1.png (11 shots, 3 rows)
+2026-11-27T15:46:25.303Z  part 2  stills: done in 105.1 s
+2026-11-27T15:47:26.276Z  part 2  part 2 of 3, 9:16: 1 scenes, 11 shots
+2026-11-27T15:47:26.277Z  part 2  stills: start
+2026-11-27T15:47:26.280Z  part 2  bundle: start
+2026-11-27T15:47:34.137Z  part 2  bundle: done in 7.9 s
+2026-11-27T15:48:19.813Z  part 2    11 stills in runs\2026-11-26-plague-line\part-2\stills\9x16
+2026-11-27T15:48:20.050Z  part 2    runs\2026-11-26-plague-line\part-2\stills\colours-9x16.png (the first shot of each of 1 scenes)
+2026-11-27T15:48:21.410Z  part 2    runs\2026-11-26-plague-line\part-2\stills\sheet-9x16-1.png (11 shots, 3 rows)
+2026-11-27T15:48:21.410Z  part 2  stills: done in 55.1 s
+2026-11-27T15:48:34.021Z  part 2  part 2 of 3, 9:16: 1 scenes, 11 shots
+2026-11-27T15:48:34.022Z  part 2  stills: start
+2026-11-27T15:48:34.024Z  part 2  bundle: start
+2026-11-27T15:48:38.835Z  part 2  bundle: done in 4.8 s
+2026-11-27T15:49:24.466Z  part 2    11 stills in runs\2026-11-26-plague-line\part-2\stills\9x16
+2026-11-27T15:49:24.694Z  part 2    runs\2026-11-26-plague-line\part-2\stills\colours-9x16.png (the first shot of each of 1 scenes)
+2026-11-27T15:49:25.969Z  part 2    runs\2026-11-26-plague-line\part-2\stills\sheet-9x16-1.png (11 shots, 3 rows)
+2026-11-27T15:49:25.969Z  part 2  stills: done in 51.9 s
+2026-11-27T15:51:56.372Z  part 2  part 2 of 3, 9:16: 1 scenes, 11 shots
+2026-11-27T15:51:56.373Z  part 2  sound: start
+2026-11-27T15:52:14.006Z  part 2    F:\Video Studio\runs\2026-11-26-plague-line\part-2\audio\mix.wav: 24.93 s, -14.0 LUFS, true peak -1.28 dB, 1 music moods, 20 effects, music -31.8 dB under the voice
+2026-11-27T15:52:14.006Z  part 2  sound: done in 17.6 s
+2026-11-27T15:52:14.007Z  part 2  video: start
+2026-11-27T15:52:14.025Z  part 2  bundle: start
+2026-11-27T15:52:21.545Z  part 2  bundle: done in 7.5 s
+2026-11-27T16:05:47.276Z  part 2    runs\2026-11-26-plague-line\part-2\out\plague-line-part-2-9x16-v1.mp4: 24.93 s of video, 1080x1920, in 793.0 s (31.80 s per video second)
+2026-11-27T16:05:47.279Z  part 2    runs\2026-11-26-plague-line\part-2\out\plague-line-part-2-9x16-v1.srt
+2026-11-27T16:05:47.309Z  part 2  video: done in 813.3 s
+2026-11-27T16:06:18.395Z  part 2  part 2 of 3, 9:16: 1 scenes, 11 shots
+2026-11-27T16:06:18.396Z  part 2  video: start
+2026-11-27T16:06:18.408Z  part 2  bundle: start
+2026-11-27T16:06:42.162Z  part 2  bundle: done in 23.8 s
+2026-11-27T16:19:45.300Z  part 2    runs\2026-11-26-plague-line\part-2\out\plague-line-part-2-9x16-v2.mp4: 24.93 s of video, 1080x1920, in 780.2 s (31.29 s per video second)
+2026-11-27T16:19:45.303Z  part 2    runs\2026-11-26-plague-line\part-2\out\plague-line-part-2-9x16-v2.srt
+2026-11-27T16:19:45.367Z  part 2  video: done in 807.0 s
+2026-11-27T16:27:28.716Z  part 3  part 3 of 3, 9:16: 2 scenes, 14 shots
+2026-11-27T16:27:28.716Z  part 3  voice: start
+2026-11-27T16:35:48.928Z  part 3    voice.wav: 37.95 s, 107 words, timings from heard, -17.1 LUFS
+2026-11-27T16:35:48.943Z  part 3  voice: done in 500.2 s
+2026-11-27T16:36:05.940Z  part 3  part 3 of 3, 9:16: 2 scenes, 14 shots
+2026-11-27T16:36:05.941Z  part 3  time: start
+2026-11-27T16:36:06.107Z  part 3    14 shots over 38.0 s: shortest 1.8 s, longest 4.7 s
+2026-11-27T16:36:06.107Z  part 3    note: shot "s41" is 4.7 s long, a little over the 4 s a shot should take
+2026-11-27T16:36:06.108Z  part 3    note: shot "s43" is 4.3 s long, a little over the 4 s a shot should take
+2026-11-27T16:36:06.108Z  part 3  time: done in 0.2 s
+2026-11-27T16:36:06.109Z  part 3  stills: start
+2026-11-27T16:36:06.110Z  part 3  bundle: start
+2026-11-27T16:36:45.228Z  part 3  bundle: done in 39.1 s
+2026-11-27T16:37:50.149Z  part 3    14 stills in runs\2026-11-26-plague-line\part-3\stills\9x16
+2026-11-27T16:37:50.616Z  part 3    runs\2026-11-26-plague-line\part-3\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-27T16:37:52.011Z  part 3    runs\2026-11-26-plague-line\part-3\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-27T16:37:52.339Z  part 3    runs\2026-11-26-plague-line\part-3\stills\sheet-9x16-2.png (2 shots, 1 rows)
+2026-11-27T16:37:52.340Z  part 3  stills: done in 106.2 s
+2026-11-27T16:39:29.462Z  part 3  part 3 of 3, 9:16: 2 scenes, 14 shots
+2026-11-27T16:39:29.463Z  part 3  stills: start
+2026-11-27T16:39:29.464Z  part 3  bundle: start
+2026-11-27T16:39:38.604Z  part 3  bundle: done in 9.1 s
+2026-11-27T16:40:25.507Z  part 3    14 stills in runs\2026-11-26-plague-line\part-3\stills\9x16
+2026-11-27T16:40:25.939Z  part 3    runs\2026-11-26-plague-line\part-3\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-27T16:40:27.367Z  part 3    runs\2026-11-26-plague-line\part-3\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-27T16:40:27.716Z  part 3    runs\2026-11-26-plague-line\part-3\stills\sheet-9x16-2.png (2 shots, 1 rows)
+2026-11-27T16:40:27.717Z  part 3  stills: done in 58.3 s
+2026-11-27T16:41:41.734Z  part 3  part 3 of 3, 9:16: 2 scenes, 14 shots
+2026-11-27T16:41:41.735Z  part 3  stills: start
+2026-11-27T16:41:41.737Z  part 3  bundle: start
+2026-11-27T16:41:49.746Z  part 3  bundle: done in 8.0 s
+2026-11-27T16:42:36.246Z  part 3    14 stills in runs\2026-11-26-plague-line\part-3\stills\9x16
+2026-11-27T16:42:36.578Z  part 3    runs\2026-11-26-plague-line\part-3\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-27T16:42:37.953Z  part 3    runs\2026-11-26-plague-line\part-3\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-27T16:42:38.284Z  part 3    runs\2026-11-26-plague-line\part-3\stills\sheet-9x16-2.png (2 shots, 1 rows)
+2026-11-27T16:42:38.285Z  part 3  stills: done in 56.5 s
+2026-11-27T16:42:48.854Z  part 3  part 3 of 3, 9:16: 2 scenes, 14 shots
+2026-11-27T16:42:48.855Z  part 3  sound: start
+2026-11-27T16:43:09.965Z  part 3    F:\Video Studio\runs\2026-11-26-plague-line\part-3\audio\mix.wav: 37.95 s, -14.0 LUFS, true peak -1.29 dB, 2 music moods, 23 effects, music -31.6 dB under the voice
+2026-11-27T16:43:09.965Z  part 3  sound: done in 21.1 s
+2026-11-27T16:43:09.966Z  part 3  video: start
+2026-11-27T16:43:09.987Z  part 3  bundle: start
+2026-11-27T16:43:14.034Z  part 3  bundle: done in 4.0 s
+2026-11-27T16:56:14.951Z  part 3    runs\2026-11-26-plague-line\part-3\out\plague-line-part-3-9x16-v1.mp4: 37.97 s of video, 1080x1920, in 772.9 s (20.36 s per video second)
+2026-11-27T16:56:14.955Z  part 3    runs\2026-11-26-plague-line\part-3\out\plague-line-part-3-9x16-v1.srt
+2026-11-27T16:56:15.026Z  part 3  video: done in 785.1 s
+2026-11-27T16:57:47.783Z  part 3  part 3 of 3, 9:16: 2 scenes, 14 shots
+2026-11-27T16:57:47.784Z  part 3  video: start
+2026-11-27T16:57:47.799Z  part 3  bundle: start
+2026-11-27T16:58:10.960Z  part 3  bundle: done in 23.2 s
+2026-11-27T17:12:20.510Z  part 3    runs\2026-11-26-plague-line\part-3\out\plague-line-part-3-9x16-v2.mp4: 37.97 s of video, 1080x1920, in 845.7 s (22.28 s per video second)
+2026-11-27T17:12:20.513Z  part 3    runs\2026-11-26-plague-line\part-3\out\plague-line-part-3-9x16-v2.srt
+2026-11-27T17:12:20.544Z  part 3  video: done in 872.8 s
+2026-11-27T17:24:05.450Z  output  9:16 full video:
+2026-11-27T17:24:41.841Z  output      F:\Video Studio\runs\2026-11-26-plague-line\cuts\full\audio\mix.wav: 103.97 s, -14.01 LUFS, true peak -1.27 dB, 5 music moods, 73 effects, music -31.8 dB under the voice
+2026-11-27T17:28:55.923Z  output    runs\2026-11-26-plague-line\out\plague-line-9x16-v1.mp4: 103.97 s, 1080x1920
+2026-11-27T17:28:55.924Z  output      ok   The file plays: 1080x1920, 30 pictures a second, 104.0 s, picture and sound both there; played through from start to finish
+2026-11-27T17:28:55.924Z  output      ok   It is as long as its parts together: 104.0 s; its 3 pieces add up to 104.0 s
+2026-11-27T17:28:55.925Z  output      ok   Its pictures are the parts that passed: every frame against plague-line-part-1-9x16-v2.mp4 and plague-line-part-2-9x16-v2.mp4 and plague-line-part-3-9x16-v2.mp4 (the strongest difference is 1 of 255; over 16 would be a different picture)
+2026-11-27T17:28:55.925Z  output      ok   Its sound is the mix made for the whole video: second for second (what is left over is 34 dB under it at most)
+2026-11-27T17:28:55.925Z  output      ok   There is no dead silence: the sound never drops out; the longest pause between words is 2.1 s
+2026-11-27T17:28:55.925Z  output      ok   The sound is at the right level: loudness -14.0 LUFS, the level video sites play at (the target is -14, give or take 0.5); highest peak -1.2 dB (the limit is -1)
+2026-11-27T17:28:55.926Z  output      ok   Nothing drowns the words: 73 sound effects, the loudest of those over words 23 dB under the voice; the music sits 31.8 dB under the voice while someone speaks
+2026-11-27T17:28:55.926Z  output      FIX  Every join and the cover hold up: a strip of frames across each of the 2 joins between parts, and the cover picture
+2026-11-27T17:28:55.926Z  output            problem: the joins and the cover have not been looked at yet
+2026-11-27T17:28:55.927Z  output      to look at: runs\2026-11-26-plague-line\out\look\plague-line-9x16-v1 (each join) and runs\2026-11-26-plague-line\out\plague-line-9x16-v1-cover-side.jpg; then write runs\2026-11-26-plague-line\out\plague-line-9x16-v1.look.json
+2026-11-27T17:28:55.929Z  output  runs\2026-11-26-plague-line\delivery.md
+2026-11-27T17:29:21.860Z  output  9:16 full video:
+2026-11-27T17:29:22.375Z  output    runs\2026-11-26-plague-line\out\plague-line-9x16-v1.mp4: already made from these parts
+2026-11-27T17:29:22.376Z  output      FIX  Every join and the cover hold up: the cover: The cover drawn from the first frame is the smiling immune cell under the title: a frame, not a designed poster, and it says nothing of the dark story (the line, 1348, the smoke). A designed cover is to be made before upload (thumbnails playbook; Biku: a designed poster, never a frame).
+2026-11-27T17:29:22.494Z  output  runs\2026-11-26-plague-line\delivery.md
+2026-11-27T17:37:58.489Z  output  9:16 full video:
+2026-11-27T17:37:58.909Z  output    runs\2026-11-26-plague-line\out\plague-line-9x16-v1.mp4: already made from these parts
+2026-11-27T17:37:59.039Z  output  runs\2026-11-26-plague-line\delivery.md

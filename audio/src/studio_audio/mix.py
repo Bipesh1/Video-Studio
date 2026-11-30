@@ -47,6 +47,13 @@ clear-speech guideline is about 20 dB; a Short keeps its music a little nearer).
 MUSIC_IN_PAUSES_DB = -9.0
 """Music loudness against the voice when nobody speaks."""
 MUSIC_ALONE_LUFS = -16.0
+ATMOS_UNDER_VOICE_DB = -31.0
+ATMOS_IN_PAUSES_DB = -22.0
+ATMOS_BED_DB = -10.0
+ATMOS_SFX_DB = -5.0
+"""The immersive style sits far under the voice, a feeling more than a tune (2026-10-25, Biku:
+"the bg sound is too loud, it should be subtle", then "more subtle"): its music, its place sounds
+and its soft effects all well under the band style's."""
 """Music loudness before mastering in a video with no voice at all."""
 DUCK_DOWN_S = 0.18
 DUCK_UP_S = 0.6
@@ -56,6 +63,16 @@ WORD_GAP_S = 0.15
 """Silence this short inside a line is just the space between two words."""
 SPEECH_LEAD_S = 0.15
 SPEECH_TAIL_S = 0.25
+CINEMA_UNDER_VOICE_DB = -29.0
+CINEMA_IN_PAUSES_DB = -20.0
+CINEMA_BED_DB = 0.0
+"""The cinematic style: the immersive style's instruments (slow pads, bowed strings, a drone, no
+beat) heard clearly under the voice, with effects at their own level (2026-11-28, the Jupiter long
+video: Biku picked this bed, "A is good", after finding the plucked 'band' music funny and the
+near-silent 'atmos' mix silent; then "make the background a little bit small, like it is subtle":
+the music 5 dB lower; then: the scene itself should sound, "the sound of each object", and "the bg
+noise should be very small": the music far under everything, each scene's own beds and events at
+their level)."""
 SFX_OVER_VOICE_DB = -4.0
 """Extra drop for an effect that lands while someone is speaking."""
 SFX_CEILING_DB = -3.0
@@ -213,15 +230,22 @@ def build(plan: dict, voice: np.ndarray | None, out_dir: Path | None = None, see
 
     # Music: every mood arrives at the same loudness, then follows the voice.
     trim = float(plan.get("musicGainDb", 0.0))
+    atmos = (plan.get("score") or {}).get("style") == "atmos"
+    cinema = (plan.get("score") or {}).get("style") == "cinema"
     music_track = np.zeros((n, 2))
     if plan.get("music"):
         score = plan.get("score")
         # The video's own music: its seed, key, speed and instruments (2026-10-21).
         stem = _fit(music.arc(plan["music"], n / SR, int(score["seed"]) if score else seed, score), n)
         under_db = MUSIC_UNDER_VOICE_LONG_DB if score and score.get("profile") == "long" else MUSIC_UNDER_VOICE_DB
+        pauses_db = MUSIC_IN_PAUSES_DB
+        if atmos:
+            under_db, pauses_db = ATMOS_UNDER_VOICE_DB, ATMOS_IN_PAUSES_DB
+        elif cinema:
+            under_db, pauses_db = CINEMA_UNDER_VOICE_DB, CINEMA_IN_PAUSES_DB
         if has_voice:
             under = voice_lufs + under_db - music.STEM_LUFS + trim
-            opened = voice_lufs + MUSIC_IN_PAUSES_DB - music.STEM_LUFS + trim
+            opened = voice_lufs + pauses_db - music.STEM_LUFS + trim
             curve = duck_curve(active, n, under, opened)
         else:
             curve = np.full(n, MUSIC_ALONE_LUFS - music.STEM_LUFS + trim)
@@ -242,6 +266,10 @@ def build(plan: dict, voice: np.ndarray | None, out_dir: Path | None = None, see
         clip = clip[: n - start]
         over_voice = bool(spoken_samples[start : start + len(clip)].mean() > 0.2) if has_voice else False
         level = min(SFX_CEILING_DB, effect.level_db + float(cue.get("gainDb", 0.0)))
+        if atmos:
+            level += ATMOS_BED_DB if effect.ambient else ATMOS_SFX_DB
+        elif cinema and effect.ambient:
+            level += CINEMA_BED_DB
         if over_voice:
             level += SFX_OVER_VOICE_DB
         gain = speech_db + level - sfx.WORKING_LEVEL_DB

@@ -1,0 +1,58 @@
+{
+  "lufs": -14.01,
+  "truePeakDb": -1.28,
+  "clipped": false,
+  "onTarget": true,
+  "silent": false,
+  "version": 1,
+  "audioFile": "mix.wav",
+  "sampleRate": 48000,
+  "durationMs": 9080,
+  "targetLufs": -14.0,
+  "truePeakLimitDb": -1.0,
+  "hasVoice": true,
+  "voiceLufs": -14.1,
+  "speechShare": 0.609,
+  "musicUnderVoiceDb": -31.6,
+  "musicInPausesDb": -28.1,
+  "music": [
+    {
+      "mood": "curious",
+      "startMs": 0
+    },
+    {
+      "mood": "tense",
+      "startMs": 5994
+    }
+  ],
+  "sfx": [
+    {
+      "name": "coins",
+      "atMs": 2300,
+      "seconds": 0.9,
+      "levelAgainstVoiceDb": -30.0,
+      "overVoice": true
+    },
+    {
+      "name": "paper",
+      "atMs": 3860,
+      "seconds": 0.6,
+      "levelAgainstVoiceDb": -29.0,
+      "overVoice": true
+    },
+    {
+      "name": "paper",
+      "atMs": 4840,
+      "seconds": 0.6,
+      "levelAgainstVoiceDb": -29.0,
+      "overVoice": true
+    },
+    {
+      "name": "coins",
+      "atMs": 7834,
+      "seconds": 0.9,
+      "levelAgainstVoiceDb": -26.0,
+      "overVoice": true
+    }
+  ]
+}

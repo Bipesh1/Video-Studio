@@ -238,13 +238,20 @@ export const ARRIVAL_SOUNDS = {
   ding: { name: 'ding', gainDb: -7 },
   whoosh: { name: 'whoosh', gainDb: -8 },
   thud: { name: 'thud', gainDb: -10 },
+  glint: { name: 'glint', gainDb: -13 },
+  swish: { name: 'swish', gainDb: -10 },
 } as const satisfies Record<string, { name: SfxName; gainDb: number }>;
 const ARRIVAL_GAP_MS = 200;
 
 const JOURNEY_ARRIVALS = ['pop', 'blip', 'click', 'pop'] as const;
 
 /** Which sound each piece of a graphic makes as it lands, in graphicSteps order. */
-function arrivalSounds(g: Graphic): (keyof typeof ARRIVAL_SOUNDS)[] {
+function arrivalSounds(g: Graphic, atmos = false): (keyof typeof ARRIVAL_SOUNDS)[] {
+  // A journey in the immersive style has its sounds designed moment by moment in its plan (Biku's
+  // plague Short, 2026-11-24: nineteen identical chimes made the sound thin); no automatic chime.
+  if (atmos && g.kind === 'journey') return [];
+  // The immersive style: a soft chime for whatever arrives, never a pop or a click.
+  if (atmos) return [...graphicSteps(g).map(() => 'glint' as const)];
   switch (g.kind) {
     case 'flow':
       return graphicSteps(g).map((_, i) => (i % 2 === 0 ? 'pop' : 'whoosh'));
@@ -275,7 +282,9 @@ export function graphicSoundCues(
   fps = 30,
 ): SfxCue[] {
   const cues: SfxCue[] = [];
-  const add = (sound: keyof typeof ARRIVAL_SOUNDS, atMs: number) => {
+  const atmos = timed.score?.style === 'atmos' || timed.score?.style === 'cinema';
+  const add = (wanted: keyof typeof ARRIVAL_SOUNDS, atMs: number) => {
+    const sound = atmos && wanted === 'whoosh' ? 'swish' : wanted;
     if (cues.some((c) => Math.abs(c.atMs - atMs) < ARRIVAL_GAP_MS)) return;
     const { name, gainDb } = ARRIVAL_SOUNDS[sound];
     cues.push({ name, atMs: Math.max(0, Math.round(atMs)), gainDb, pan: 0, seed: cues.length });
@@ -319,7 +328,7 @@ export function graphicSoundCues(
         fps,
         shot.graphic.kind !== 'journey',
       );
-      const sounds = arrivalSounds(shot.graphic);
+      const sounds = arrivalSounds(shot.graphic, atmos);
       frames.forEach((f, i) => {
         const sound = sounds[i];
         if (sound) add(sound, ((startFrame + f) / fps) * 1000 + 40);
@@ -353,6 +362,7 @@ export function scoreFor(timed: Storyboard, profile: SoundProfile): Score {
     tempo: Math.round(Math.min(1.25, Math.max(0.8, tempo)) * 1000) / 1000,
     palette: timed.score?.palette ?? 'own',
     profile: timed.score?.profile ?? profile,
+    style: timed.score?.style ?? 'band',
   };
 }
 
@@ -420,6 +430,14 @@ export function soundPlanFor(
       });
     }
     for (const shot of scene.shots) {
+      // The music changes mood here when the shot asks.
+      if (!quiet && shot.mood && music[music.length - 1]?.mood !== shot.mood) {
+        const at = Math.max(0, (shot.startMs ?? 0) - 300);
+        const last = music[music.length - 1];
+        // set right where the scene's own mood began: it takes that mood's place
+        if (last && Math.abs(last.startMs - at) < 700) last.mood = shot.mood;
+        else music.push({ mood: shot.mood, startMs: at });
+      }
       const start = shot.startMs ?? 0;
       const end = shot.endMs ?? start;
       const length = end - start;
@@ -449,12 +467,42 @@ export function soundPlanFor(
       }
       for (const sound of shot.sfx) {
         const runs = sound.name === 'footsteps' || AMBIENT_SFX.includes(sound.name);
+        // On a word of the shot: the first time it is said at or after the shot's start.
+        const norm = (w: string) => w.toLowerCase().replace(/[^a-z0-9']/g, '');
+        const said =
+          sound.on === undefined
+            ? undefined
+            : words.find(
+                (w) =>
+                  w.lineId === shot.line &&
+                  w.startMs >= start - 200 &&
+                  norm(w.text) === norm(sound.on ?? ''),
+              );
         const atMs =
-          sound.at === 'middle'
-            ? start + length / 2
-            : sound.at === 'end'
-              ? Math.max(start, end - 450)
-              : start + 60;
+          said !== undefined
+            ? said.startMs + (sound.afterMs ?? 0)
+            : sound.afterMs !== undefined
+              ? start + sound.afterMs
+              : sound.at === 'middle'
+                ? start + length / 2
+                : sound.at === 'end'
+                  ? Math.max(start, end - 450)
+                  : start + 60;
+        if (sound.forMs !== undefined || sound.on !== undefined || sound.afterMs !== undefined) {
+          sfx.push({
+            name: sound.name,
+            atMs: Math.round(atMs),
+            ...(sound.forMs !== undefined
+              ? { durationMs: Math.round(sound.forMs) }
+              : runs
+                ? { durationMs: Math.max(500, Math.round(end - atMs - 150)) }
+                : {}),
+            gainDb: sound.gainDb,
+            pan: sound.pan ?? 0,
+            seed: sfx.length,
+          });
+          continue;
+        }
         // A sound that runs on (a room's murmur, a clock) asked for by shot after shot is one
         // sound across them, not one that stops and starts again at every cut.
         const going = runs
@@ -493,7 +541,14 @@ export function soundPlanFor(
     if (!shot.drop || shot.startMs === undefined) continue;
     const at = Math.round(shot.startMs);
     hush.push({ fromMs: Math.max(0, at - DROP_HUSH_MS), toMs: at + 20, sharp: true });
-    sfx.push({ name: 'hit', atMs: at, gainDb: DROP_HIT_DB, pan: 0, seed: sfx.length });
+    // In the immersive style the reveal lands as a deep bloom, never a cartoon blow.
+    const immersive = score.style === 'atmos' || score.style === 'cinema';
+    const reveal = immersive ? 'bloom' : 'hit';
+    // In the immersive style the drop is a breath, not dead air: a swell grows into the reveal.
+    if (immersive) {
+      sfx.push({ name: 'rise', atMs: Math.max(0, at - 880), gainDb: -4, pan: 0, seed: sfx.length });
+    }
+    sfx.push({ name: reveal, atMs: at, gainDb: DROP_HIT_DB, pan: 0, seed: sfx.length });
   }
   hush.sort((a, b) => a.fromMs - b.fromMs);
   // A Short opens on a hit: viewers decide in the first second, by ear as well as by eye.
@@ -502,7 +557,8 @@ export function soundPlanFor(
     options.opens &&
     !sfx.some((c) => c.atMs < 150 && c.durationMs === undefined)
   ) {
-    sfx.push({ name: 'hit', atMs: 0, gainDb: OPENING_HIT_DB, pan: 0, seed: sfx.length });
+    const opening = score.style === 'atmos' || score.style === 'cinema' ? 'bloom' : 'hit';
+    sfx.push({ name: opening, atMs: 0, gainDb: OPENING_HIT_DB, pan: 0, seed: sfx.length });
   }
   sfx.sort((a, b) => a.atMs - b.atMs);
   return { version: 1, score, music, sfx, musicGainDb: 0, hush };

@@ -1,0 +1,127 @@
+{
+  "leadInMs": 300,
+  "tailMs": 900,
+  "questionLift": 1.5,
+  "lines": [
+    {
+      "id": "l14",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "But the gift came with a *price*.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    },
+    {
+      "id": "l15",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "The same version raises the risk of Crohn's disease, where your immune system attacks your own gut, as if it were a germ.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    },
+    {
+      "id": "l16",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "No one knows exactly why, but an immune system that hunts germs harder may also be quicker to hit the wrong target.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    },
+    {
+      "id": "l17",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "Not every scientist agrees. Some say two hundred people are too few to be sure; the first team says its result still holds.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    },
+    {
+      "id": "l18",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "Either way, here is the rule: everyone alive is built from survivors, and surviving leaves *marks*.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    },
+    {
+      "id": "l19",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "Look down the line behind you. The Black Death is in it, and maybe, in *you*.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    }
+  ]
+}

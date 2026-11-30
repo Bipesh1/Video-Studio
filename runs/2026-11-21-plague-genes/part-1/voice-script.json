@@ -1,0 +1,147 @@
+{
+  "leadInMs": 300,
+  "tailMs": 900,
+  "questionLift": 1.5,
+  "lines": [
+    {
+      "id": "l01",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "Your immune system *may* still carry the fingerprints of the Black Death.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    },
+    {
+      "id": "l02",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "The people it spared left you a gift, and the gift has a *price*.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    },
+    {
+      "id": "l03",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "Normally, a plague that ended nearly seven hundred years ago is just *history*.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    },
+    {
+      "id": "l04",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "But the people who lived through it had children, so what did they pass down to *you*?",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    },
+    {
+      "id": "l05",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "To find out, scientists read the DNA of over two hundred people *buried* in London and Denmark.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    },
+    {
+      "id": "l06",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "Some died before the plague, some *during* it, and some after.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    },
+    {
+      "id": "l07",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "That plague killed up to *half* of all people across Europe, Asia and Africa, but some lived.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    }
+  ]
+}

@@ -1,0 +1,759 @@
+{
+  "version": 1,
+  "title": "Did a Plague Rewrite Your Immune System?",
+  "request": "Biku's Rule Zero script ('make a short on this', 2026-11-22), checked against the guide v4.4 (script-check.md); he took all three of the check's additions (buried; it is saving you; two hundred people are too few).",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "style": "ink-stick",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "seed": 62661,
+  "finish": {
+    "acting": "gentle",
+    "onTwos": false,
+    "shadows": true,
+    "grain": 0.25,
+    "vignette": 0.2,
+    "boil": 0.1
+  },
+  "explainerLook": "world",
+  "score": {
+    "palette": "mystery",
+    "style": "atmos"
+  },
+  "sources": [
+    "Klunk, Vilgalys, Demeure and colleagues, 'Evolution of immune genes is associated with the Black Death', Nature 611, 312 to 319, 2022: ancient DNA from London and Denmark before, during and after the Black Death (206 extracts); rs2549794 near ERAP2 the strongest candidate, selection coefficient about 0.4 (95 percent interval 0.19 to 0.62); the Black Death killed up to 30 to 50 percent of Afro-Eurasia; ERAP2 trims protein pieces for the immune system's killer cells; the protective version overlaps a Crohn's disease risk variant. https://pmc.ncbi.nlm.nih.gov/articles/9580435",
+    "Barton and colleagues, Matters Arising in Nature, and the reply by Vilgalys, Klunk and colleagues: too small a sample and possible batch effects, against new tests that the authors say still hold. https://pmc.ncbi.nlm.nih.gov/articles/PMC11938207/ ; https://www.johnhawks.net/p/another-look-at-selection-and-the-black-death",
+    "Cross-checks: https://thepathologist.com/diagnostics/feeling-the-selective-pressure ; https://www.sciencedaily.com/releases/2022/10/221019111321.htm"
+  ],
+  "appliedLessons": [],
+  "cast": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "chapter": 1,
+      "beat": "the-strange-moment",
+      "mood": "tense",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l01",
+          "speaker": "narrator",
+          "text": "Your immune system *may* still carry the fingerprints of the Black Death.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l02",
+          "speaker": "narrator",
+          "text": "The people it spared left you a gift, and the gift has a *price*.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l03",
+          "speaker": "narrator",
+          "text": "Normally, a plague that ended nearly seven hundred years ago is just *history*.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l04",
+          "speaker": "narrator",
+          "text": "But the people who lived through it had children, so what did they pass down to *you*?",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "shots": [
+        {
+          "id": "s01",
+          "line": "l01",
+          "words": "Your immune system *may* still carry",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat-rising",
+              "at": "start",
+              "gainDb": -12
+            },
+            {
+              "name": "boom",
+              "at": "start",
+              "gainDb": -18
+            },
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -14
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "title": {
+              "lines": [
+                "YOUR IMMUNE SYSTEM MAY",
+                "CARRY THE BLACK DEATH"
+              ],
+              "stress": 1,
+              "now": true
+            },
+            "at": "p-you",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "lens",
+                "on": "immune"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 0,
+          "endMs": 1780
+        },
+        {
+          "id": "s02",
+          "line": "l01",
+          "words": "the fingerprints of the Black Death.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "thud",
+              "at": "middle",
+              "gainDb": -11
+            },
+            {
+              "name": "whoosh",
+              "at": "end",
+              "gainDb": -14
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "title": {
+              "lines": [
+                "YOUR IMMUNE SYSTEM MAY",
+                "CARRY THE BLACK DEATH"
+              ],
+              "stress": 1,
+              "now": true
+            },
+            "at": "p-cell",
+            "fly": "start",
+            "keep": [
+              "lens"
+            ],
+            "show": [
+              {
+                "item": "grip",
+                "on": "the"
+              },
+              {
+                "item": "prints",
+                "on": "fingerprints"
+              },
+              {
+                "item": "death",
+                "on": "Black"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 1780,
+          "endMs": 4181
+        },
+        {
+          "id": "s03",
+          "line": "l02",
+          "words": "The people it spared left you",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "ding",
+              "at": "start",
+              "gainDb": -20
+            },
+            {
+              "name": "whoosh",
+              "at": "middle",
+              "gainDb": -12
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-spared",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "leave",
+                "on": "spared"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 4181,
+          "endMs": 5631
+        },
+        {
+          "id": "s04",
+          "line": "l02",
+          "words": "a gift, and the gift has a *price*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "start",
+              "gainDb": -13
+            },
+            {
+              "name": "click",
+              "at": "end",
+              "gainDb": -14
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-spared",
+            "fly": "start",
+            "keep": [
+              "leave"
+            ],
+            "show": [
+              {
+                "item": "gift2",
+                "on": "gift"
+              },
+              {
+                "item": "tag2",
+                "on": "price"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 5631,
+          "endMs": 8454
+        },
+        {
+          "id": "s05",
+          "line": "l03",
+          "words": "Normally, a plague that ended nearly",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "tick",
+              "at": "start",
+              "gainDb": -20
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-book",
+            "fly": "start",
+            "keep": [],
+            "show": []
+          },
+          "ambience": "home",
+          "transition": "cut",
+          "startMs": 8454,
+          "endMs": 10224
+        },
+        {
+          "id": "s06",
+          "line": "l03",
+          "words": "seven hundred years ago is just *history*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "paper",
+              "at": "start",
+              "gainDb": -12
+            },
+            {
+              "name": "thud",
+              "at": "end",
+              "gainDb": -9
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-book",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "ago",
+                "on": "seven"
+              },
+              {
+                "item": "shut",
+                "on": "just"
+              }
+            ]
+          },
+          "ambience": "home",
+          "transition": "cut",
+          "startMs": 10224,
+          "endMs": 13568
+        },
+        {
+          "id": "s07",
+          "line": "l04",
+          "words": "But the people who lived through it had children,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "start",
+              "gainDb": -18
+            },
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -13
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-mother",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "give",
+                "on": "children"
+              }
+            ]
+          },
+          "ambience": "night",
+          "transition": "cut",
+          "startMs": 13568,
+          "endMs": 15698
+        },
+        {
+          "id": "s08",
+          "line": "l04",
+          "words": "so what did they pass down to *you*?",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": -13
+            },
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -11
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-mother",
+            "fly": "start",
+            "keep": [
+              "give"
+            ],
+            "show": [
+              {
+                "item": "hop",
+                "on": "so",
+                "cam": "p-you-end"
+              }
+            ]
+          },
+          "ambience": "night",
+          "transition": "cut",
+          "startMs": 15698,
+          "endMs": 18137
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "chapter": 1,
+      "beat": "the-true-story",
+      "mood": "unease",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l05",
+          "speaker": "narrator",
+          "text": "To find out, scientists read the DNA of over two hundred people *buried* in London and Denmark.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l06",
+          "speaker": "narrator",
+          "text": "Some died before the plague, some *during* it, and some after.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l07",
+          "speaker": "narrator",
+          "text": "That plague killed up to *half* of all people across Europe, Asia and Africa, but some lived.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "shots": [
+        {
+          "id": "s09",
+          "line": "l05",
+          "words": "To find out, scientists read the DNA",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "blip",
+              "at": "middle",
+              "gainDb": -14
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-read",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "dna",
+                "on": "scientists"
+              }
+            ]
+          },
+          "ambience": "office",
+          "transition": "cut",
+          "startMs": 18137,
+          "endMs": 19887
+        },
+        {
+          "id": "s10",
+          "line": "l05",
+          "words": "of over two hundred people *buried* in London and Denmark.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "ding",
+              "at": "start",
+              "gainDb": -18
+            },
+            {
+              "name": "wind",
+              "at": "start",
+              "gainDb": -16
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-grave",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "count",
+                "on": "over"
+              }
+            ]
+          },
+          "ambience": "office",
+          "transition": "cut",
+          "startMs": 19887,
+          "endMs": 23333
+        },
+        {
+          "id": "s11",
+          "line": "l06",
+          "words": "Some died before the plague,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "clunk",
+              "at": "end",
+              "gainDb": -16
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-three",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "before",
+                "on": "before"
+              }
+            ]
+          },
+          "ambience": "night",
+          "transition": "cut",
+          "startMs": 23333,
+          "endMs": 25083
+        },
+        {
+          "id": "s12",
+          "line": "l06",
+          "words": "some *during* it, and some after.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "start",
+              "gainDb": -16
+            },
+            {
+              "name": "clunk",
+              "at": "end",
+              "gainDb": -16
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-three",
+            "fly": "start",
+            "keep": [
+              "before"
+            ],
+            "show": [
+              {
+                "item": "during",
+                "on": "during"
+              },
+              {
+                "item": "after",
+                "on": "after"
+              }
+            ]
+          },
+          "ambience": "night",
+          "transition": "cut",
+          "startMs": 25083,
+          "endMs": 27451
+        },
+        {
+          "id": "s13",
+          "line": "l07",
+          "words": "That plague killed up to *half* of all",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "crowd-murmur",
+              "at": "start",
+              "gainDb": -16
+            },
+            {
+              "name": "thunder",
+              "at": "middle",
+              "gainDb": -13
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "crowd",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "half",
+                "on": "killed"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 27451,
+          "endMs": 29141
+        },
+        {
+          "id": "s14",
+          "line": "l07",
+          "words": "people across Europe, Asia and",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat-rising",
+              "at": "start",
+              "gainDb": -14
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "crowd",
+            "fly": "start",
+            "keep": [
+              "half"
+            ],
+            "show": []
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 29141,
+          "endMs": 30901
+        },
+        {
+          "id": "s15",
+          "line": "l07",
+          "words": "Africa, but some lived.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -11
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "crowd-close",
+            "fly": "start",
+            "keep": [
+              "half"
+            ],
+            "show": [
+              {
+                "item": "lived",
+                "on": "some"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 30901,
+          "endMs": 34527
+        }
+      ]
+    }
+  ]
+}

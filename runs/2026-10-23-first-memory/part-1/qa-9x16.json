@@ -4,9 +4,9 @@
   "part": 1,
   "parts": 2,
   "size": "9:16",
-  "video": "first-memory-part-1-9x16-v4.mp4",
+  "video": "first-memory-part-1-9x16-v9.mp4",
   "seconds": 37.266667,
-  "checkedOn": "2026-10-24",
+  "checkedOn": "2026-10-25",
   "checks": [
     {
       "id": "plays",
@@ -47,14 +47,14 @@
       "id": "loudness",
       "title": "The sound is at the right level",
       "by": "measured",
-      "detail": "loudness -14.0 LUFS, the level video sites play at (the target is -14, give or take 0.5); highest peak -1.2 dB (the limit is -1)",
+      "detail": "loudness -14.0 LUFS, the level video sites play at (the target is -14, give or take 0.5); highest peak -1.3 dB (the limit is -1)",
       "findings": []
     },
     {
       "id": "words-heard",
       "title": "Nothing drowns the words",
       "by": "measured",
-      "detail": "27 sound effects, the loudest of those over words 14 dB under the voice; the music sits 17.4 dB under the voice while someone speaks",
+      "detail": "26 sound effects, the loudest of those over words 23 dB under the voice; the music sits 31.2 dB under the voice while someone speaks",
       "findings": []
     },
     {
@@ -218,6 +218,13 @@
           "text": "the first shot has nobody in it; the first 3 seconds should be the most striking picture"
         }
       ]
+    },
+    {
+      "id": "same-pictures",
+      "title": "The pictures are the ones that were looked at",
+      "by": "measured",
+      "detail": "Claude looked at \"first-memory-part-1-9x16-v4.mp4\"; every frame of this video was compared with it (the strongest difference is 0 of 255; over 16 would be a different picture)",
+      "findings": []
     },
     {
       "id": "style",

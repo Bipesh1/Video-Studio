@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "title": "What If the Moon Never Formed?",
+  "question": "How far would the way Earth leans change without the Moon, and what would that do to the seasons?",
+  "promise": "You will understand what the Moon does for the seasons, why scientists have two different answers, and why neither answer looks like a dead planet.",
+  "answer": "The Moon holds Earth's lean steady; without it the tilt could swing from nearly 0 to 85 degrees, or stay between 12 and 38 in a NASA re-run, slowly either way. Life can only learn a rhythm that stays the same long enough.",
+  "thumbnail": {
+    "subject": "Earth with its tilt line smeared into a fan of lines, the Moon fading at the edge",
+    "words": "HOW FAR WOULD IT TILT?"
+  },
+  "firstTenSeconds": "Earth fills the frame, already turning, its axis a bright line with a degree counter at 23; on 'Moon' the Moon fades from the sky and the axis begins to sway, the counter moving, under the words TAKE AWAY THE MOON.",
+  "whyClick": "Everyone has seen the Moon every night of their life, and this says that without it the seasons themselves could come loose, and scientists still argue how far.",
+  "kind": "what-if"
+}

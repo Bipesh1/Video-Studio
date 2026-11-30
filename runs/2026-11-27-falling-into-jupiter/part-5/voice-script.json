@@ -1,0 +1,127 @@
+{
+  "leadInMs": 300,
+  "tailMs": 900,
+  "questionLift": 1.5,
+  "lines": [
+    {
+      "id": "l25",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "Something hits your window. Then again. Hailstones, as big as a softball, made of slush: water and ammonia mixed together. Scientists call them mushballs.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    },
+    {
+      "id": "l26",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "They're falling with you. Down, into the dark.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 1206
+    },
+    {
+      "id": "l27",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "One hour later, the light from above is almost gone.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    },
+    {
+      "id": "l28",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "The air outside is thick now, and it's getting hot. It's pressing on your ship twenty times harder than the air on Earth presses on you.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    },
+    {
+      "id": "l29",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "No machine has ever sent us a message from deeper than this.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    },
+    {
+      "id": "l30",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "In 1995, a small robot spacecraft called Galileo fell through these same clouds. It hung on a parachute, sending messages home for about an hour. Right about here, at this depth and this heat, its radio went silent. Then it melted, and then it turned into gas.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    }
+  ]
+}

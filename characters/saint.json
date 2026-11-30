@@ -1,7 +1,7 @@
 {
   "id": "saint",
   "name": "The Saint",
-  "description": "The Saint of the game theory cast: always trusts and always cooperates. A white-headed figure in round glasses and a sky-blue scarf, a cream shirt and a blue skirt, with a hopeful smile. Open arms, a hand on the heart, and a sad slump when betrayed. Clothes picked by Biku from three looks on 2026-10-14 (look 3).",
+  "description": "The Saint of the game theory cast: always trusts and always cooperates. An older woman with grey hair in a bun in round glasses and a sky-blue scarf, a cream shirt and a blue skirt, with a hopeful smile. Open arms, a hand on the heart, and a sad slump when betrayed. Clothes picked by Biku from three looks on 2026-10-14 (look 3). Redrawn on 2026-11-08 at Biku's pick (look 2 of the redraw test, runs/2026-11-07-dilemma-cast-look/: \"2 looks good\"): skin, hair and age, drawn in the toned look, the same clothes and colours. Drawn finer from 2026-11-08 (version 6, Biku's pick of level 2 in runs/2026-11-08-cast-finish/): soft light and shade, texture in the hair, colour in the cheeks, creases at elbows and knees, set for the channel by figures.finish in styles/dilemma/tokens.json; the look itself (skin, hair, clothes, colours) is unchanged.",
   "tags": [
     "game theory",
     "cast",
@@ -14,8 +14,13 @@
     "glasses",
     "player"
   ],
-  "age": "adult",
+  "age": "elder",
   "size": 1,
+  "identity": {
+    "skinTone": 4,
+    "hair": "bun",
+    "hairColor": "gray"
+  },
   "outfit": {
     "clothes": {
       "top": {
@@ -60,6 +65,6 @@
   ],
   "poses": ["stand", "sit", "point", "cross-arms", "hands-up", "sit-reach", "walk"],
   "signature": ["open-arms", "hand-on-heart", "sit-promise", "sit-slump"],
-  "version": 4,
+  "version": 6,
   "added": "2026-10-11"
 }

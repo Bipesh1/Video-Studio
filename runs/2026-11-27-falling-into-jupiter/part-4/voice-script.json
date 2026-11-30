@@ -1,0 +1,127 @@
+{
+  "leadInMs": 300,
+  "tailMs": 900,
+  "questionLift": 1.5,
+  "lines": [
+    {
+      "id": "l19",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "One minute later, the fire is gone.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 1206
+    },
+    {
+      "id": "l20",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "You're drifting down through a pale, freezing sky. Around you are white clouds of frozen ammonia, the sharp-smelling chemical in some cleaning liquids. It's colder here than anywhere on Earth.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    },
+    {
+      "id": "l21",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "You feel heavy. Now the air is holding your ship up, and you feel how hard Jupiter pulls: two and a half times harder than Earth. Your arms feel like they're full of sand.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    },
+    {
+      "id": "l22",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "You sink through the white clouds, into a brown layer below, and then into darker, taller clouds made of water.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    },
+    {
+      "id": "l23",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "And now you hear it. Thunder.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 1206
+    },
+    {
+      "id": "l24",
+      "speaker": "narrator",
+      "voice": "am_onyx",
+      "blend": [
+        {
+          "voice": "am_onyx",
+          "weight": 0.7
+        },
+        {
+          "voice": "am_michael",
+          "weight": 0.3
+        }
+      ],
+      "text": "Lightning flashes all around you, above you and below you.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/trainer.wav",
+      "speed": 0.9,
+      "pauseAfterMs": 871
+    }
+  ]
+}

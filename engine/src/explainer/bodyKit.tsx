@@ -199,6 +199,7 @@ export function Mascot({
   light,
   opacity = 1,
   scale = 1,
+  prop,
 }: {
   v: View;
   x: number;
@@ -215,6 +216,8 @@ export function Mascot({
   light?: string;
   opacity?: number;
   scale?: number;
+  /** A thing in his hand, drawn in head units at the hand (the purse of the Haiti world). */
+  prop?: CharacterProps['prop'];
 }) {
   const head = MASCOT_HEAD * scale * v.k;
   if (opacity <= 0 || head < 3 || head > Math.max(v.W, v.H) * 1.6) return null;
@@ -238,6 +241,7 @@ export function Mascot({
           lookAt={lookAt}
           talk={talk}
           headEffects={headEffects}
+          prop={prop}
         />
       </Blended>
     </g>

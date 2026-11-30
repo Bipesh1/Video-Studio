@@ -1,0 +1,165 @@
+2026-10-28T16:06:20.454Z  part 1  part 1 of 2, 9:16: 3 scenes, 6 shots
+2026-10-28T16:06:20.456Z  part 1  voice: start
+2026-10-28T16:16:20.998Z  part 1    voice.wav: 33.49 s, 73 words, timings from estimated, -17.09 LUFS
+2026-10-28T16:16:20.998Z  part 1  voice: done in 600.5 s
+2026-10-28T16:16:20.999Z  part 1  time: start
+2026-10-28T16:16:21.013Z  part 1    6 shots over 33.5 s: shortest 3.1 s, longest 6.9 s
+2026-10-28T16:16:21.014Z  part 1  time: done in 0.0 s
+2026-10-28T16:19:35.532Z  part 1  part 1 of 2, 9:16: 3 scenes, 6 shots
+2026-10-28T16:19:35.533Z  part 1  stills: start
+2026-10-28T16:19:35.535Z  part 1  bundle: start
+2026-10-28T16:20:16.515Z  part 1  bundle: done in 41.0 s
+2026-10-28T16:20:55.130Z  part 1    6 stills in runs\2026-10-28-haiti-louisiana\part-1\stills\9x16
+2026-10-28T16:20:55.713Z  part 1    runs\2026-10-28-haiti-louisiana\part-1\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-10-28T16:20:56.452Z  part 1    runs\2026-10-28-haiti-louisiana\part-1\stills\sheet-9x16-1.png (6 shots, 2 rows)
+2026-10-28T16:20:56.452Z  part 1  stills: done in 80.9 s
+2026-10-28T16:22:27.405Z  part 1  part 1 of 2, 9:16: 3 scenes, 6 shots
+2026-10-28T16:22:27.406Z  part 1  sound: start
+2026-10-28T16:22:49.826Z  part 1    F:\Video Studio\runs\2026-10-28-haiti-louisiana\part-1\audio\mix.wav: 33.49 s, -14.01 LUFS, true peak -1.21 dB, 2 music moods, 28 effects, music -31.4 dB under the voice
+2026-10-28T16:22:49.827Z  part 1  sound: done in 22.4 s
+2026-10-28T16:22:53.676Z  part 1  part 1 of 2, 9:16: 3 scenes, 6 shots
+2026-10-28T16:22:53.678Z  part 1  preview: start
+2026-10-28T16:22:53.702Z  part 1  bundle: start
+2026-10-28T16:22:59.732Z  part 1  bundle: done in 6.0 s
+2026-10-28T16:28:21.991Z  part 1    runs\2026-10-28-haiti-louisiana\part-1\preview\haiti-louisiana-part-1-9x16-preview-v1.mp4: 33.50 s of video, 540x960, in 318.4 s (9.51 s per video second)
+2026-10-28T16:28:21.995Z  part 1    runs\2026-10-28-haiti-louisiana\part-1\preview\haiti-louisiana-part-1-9x16-preview-v1.srt
+2026-10-28T16:28:22.007Z  part 1  preview: done in 328.3 s
+2026-10-28T16:30:21.839Z  part 1  part 1 of 2, 9:16: 3 scenes, 6 shots
+2026-10-28T16:30:21.840Z  part 1  time: start
+2026-10-28T16:30:21.844Z  part 1    6 shots over 33.5 s: shortest 3.1 s, longest 6.9 s
+2026-10-28T16:30:21.844Z  part 1  time: done in 0.0 s
+2026-10-28T16:30:21.844Z  part 1  sound: start
+2026-10-28T16:30:30.282Z  part 1    F:\Video Studio\runs\2026-10-28-haiti-louisiana\part-1\audio\mix.wav: 33.49 s, -14.01 LUFS, true peak -1.21 dB, 2 music moods, 28 effects, music -31.4 dB under the voice
+2026-10-28T16:30:30.283Z  part 1  sound: done in 8.4 s
+2026-10-28T16:30:30.283Z  part 1  preview: start
+2026-10-28T16:30:30.304Z  part 1  bundle: start
+2026-10-28T16:30:36.645Z  part 1  bundle: done in 6.3 s
+2026-10-28T16:36:18.962Z  part 1    runs\2026-10-28-haiti-louisiana\part-1\preview\haiti-louisiana-part-1-9x16-preview-v2.mp4: 33.50 s of video, 540x960, in 337.6 s (10.08 s per video second)
+2026-10-28T16:36:18.965Z  part 1    runs\2026-10-28-haiti-louisiana\part-1\preview\haiti-louisiana-part-1-9x16-preview-v2.srt
+2026-10-28T16:36:18.976Z  part 1  preview: done in 348.7 s
+2026-10-28T16:38:03.352Z  part 1  part 1 of 2, 9:16: 3 scenes, 6 shots
+2026-10-28T16:38:03.354Z  part 1  time: start
+2026-10-28T16:38:03.358Z  part 1    6 shots over 33.5 s: shortest 3.1 s, longest 6.9 s
+2026-10-28T16:38:03.359Z  part 1  time: done in 0.0 s
+2026-10-28T16:38:03.359Z  part 1  sound: start
+2026-10-28T16:38:03.369Z  part 1    mix is already up to date (the plan and the voice have not changed)
+2026-10-28T16:38:03.369Z  part 1  sound: done in 0.0 s
+2026-10-28T16:38:03.369Z  part 1  preview: start
+2026-10-28T16:38:03.386Z  part 1  bundle: start
+2026-10-28T16:38:12.094Z  part 1  bundle: done in 8.7 s
+2026-10-28T16:43:55.503Z  part 1    runs\2026-10-28-haiti-louisiana\part-1\preview\haiti-louisiana-part-1-9x16-preview-v3.mp4: 33.50 s of video, 540x960, in 336.3 s (10.04 s per video second)
+2026-10-28T16:43:55.506Z  part 1    runs\2026-10-28-haiti-louisiana\part-1\preview\haiti-louisiana-part-1-9x16-preview-v3.srt
+2026-10-28T16:43:55.520Z  part 1  preview: done in 352.2 s
+2026-10-28T16:44:45.731Z  part 1  part 1 of 2, 9:16: 3 scenes, 6 shots
+2026-10-28T16:44:45.733Z  part 1  video: start
+2026-10-28T16:44:45.756Z  part 1  bundle: start
+2026-10-28T16:45:06.222Z  part 1  bundle: done in 20.5 s
+2026-10-28T16:51:56.104Z  part 1    runs\2026-10-28-haiti-louisiana\part-1\out\haiti-louisiana-part-1-9x16-v1.mp4: 33.50 s of video, 1080x1920, in 405.3 s (12.10 s per video second)
+2026-10-28T16:51:56.108Z  part 1    runs\2026-10-28-haiti-louisiana\part-1\out\haiti-louisiana-part-1-9x16-v1.srt
+2026-10-28T16:51:56.122Z  part 1  video: done in 430.4 s
+2026-10-28T16:52:36.056Z  part 1  part 1 of 2, 9:16: 3 scenes, 6 shots
+2026-10-28T16:52:36.058Z  part 1  stills: start
+2026-10-28T16:52:36.078Z  part 1  bundle: start
+2026-10-28T16:52:53.441Z  part 1  bundle: done in 17.4 s
+2026-10-28T16:53:04.922Z  part 1    6 stills in runs\2026-10-28-haiti-louisiana\part-1\stills\9x16
+2026-10-28T16:53:05.297Z  part 1    runs\2026-10-28-haiti-louisiana\part-1\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-10-28T16:53:06.000Z  part 1    runs\2026-10-28-haiti-louisiana\part-1\stills\sheet-9x16-1.png (6 shots, 2 rows)
+2026-10-28T16:53:06.001Z  part 1  stills: done in 29.9 s
+2026-10-31T07:44:46.595Z  part 2  part 2 of 2, 9:16: 3 scenes, 8 shots
+2026-10-31T07:44:46.617Z  part 2  voice: start
+2026-10-31T08:02:03.122Z  part 2    voice.wav: 40.85 s, 98 words, timings from heard, -17.08 LUFS
+2026-10-31T08:02:03.189Z  part 2  voice: done in 1036.5 s
+2026-10-31T08:04:03.793Z  part 2  part 2 of 2, 9:16: 3 scenes, 8 shots
+2026-10-31T08:04:03.795Z  part 2  time: start
+2026-10-31T08:04:03.808Z  part 2    8 shots over 40.8 s: shortest 3.2 s, longest 6.1 s
+2026-10-31T08:04:03.808Z  part 2  time: done in 0.0 s
+2026-10-31T08:04:03.808Z  part 2  sound: start
+2026-10-31T08:04:39.266Z  part 2    F:\Video Studio\runs\2026-10-28-haiti-louisiana\part-2\audio\mix.wav: 40.85 s, -14.01 LUFS, true peak -1.26 dB, 3 music moods, 38 effects, music -31.1 dB under the voice
+2026-10-31T08:04:39.266Z  part 2  sound: done in 35.5 s
+2026-10-31T08:04:39.267Z  part 2  stills: start
+2026-10-31T08:04:39.333Z  part 2  bundle: start
+2026-10-31T08:05:36.596Z  part 2  bundle: done in 57.3 s
+2026-10-31T08:06:19.950Z  part 2    8 stills in runs\2026-10-28-haiti-louisiana\part-2\stills\9x16
+2026-10-31T08:06:20.528Z  part 2    runs\2026-10-28-haiti-louisiana\part-2\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-10-31T08:06:21.432Z  part 2    runs\2026-10-28-haiti-louisiana\part-2\stills\sheet-9x16-1.png (8 shots, 2 rows)
+2026-10-31T08:06:21.432Z  part 2  stills: done in 102.2 s
+2026-10-31T08:07:33.206Z  part 2  part 2 of 2, 9:16: 3 scenes, 8 shots
+2026-10-31T08:07:33.208Z  part 2  preview: start
+2026-10-31T08:07:33.227Z  part 2  bundle: start
+2026-10-31T08:07:39.892Z  part 2  bundle: done in 6.7 s
+2026-10-31T08:13:11.150Z  part 2    runs\2026-10-28-haiti-louisiana\part-2\preview\haiti-louisiana-part-2-9x16-preview-v1.mp4: 40.87 s of video, 540x960, in 323.4 s (7.91 s per video second)
+2026-10-31T08:13:11.154Z  part 2    runs\2026-10-28-haiti-louisiana\part-2\preview\haiti-louisiana-part-2-9x16-preview-v1.srt
+2026-10-31T08:13:11.173Z  part 2  preview: done in 338.0 s
+2026-10-31T08:14:04.127Z  part 2  part 2 of 2, 9:16: 3 scenes, 8 shots
+2026-10-31T08:14:04.129Z  part 2  time: start
+2026-10-31T08:14:04.132Z  part 2    8 shots over 40.8 s: shortest 3.2 s, longest 6.1 s
+2026-10-31T08:14:04.132Z  part 2  time: done in 0.0 s
+2026-10-31T08:14:04.133Z  part 2  sound: start
+2026-10-31T08:14:04.144Z  part 2    mix is already up to date (the plan and the voice have not changed)
+2026-10-31T08:14:04.144Z  part 2  sound: done in 0.0 s
+2026-10-31T08:14:04.144Z  part 2  video: start
+2026-10-31T08:14:04.162Z  part 2  bundle: start
+2026-10-31T08:14:10.447Z  part 2  bundle: done in 6.3 s
+2026-10-31T08:21:30.200Z  part 2    runs\2026-10-28-haiti-louisiana\part-2\out\haiti-louisiana-part-2-9x16-v1.mp4: 40.87 s of video, 1080x1920, in 433.6 s (10.61 s per video second)
+2026-10-31T08:21:30.207Z  part 2    runs\2026-10-28-haiti-louisiana\part-2\out\haiti-louisiana-part-2-9x16-v1.srt
+2026-10-31T08:21:30.302Z  part 2  video: done in 446.2 s
+2026-10-31T08:21:44.194Z  part 2  part 2 of 2, 9:16: 3 scenes, 8 shots
+2026-10-31T08:21:44.195Z  part 2  stills: start
+2026-10-31T08:21:44.213Z  part 2  bundle: start
+2026-10-31T08:21:58.931Z  part 2  bundle: done in 14.7 s
+2026-10-31T08:22:13.506Z  part 2    8 stills in runs\2026-10-28-haiti-louisiana\part-2\stills\9x16
+2026-10-31T08:22:13.891Z  part 2    runs\2026-10-28-haiti-louisiana\part-2\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-10-31T08:22:14.747Z  part 2    runs\2026-10-28-haiti-louisiana\part-2\stills\sheet-9x16-1.png (8 shots, 2 rows)
+2026-10-31T08:22:14.747Z  part 2  stills: done in 30.6 s
+2026-10-31T09:01:13.141Z  part 2  part 2 of 2, 9:16: 3 scenes, 8 shots
+2026-10-31T09:01:13.142Z  part 2  stills: start
+2026-10-31T09:01:13.162Z  part 2  bundle: start
+2026-10-31T09:01:33.790Z  part 2  bundle: done in 20.6 s
+2026-10-31T09:01:48.525Z  part 2    8 stills in runs\2026-10-28-haiti-louisiana\part-2\stills\9x16
+2026-10-31T09:01:48.905Z  part 2    runs\2026-10-28-haiti-louisiana\part-2\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-10-31T09:01:49.754Z  part 2    runs\2026-10-28-haiti-louisiana\part-2\stills\sheet-9x16-1.png (8 shots, 2 rows)
+2026-10-31T09:01:49.754Z  part 2  stills: done in 36.6 s
+2026-10-31T09:02:36.244Z  part 2  part 2 of 2, 9:16: 3 scenes, 8 shots
+2026-10-31T09:02:36.249Z  part 2  stills: start
+2026-10-31T09:02:36.268Z  part 2  bundle: start
+2026-10-31T09:02:48.383Z  part 2  bundle: done in 12.1 s
+2026-10-31T09:03:03.434Z  part 2    8 stills in runs\2026-10-28-haiti-louisiana\part-2\stills\9x16
+2026-10-31T09:03:03.806Z  part 2    runs\2026-10-28-haiti-louisiana\part-2\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-10-31T09:03:04.697Z  part 2    runs\2026-10-28-haiti-louisiana\part-2\stills\sheet-9x16-1.png (8 shots, 2 rows)
+2026-10-31T09:03:04.697Z  part 2  stills: done in 28.4 s
+2026-10-31T09:03:04.698Z  part 2  video: start
+2026-10-31T09:10:11.310Z  part 2    runs\2026-10-28-haiti-louisiana\part-2\out\haiti-louisiana-part-2-9x16-v2.mp4: 40.87 s of video, 1080x1920, in 425.8 s (10.42 s per video second)
+2026-10-31T09:10:11.313Z  part 2    runs\2026-10-28-haiti-louisiana\part-2\out\haiti-louisiana-part-2-9x16-v2.srt
+2026-10-31T09:10:11.348Z  part 2  video: done in 426.6 s
+2026-10-31T09:10:50.829Z  part 2  part 2 of 2, 9:16: 3 scenes, 8 shots
+2026-10-31T09:10:50.830Z  part 2  stills: start
+2026-10-31T09:10:50.850Z  part 2  bundle: start
+2026-10-31T09:11:08.711Z  part 2  bundle: done in 17.9 s
+2026-10-31T09:11:23.089Z  part 2    8 stills in runs\2026-10-28-haiti-louisiana\part-2\stills\9x16
+2026-10-31T09:11:23.525Z  part 2    runs\2026-10-28-haiti-louisiana\part-2\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-10-31T09:11:24.381Z  part 2    runs\2026-10-28-haiti-louisiana\part-2\stills\sheet-9x16-1.png (8 shots, 2 rows)
+2026-10-31T09:11:24.381Z  part 2  stills: done in 33.6 s
+2026-10-31T09:11:24.382Z  part 2  video: start
+2026-10-31T09:18:25.064Z  part 2    runs\2026-10-28-haiti-louisiana\part-2\out\haiti-louisiana-part-2-9x16-v3.mp4: 40.87 s of video, 1080x1920, in 419.9 s (10.27 s per video second)
+2026-10-31T09:18:25.069Z  part 2    runs\2026-10-28-haiti-louisiana\part-2\out\haiti-louisiana-part-2-9x16-v3.srt
+2026-10-31T09:18:25.112Z  part 2  video: done in 420.7 s
+2026-10-31T11:15:02.375Z  output  9:16 full video:
+2026-10-31T11:17:12.285Z  output      F:\Video Studio\runs\2026-10-28-haiti-louisiana\cuts\full\audio\mix.wav: 74.37 s, -14.01 LUFS, true peak -1.22 dB, 5 music moods, 66 effects, music -31.3 dB under the voice
+2026-10-31T11:23:05.802Z  output    runs\2026-10-28-haiti-louisiana\out\haiti-louisiana-9x16-v1.mp4: 74.37 s, 1080x1920
+2026-10-31T11:23:05.804Z  output      ok   The file plays: 1080x1920, 30 pictures a second, 74.4 s, picture and sound both there; played through from start to finish
+2026-10-31T11:23:05.804Z  output      ok   It is as long as its parts together: 74.4 s; its 2 pieces add up to 74.4 s
+2026-10-31T11:23:05.806Z  output      ok   Its pictures are the parts that passed: every frame against haiti-louisiana-part-1-9x16-v1.mp4 and haiti-louisiana-part-2-9x16-v3.mp4 (the strongest difference is 1 of 255; over 16 would be a different picture)
+2026-10-31T11:23:05.863Z  output      ok   Its sound is the mix made for the whole video: second for second (what is left over is 37 dB under it at most)
+2026-10-31T11:23:05.863Z  output      ok   There is no dead silence: the sound never drops out; the longest pause between words is 2.6 s
+2026-10-31T11:23:05.865Z  output      ok   The sound is at the right level: loudness -14.0 LUFS, the level video sites play at (the target is -14, give or take 0.5); highest peak -1.2 dB (the limit is -1)
+2026-10-31T11:23:05.866Z  output      ok   Nothing drowns the words: 66 sound effects, the loudest of those over words 22 dB under the voice; the music sits 31.3 dB under the voice while someone speaks
+2026-10-31T11:23:05.867Z  output      FIX  Every join and the cover hold up: a strip of frames across the join between parts, and the cover picture
+2026-10-31T11:23:05.870Z  output            problem: the joins and the cover have not been looked at yet
+2026-10-31T11:23:05.871Z  output      to look at: runs\2026-10-28-haiti-louisiana\out\look\haiti-louisiana-9x16-v1 (each join) and runs\2026-10-28-haiti-louisiana\out\haiti-louisiana-9x16-v1-cover-side.jpg; then write runs\2026-10-28-haiti-louisiana\out\haiti-louisiana-9x16-v1.look.json
+2026-10-31T11:23:05.881Z  output  runs\2026-10-28-haiti-louisiana\delivery.md
+2026-10-31T11:32:18.394Z  output  9:16 full video:
+2026-10-31T11:32:19.076Z  output    runs\2026-10-28-haiti-louisiana\out\haiti-louisiana-9x16-v1.mp4: already made from these parts
+2026-10-31T11:32:19.430Z  output  runs\2026-10-28-haiti-louisiana\delivery.md
+2026-10-31T13:06:56.421Z  output  9:16 full video:
+2026-10-31T13:06:56.848Z  output    runs\2026-10-28-haiti-louisiana\out\haiti-louisiana-9x16-v1.mp4: already made from these parts
+2026-10-31T13:06:57.186Z  output  runs\2026-10-28-haiti-louisiana\delivery.md

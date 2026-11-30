@@ -153,8 +153,33 @@ export function ShotPicture({
   // An explainer graphic of What's the Catch?: drawn in place of the scene, each piece arriving on
   // the word that names it.
   if (shot.graphic) {
+    // A journey's camera runs on across the shots of its world: the shots just before, with
+    // the frames their things arrived on (PlaguePicture's timeline).
+    const g0 = shot.graphic;
+    const before: {
+      g: typeof g0 & { kind: 'journey' };
+      start: number;
+      duration: number;
+      times: number[];
+    }[] = [];
+    if (g0.kind === 'journey') {
+      for (let i = ts.index - 1; i >= 0 && before.length < 24; i--) {
+        const p = shots[i];
+        const pg = p?.shot.graphic;
+        if (!p || !pg || pg.kind !== 'journey' || pg.world !== g0.world) break;
+        const pd = p.endFrame - p.startFrame;
+        const pw = track ? track.words.filter((w) => w.lineId === p.shot.line) : [];
+        before.unshift({
+          g: pg,
+          start: p.startFrame,
+          duration: pd,
+          times: stepFrames(graphicSteps(pg), pw, p.startFrame, pd, fps, false),
+        });
+      }
+    }
     return (
       <ExplainerGraphic
+        before={before}
         graphic={shot.graphic}
         local={local}
         duration={duration}

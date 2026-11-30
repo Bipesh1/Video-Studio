@@ -1,0 +1,11 @@
+
+> video-studio@0.1.0 make
+> tsx cli/src/make.ts --run=2026-11-26-plague-line --part=2 --video
+
+part 2 of 3, 9:16: 1 scenes, 11 shots
+video: start
+bundle: start
+bundle: done in 23.8 s
+  runs\2026-11-26-plague-line\part-2\out\plague-line-part-2-9x16-v2.mp4: 24.93 s of video, 1080x1920, in 780.2 s (31.29 s per video second)
+  runs\2026-11-26-plague-line\part-2\out\plague-line-part-2-9x16-v2.srt
+video: done in 807.0 s

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "video": "falling-into-jupiter-part-2-16x9-v5.mp4",
+  "stills": {
+    "s016": "ok",
+    "s017": "ok",
+    "s018": "ok",
+    "s019": "ok",
+    "s020": "ok",
+    "s021": "ok",
+    "s022": "ok",
+    "s023": "ok",
+    "s024": "ok",
+    "s025": "ok",
+    "s026": "ok",
+    "s027": "ok",
+    "s028": "ok",
+    "s029": "ok",
+    "s030": "ok",
+    "s031": "ok",
+    "s032": "ok"
+  },
+  "strips": {},
+  "playbook": "ok",
+  "fixed": [
+    "Built under treatment.md and Biku's sound approach (each thing its own sound, several scene sounds, music small and changing only at real turns): the windshield leans in on the cloud tops, layer under layer sliding past; the alarm (a new two-tone ship alarm), red lamps, RADIATION on the screen, sparks on the glass; out through the window, the ship drifting toward the giant, a gauge top right; the engine's flame and roar dying on 'switch'; the camera pulls back to the ship and Jupiter; the fall, faster and faster, stars streaking. Music: calm (going on from part 1), tense at the alarm, dark and vast outside.",
+    "Stills: RADIATION overlapped the speed (the warning now takes the screen); the radiation sparks were missing; after the engines went off the camera sat close on the ship against empty black (now pulls back to the ship and Jupiter); the ship slipped out of frame at the end. Sound: part 2 opened on the dark music while still in the calm cabin (now calm until the alarm); a mood set at a scene's start no longer stacks on the scene's own.",
+    "Biku, 2026-11-28: Jupiter is now a 3D globe (stripes wrapped round it, the Sun's light and shadow, the Great Red Spot turning into view) in every outside and window shot; the rocket redrawn as the classic design he picked (nose cone, three-pane window, portholes, swept fins, engine bell). Sound: the music changes texture with each event and sits about 29.6 dB under the voice."
+  ],
+  "notes": [
+    "Looked at: two still sheets at 0.6 of each shot, the sound plan's 32 cues and three music moods, the layers measured.",
+    "Looked at again for the 3D globe and the new rocket: both still sheets of every shot at full size, and a moving frame of the fall at 0:36 of part 2."
+  ]
+}

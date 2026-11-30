@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "2026-11-08-cells-volunteer",
+  "created": "2026-11-08",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "brand": "dilemma-table",
+  "voice": "leak",
+  "sizes": [
+    "9:16"
+  ],
+  "vertical": "full",
+  "masterPrompt": "prompts/dilemma-explainer.md"
+}

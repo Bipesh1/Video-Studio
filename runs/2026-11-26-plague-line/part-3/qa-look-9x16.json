@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "video": "plague-line-part-3-9x16-v2.mp4",
+  "stills": {
+    "s30": "ok",
+    "s31": "ok",
+    "s32": "ok",
+    "s33": "ok",
+    "s34": "ok",
+    "s35": "ok",
+    "s36": "ok",
+    "s37": "ok",
+    "s38": "ok",
+    "s39": "ok",
+    "s40": "ok",
+    "s41": "ok",
+    "s42": "ok",
+    "s43": "ok"
+  },
+  "strips": {},
+  "playbook": "ok",
+  "fixed": [
+    "Built under treatment.md, one camera from part 2's last frame: a red ring on your light, the far red eyes open again, the dawn dims; a window on your belly (YOUR GUT), its folds with faces, your immune cells diving and striking, the folds sore; one immune cell holds its WANTED poster beside a gut fold and pounces on it while the germ slips away; back down the line to the graves, two scientists in doubt over a tray of bones (TOO FEW TO BE SURE?), two by a glowing strand (IT STILL HOLDS); up above thousands of lines, a wave of light on 'marks'; back to you turning to look down the line, the far eyes closing.",
+    "Stills: the flight back to the graves crossed bare ground (now along the line first, then down); the cut-away showed early as a floating block (now opens as the camera sinks); the scientists tiny and their labels off the edge (camera close on each group, people bigger, moving just before each word); the far eyes vanished on the bright dawn (a dark patch of smoke behind them).",
+    "v1: the top of the gut window was nearly empty for 0.5 s before the first immune cell came in (and it dived through the YOUR GUT label); v2: the cells come in at once, the label fades as they do, soft bits drift above the folds."
+  ],
+  "notes": [
+    "Looked at: three still sheets, the scientists at shot starts, a 1.5-frames-a-second sheet of v1."
+  ]
+}

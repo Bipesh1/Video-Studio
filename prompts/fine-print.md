@@ -1,8 +1,18 @@
 # What's the Catch?: how to write a script
 
-## Script guide, explainer edition (v4.4)
+## Script guide, explainer edition (v4.9)
 
 For Biku: paste everything under the line into whichever AI writes the script, and fill in the INPUTS at the bottom.
+
+What changed from v4.8 (2026-11-11): every script is built on the spine of the best explainers, under whatever shape the topic takes. Biku, after a Rule Zero script lost newcomers in five places: "the script should be well structured, first research how explainer videos write the script", then "make sure that every script is written this way". The research (`knowledge/playbooks/explainer-scripts.md`, from the transcripts of fourteen Kurzgesagt videos and Shorts, Zack D. Films, TED-Ed, Veritasium and CGP Grey) found one order in all of them. The shapes stay free (section 4); the spine under them is new (section 4, "The spine under every shape"), section 3 gains the rules that hold the chain together, and section 7 a structure test and a stricter stranger test. v4.8 is in `prompts/old/fine-print-v4.8.md`.
+
+What changed from v4.7 (2026-10-28): the Haiti script came back 5 minutes 40 seconds long, because the topic card's note "Could it grow into a long video? Yes." was read as Biku asking for a long video. So the length is now its own input, **LENGTH**, and it is a Short unless that line says "long video" (sections 2, 4 and 10). v4.7 is in `prompts/old/fine-print-v4.7.md`.
+
+What changed from v4.6 (2026-10-28): after the 15-second Alaska map test Biku said it "looks good", but it was "animation on a single picture ... we need more immersive drawings added there with the camera movement". So in history with a catch **the map is the thread, not the whole video**: the camera goes down from the map into at least three drawn scenes (the people, the room, the place, the thing) and back up, and never stays more than about 8 seconds on the bare map (sections 4 and 5, and question 15 in section 7); and a history opening worked out to 9 (section 8). v4.6 is in `prompts/old/fine-print-v4.6.md`.
+
+What changed from v4.5 (2026-10-25): the bar is now **9 out of 10 on every score**, narration most of all (Biku: "it should be close to 9 out of 10 on narration and on many aspects"); narration has its own score with what it checks; and **the stranger test, line by line**, is written out and handed over with the script (Biku: "check if it's good, like if the user understands it properly"). v4.5 is in `prompts/old/fine-print-v4.5.md`.
+
+What changed from v4.4 (2026-10-25): Biku found the storytelling "not at the required satisfaction level" and asked for a fourth kind of topic, **history with a catch** (an incident of war, trade or money in a country's history, told with animated maps). So: the history kind (sections 2, 4 and 5, with map pictures); **a story, not a checklist** (one mystery opened early, a twist the viewer can check for themselves, a second bigger twist, a last line that stays; section 4); **a score sheet the writer fills in before handing over**, and anything under 8 is rewritten (section 7); and **delivery notes for the narrator** on the lines that matter (section 3). v4.4 is in `prompts/old/fine-print-v4.4.md`.
 
 What changed from v4.3 (2026-10-24): the Kurzgesagt ideas are a toolbox, not a recipe (Biku, after "Your First Memory": "you put those clue 1 clue 2 and clue 3 for every shorts? ... be flexible when you work with other shorts"). Counted steps, a gauge and signposts are used only when the topic asks for them, and no two Shorts in a row are built the same way. v4.3 is in `prompts/old/fine-print-v4.3.md`.
 
@@ -45,11 +55,13 @@ If a line is clever but a stranger would not follow it, rewrite it plainly. No s
 
 ## 2. What the video is
 
-An animated explainer of an interesting topic, with good drawings and animation. **Mostly a vertical Short of about 1 minute (a little longer is fine, up to about 1 minute 20), about 145 to 170 spoken words (our narrator is calm, about 2.4 words a second); the surprise by the middle, one twist kept for the end.** A long YouTube video (4 to 6 minutes, 600 to 900 words) only when Biku asks for one. Three kinds of topic:
+An animated explainer of an interesting topic, with good drawings and animation. **Mostly a vertical Short of about 1 minute (a little longer is fine, up to about 1 minute 20), about 145 to 170 spoken words (our narrator is calm, about 2.4 words a second); the surprise by the middle, one twist kept for the end.** A long YouTube video (4 to 6 minutes, 600 to 900 words) only when the LENGTH input says "long video". A note that a topic "could grow into a long video" is about later, not this script: write the Short. Four kinds of topic:
 
 - **Money:** why cinema popcorn costs nine dollars, why airlines sell more seats than the plane has.
 - **Science and space:** why your phone's map only works because time runs faster in space, why the Amazon is not really the Earth's lungs, why the gold in your ring came from two dead stars colliding.
 - **Anything else** that passes the same test: the body, food, history, the home.
+
+**The fourth kind: history with a catch.** A real incident from a country's history, of war, trade, money or borders, with a catch most people don't know: the deal that looked foolish and wasn't (Alaska for about two cents an acre), the war that nearly started over a pig, the island of nutmeg traded for Manhattan. Told by a map that comes alive: the camera flies over the place and time, routes and borders draw themselves, then it dives into the scene where it happened and comes back up to show what it changed. Its test: **it is true and documented, the catch changes how the viewer sees the place, and it can be told as a journey over a map.** War is never glorified and suffering is never a joke: the humour comes only from the absurd part of the story.
 
 The test for every topic: **the viewer has touched it today, and the catch flips something they were sure about.** "Why doesn't the Moon fall down?" fails: many learned the answer at school, and nobody's day depends on it. "Your phone's map needs Einstein" passes: everyone used a map today and almost nobody knows it.
 
@@ -75,6 +87,12 @@ The test for every topic: **the viewer has touched it today, and the catch flips
 8. **Every "it", "they" and "this" has an owner the viewer has just heard.**
 9. **Join the steps with "so", "but" and "because".** Each step is caused by the one before.
 10. No em dashes. No emoji. Mark one important word a line with asterisks for the captions: `Up there, time runs *faster*.`
+11. **But and so, never "and then."** Every line is joined to the one before by cause ("so", "because", "which means") or push-back ("but"), or is the answer to a question just asked. Every link of the chain is said aloud; none is left for the viewer to fill in.
+12. **A new word arrives as the answer to a problem, its job before its name** ("the cinema's real business, the snack counter"), or with its meaning in the same sentence. At most about three new words in a Short.
+13. **One comparison or metaphor, kept.** If the video uses one (a city of cells, a tax), set it up once in plain words, give each thing one role in it, use it the same way to the end.
+14. **Verbs a person could draw:** "the airline sells your seat twice", never "handles", "deals with", "follow it".
+15. **Name the wrong idea, then correct it,** where there is one ("You'd think the ticket pays for the film."): viewers who hear their own wrong idea knocked down learn about twice as much (Muller, 2008).
+16. **Delivery notes for the narrator** on the lines that matter, in curly brackets after the line (round brackets are for what the mascot does): `{slower}`, `{pause before "probably not"}`, `{lean on "never"}`, `{warm}`, `{almost a whisper}`. The studio turns them into the voice's pace and pauses. A reveal is said slower than the build-up before it; a joke has a pause before its last word.
 
 ## 4. The shape: chosen for the topic
 
@@ -83,6 +101,16 @@ Topics differ, so the shape does too (Biku, 2026-10-21: "don't always follow a r
 1. **The hook comes first.** Within the first three seconds, the first line states the question or the wild fact in plain words over the thing itself, so the viewer knows what the video is about. No greeting, no logo, no "in this video".
 2. **The last line answers the first.** Then end one of two ways, whichever suits the topic: lead back into the first line so the Short plays round again, or widen out to everyone and leave wonder ("billions of people go through this, and we are only beginning to understand it").
 3. **Every step is shown as it is said**, in plain words, with its facts true and sourced.
+
+**The spine under every shape.** Whatever the shape, the sentences go in this order, because every strong explainer read does it (`knowledge/playbooks/explainer-scripts.md`):
+
+1. **The hook** (one sentence): the question or the wild fact, about something the viewer knows.
+2. **What is normal, then the "but"** that makes it strange; the wrong idea people hold, where there is one.
+3. **The question, said aloud** by about 15 seconds, unless the hook was the question.
+4. **The point in one plain sentence by about a third of the way in** ("In a nutshell, the cinema is a snack shop that shows films."). The catch or the twist may wait for the middle; the point may not. Everything after deepens that sentence.
+5. **Three steps, each caused by the one before** (four only if they share one shape), joined by "but" or "so".
+6. **One turn** that widens the same thread (the catch, the cost, you), never a new topic.
+7. **The close answers the hook** in its own words, in one plain sentence that cannot be read two ways.
 
 Between them, pick the shape that explains this topic best. Some that work:
 
@@ -120,17 +148,37 @@ Between them, pick the shape that explains this topic best. Some that work:
 
 Mix the shapes when the topic asks (a journey with a myth at its start), and keep the picture moving. The studio's beats (the question, the moment, follow the clue, the catch, the proof, your move) are a menu for the middle, in any order; only the hook and the payoff hold their places.
 
-**A long YouTube video (only when Biku asks): 4 to 6 minutes, 600 to 900 words.** The same six steps, larger: a hook of 10 to 20 seconds (within three seconds the viewer knows what it is about, by ten the title's promise is proved), a moment of 20 to 30 seconds with one open loop, three or four loops over 2 to 4 minutes (each opens a smaller question, builds it, answers it, and ends a little before the viewer expects), the catch, the proof (what nobody knows yet, said plainly), the payoff. Mark the 30 to 50 seconds that work alone as a Short with `[SHORT FROM HERE]` and `[SHORT TO HERE]`.
+**A long YouTube video (only when LENGTH says "long video"): 4 to 6 minutes, 600 to 900 words.** The same six steps, larger: a hook of 10 to 20 seconds (within three seconds the viewer knows what it is about, by ten the title's promise is proved), a moment of 20 to 30 seconds with one open loop, three or four loops over 2 to 4 minutes (each opens a smaller question, builds it, answers it, and ends a little before the viewer expects), the catch, the proof (what nobody knows yet, said plainly), the payoff. Mark the 30 to 50 seconds that work alone as a Short with `[SHORT FROM HERE]` and `[SHORT TO HERE]`.
 
 Keep the beat names in the delivered script as THE HOOK, THE MOMENT, THE LOOPS, THE CATCH, THE PROOF, THE PAYOFF.
 
 The first line must be a real question or a plain wild fact that the last line answers. It must not start with "In this video", "Did you know", "Have you ever wondered" or "Imagine".
+
+**A story, not a checklist.** The strongest Shorts are one mystery, not a list of facts (never "Clue one, clue two, clue three" unless the topic is truly a list):
+
+1. **Open one question the viewer cares about** by about 20 seconds, and do not answer it yet.
+2. **Give the viewer something to check for themselves** (look at your own first memory: are you seeing it from above?), so the surprise happens in their head, not only on screen.
+3. **Land the catch by the middle, then a second, bigger twist** that widens it (it is not only baby memories: every memory is rebuilt each time you remember it).
+4. **One moment of feeling:** the unsettling, funny or moving thing a viewer will repeat to a friend.
+5. **A last line that stays**, said as a plain sentence; never two questions in a row.
+
+**In history with a catch,** the hook is the strangest true moment of the incident ("In 1859, a pig nearly started a war between Britain and America."); the middle follows the map (who, where, what was at stake), the catch flips the obvious reading, and the payoff shows what it still changes today. **The map is the thread, the scenes are the story:** every few lines the camera goes down from the map into a drawn scene where the people are (two men signing a treaty at four in the morning, the farmer and the pig, a fort too small to hold) and comes back up to the map to show what it changed. At least three scenes in a Short, and never more than about 8 seconds on the bare map. Write the lines so they give the scenes something to show: a person, a place, an hour, a thing in a hand.
 
 **In a what-if,** the hook is the what-if itself, about "you" ("Could your body ever learn to live without sleep?"); the loops travel into what the thing really does (into the sleeping brain); the catch is the twist (the price, the limit, or where it already happens); the payoff answers plainly ("So could you evolve to never sleep? Not with a brain like yours.").
 
 ## 5. The pictures: one after each line
 
 After each spoken line, on its own line, write the picture in square brackets. Every piece marked `(on: word)` appears when that word is spoken; choose a word that is in the line. Pieces without `(on: ...)` appear one after another.
+
+### The map pictures (for history with a catch)
+
+- `[MAP: the North Pacific in 1867, Russia on the left, Alaska lit up | show: a price tag "$7.2 MILLION" (on: million)]`
+  A drawn map of the place and time, flown over like the rest of the world: the camera moves across it, never a still map.
+- `[ROUTE: a ship from San Francisco to Sitka, drawn on as it sails (on: sailed)]` A route of ships, armies, trade or money drawing itself.
+- `[BORDER: the line moves from here to here (on: lost)]` A border or a coastline changing hands.
+- `[DOWN INTO: the island, the farm, the pig in the potato patch]` The camera dives from the map into the scene where it happened. Use it at least three times in a Short, each time to a different scene with people, a room or a thing in it, never a second map.
+- `[UP TO: the map, the island now American | show: the new border (on: border)]` Back up from the scene to the map, to show what that moment changed.
+- `[DATELINE: SAN JUAN ISLAND, 1859]` The place and the year, the first time they matter.
 
 ### The journey pictures (use these for most lines)
 
@@ -191,12 +239,45 @@ Do not write: characters, faces or dialogue; more than one picture for one line;
 8. Would the first line and picture alone stop me swiping?
 9. Is there a small laugh or two, and does each one come from the topic?
 10. In a what-if: is every answer real, and is what nobody knows said plainly?
-11. Is it about 145 to 170 words, and does the surprise come by about the middle?
+11. Is it about 145 to 170 words with no step cut to get there (longer is fine when every line is needed; Biku, 2026-11-14: "don't cut the words to fit the time duration"), and does the surprise come by about the middle?
 12. Is every big turn clear to a stranger, said in plain words?
 13. Is this Short built differently from the last one, and is every tool in it there because the topic needs it?
 14. Is there a `[BEAT]` after each joke and surprise, and no more than five?
+15. In history: is every fact documented, is the legend said as legend, and is nothing about suffering played for laughs? Does the camera go down into at least three drawn scenes, with no more than about 8 seconds on the bare map?
 
 If any answer is no, rewrite that line more plainly.
+
+**Then the structure test.** Yes to all five or rewrite: the one question asked by about 15 seconds and answered by the last line; the point in one plain sentence by about a third of the way in; every line joined by "but" or "so" with no missing link; three steps, one turn, at most about three new words, each with its job before its name; the wrong idea said and knocked down where there is one.
+
+**Then the stranger test, line by line, written out.** Read only the words, in order, once each, as someone who has never heard of the topic and is scrolling with half their attention: not the pictures, not the sources. Never fill a gap with what you know; if the line does not say it, the stranger does not hear it. For every spoken line write one short phrase: what a stranger hears from it (a question they are left with counts). Mark the line if:
+
+- it raises a "how?" or "who?" that no later line answers;
+- a verb or an ending is too vague to picture ("follow it", "unnoticed");
+- the last line could be read two ways;
+
+- it uses a word the viewer has not been given (a name, a term, an abbreviation);
+- an "it", "this", "they" or "that" could point at two things;
+- it jumps: the step that joins it to the line before is missing;
+- a number has no sense of size (what it is a number of, big or small compared with what);
+- it holds two ideas, or is longer than about 18 words;
+- it only makes sense with the picture, and the picture is not described.
+
+Rewrite every marked line, and test again.
+
+**Then score it, honestly, and rewrite until every score is 9 or more.** The studio scores it again before building, and nothing is built below 9:
+
+| Score (1 to 10)   | 9 or more means                                                                                                                                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Hook              | The first line and picture would stop a stranger mid-swipe, and say what the video is about                                                                                                                                                                         |
+| Clarity           | The stranger test passes on every line, with nothing marked                                                                                                                                                                                                         |
+| Story and tension | One question pulls the viewer forward from the first 20 seconds to the end; it is not a list                                                                                                                                                                        |
+| Surprise          | The catch flips something they were sure of, by the middle, and a second twist widens it                                                                                                                                                                            |
+| Feeling           | One moment they will repeat to a friend (unsettling, funny or moving), earned, not announced                                                                                                                                                                        |
+| Ending            | The last line answers the first in one plain sentence and stays with them                                                                                                                                                                                           |
+| Pacing            | About 145 to 170 words, nothing repeated, beats where they belong, the reveal not rushed                                                                                                                                                                            |
+| Narration         | It sounds like a person talking when read aloud: mostly short sentences with a longer one now and then, no tongue twisters, no stacked numbers, numbers said simply, the rhythm slowing into each reveal, delivery notes on the reveals, the joke and the last line |
+
+Give the scores at the end of the script, with one line on the weakest one, and the stranger test above them.
 
 ## 8. A finished example (the opening)
 
@@ -212,6 +293,22 @@ NARRATOR: Most people think a satellite is watching their phone.
 [FLY: closer to the Earth, a satellite turning its eye toward the city]
 ```
 
+**A history opening that scores 9 (Alaska):**
+
+```
+1. THE HOOK
+NARRATOR: In 1867, Russia sold Alaska to America for about two cents an acre.
+[MAP: the North Pacific in 1867, Alaska in Russia's colour | show: a price tag "2¢ AN ACRE" (on: cents) | title: RUSSIA SOLD ALASKA / FOR 2 CENTS AN ACRE]
+NARRATOR: The deal was signed at four in the morning. {slower} Russia was in a hurry.
+[DOWN INTO: Washington at night, one lit window, two men over a treaty, a clock at four | show: the pen (on: signed)]
+
+2. THE MYSTERY
+NARRATOR: Why would anyone sell a land that big, that fast, that cheap?
+[UP TO: the map, Alaska's whole size beside the rest of America | show: the words "MORE THAN TWICE TEXAS" (on: big)]
+```
+
+Why it scores 9: the hook is the strangest true fact with its picture; the second line gives a person, a place and an hour, so the camera has a scene to go down into; the mystery is one plain question the rest of the video answers (Russia had just lost a war to Britain, which held the land next door, and could not defend Alaska). Facts: the price and the signing at 4 a.m. after a night of talks are in the National Archives' and the State Department's accounts; the fear of losing Alaska to Britain is in the Library of Congress's.
+
 ## 9. The layout to deliver
 
 ```
@@ -219,6 +316,7 @@ NARRATOR: Most people think a satellite is watching their phone.
 
 THE WORLD: (where the camera travels, in one or two lines)
 NEEDS DRAWING: (the things of that world the camera visits or opens)
+THE MAP: (for history: the place and time the map shows, the routes and borders that move on it, and the scenes the camera goes down into, at least three; otherwise "none")
 THE GAUGE: (only if something in the story really counts, fills or drains: its label, its kind and the words that change it, e.g. "REPAIRS LEFT, a number: 2,936 on 'damage', 42 on 'repair'"; otherwise "none")
 
 1. THE HOOK
@@ -230,6 +328,9 @@ NARRATOR: ...
 
 SOURCES:
 - ...
+
+STRANGER TEST: (each line: what a stranger understands, and any line marked and how it was fixed)
+SCORES: hook _, clarity _, story _, surprise _, feeling _, ending _, pacing _, narration _ (the weakest: ...)
 ```
 
 Then add:
@@ -239,38 +340,26 @@ Then add:
 
 ## 10. INPUTS
 
-- **TOPIC:** Your First Memory Probably Never Happened
+- **LENGTH:** Short (about 1 minute, 145 to 170 words). Change it to "long video" only for a long YouTube video.
+
+- **TOPIC:** How Haiti’s revolution doubled the size of America
 - **THE WORLD:** (where the camera should travel, or leave it to you)
 - **EARLIER VIDEOS:** Why Does Cinema Popcorn Cost Ten Dollars?; Why Every Screen Asks You for a Tip Now; Why Is the Water in Your Glass Older Than the Sun?; Why Is the Sun Already Gone When You Watch It Set?; Could Humans Evolve to Hold Their Breath Like Seals?; (add every video since)
-- **NOTES:** Kind: about you
-  Title: Your First Memory Probably Never Happened
-  Thumbnail: a baby in an old pram under a yellow blanket, close and soft-lit, with the words YOUR BRAIN MADE IT UP
-  The promise: you will know why so many people's earliest memories are built later from photos and family stories, and how to test your own.
-  The first ten seconds: the mascot closes his eyes and a fuzzy memory bubble opens above him: himself as a baby in a pram. Narrator: "Think of your very first memory. Got it? There's a good chance it never happened."
-  The catch in one sentence: in a survey of 6,641 people, nearly four in ten placed their first memory at age two or younger, an age the brain almost never keeps memories from, so those memories were most likely assembled later out of photos, family stories and scraps of feeling.
-  The journey: from the memory bubble, into the mascot's head, back to his toddler brain where the shelves for lasting memories are still being built, out to the family photo album and the dinner-table story that supplied the pieces, and back to the bubble, now shown as a collage of cut-out photos.
-  The clue path:
-  Most people's first real memory comes from around age three.
-  Before that the brain keeps very little that lasts; scientists call the blank "childhood amnesia".
-  Yet in a big survey, about 4 in 10 people said their first memory was from age two or younger, and 893 said age one or younger.
-  The researchers concluded those memories are probably fictional: a real feeling (a pram, being sad) stitched to facts learned later from photos and family talk.
-  The person cannot tell. It feels exactly like a real memory.
-  The facts and numbers:
-  Akhtar, Justice, Morrison and Conway, "Fictional First Memories", Psychological Science, 2018: 6,641 respondents; average age of first memory 3.2 years; 2,487 (38.6%) dated it to age two or younger; 893 to age one or younger; the authors judge these likely fictional. (sure)
-  Fictional very early memories were more common in middle-aged and older adults. (sure)
-  What nobody knows yet: exactly why memories from infancy do not last. Several explanations compete (the memory system is still being built, no language yet to file them, new brain cells reshaping old connections).
-  Now you'll notice: when you picture a childhood moment, ask yourself whether you are remembering the moment or the photo of it.
-  The shape that explains it best: myth then truth, then a journey inside the memory.
-  The memory you are sure of.
-  The survey and the "two years or younger" line.
-  Why that age is nearly impossible.
-  Where the pieces really came from.
-  Ending back on the bubble: "So which of your memories are yours?"
-  Where the laughs are: the memory bubble has a tiny "Photo: Mom" credit in the corner; the mascot proudly "remembers" being born and the narrator flatly says "no, you don't"; the memory is seen from above, a camera angle a baby in a pram could never have had.
-  Three comments:
-  "My first memory is from when I was 1 and I KNOW it's real"
-  "Mine is literally the photo hanging in my grandma's hallway... oh no"
-  "Ok so what ELSE has my brain been making up"
-  The mascot: in the first ten seconds he beams at his baby memory, blowing out a candle; at the turn he flips the memory over and finds the back of a printed family photo, and his face drops.
-  Could it grow into a long video? Yes. A 10-minute version: why memories get rebuilt every time you recall them, false memories that people have been convinced of in experiments, what eyewitness memory means in court, and an at-home test viewers can try.
-  The eight scores: one-second 4, "wait, what?" 5, comment 5, share 5, package 5, evergreen 5, journey 4, think 5
+- **NOTES:** Kind: history with a catch (war and trade)
+  Title: How Haiti’s Revolution Doubled the Size of America
+  Thumbnail: a US map with a huge glowing middle and a broken French flag. Words: “SOLD BY A LOST ARMY”
+  The promise: why Napoleon sold half a continent, and what America actually bought.
+  First ten seconds: The mascot walks into Paris with a small purse meant to buy one city. “America sent two men to buy New Orleans. France offered them half a continent. The reason was an island 7,000 kilometres away.”
+  The catch: Napoleon sold because the army he sent to retake Haiti was destroyed by the revolution and by yellow fever. What the US bought was mostly France’s claim, not land France held, and it later paid Native nations far more than it paid France.
+  The journey: France, across the Atlantic to Saint-Domingue, back to Paris, then out over the Mississippi as the US border sweeps west.
+  Scenes to go down into: (a) the French fleet arriving off Saint-Domingue in 1802; (b) General Leclerc dying of fever; (c) Livingston in Paris, stunned when asked what the US would pay for the whole territory; (d) barges at the New Orleans docks.
+  The clue path: (1) New Orleans was the river’s door to the sea. (2) Napoleon’s plan needed Haiti. (3) The Haitian revolution and disease ended that plan. (4) A sale to fund war with Britain. (5) After the sale, the US took the land itself.
+  Facts: 1803, $15 million, about 828,000 square miles, roughly 3 cents an acre (US National Archives; sure). Leclerc died in November 1802 and Haiti declared independence on 1 January 1804 (sure). Robert Lee, Journal of American History, 2017: the US later paid tribes over $2.6 billion for the same land (fairly sure). War is told plainly, with no battle detail.
+  Now you’ll notice: the map of the US was partly drawn in Haiti.
+  Shape: follow the money, as a journey.
+  Where the laughs are: shopping for one city and being offered half a continent; the purse that wasn’t big enough.
+  Three comments: “Haiti never gets credit for this.” / “So France sold land it didn’t have?” / “3 cents an acre, I’ll take two.”
+  The mascot: at the start, the tiny purse. At the turn, he unrolls a map longer than the room.
+  Long video? Yes.
+  Scores: 4 / 4 / 5 / 4 / 4 / 5 / 5 / 4
+  Flag: it is close to Alaska in shape, a cheap land sale. Keep the two far apart in the schedule.

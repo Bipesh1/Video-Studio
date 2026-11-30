@@ -1,0 +1,283 @@
+{
+  "version": 1,
+  "title": "Did a Plague Rewrite Your Immune System?",
+  "request": "Biku's Rule Zero script ('make a short on this', 2026-11-22), checked against the guide v4.4 (script-check.md); he took all three of the check's additions (buried; it is saving you; two hundred people are too few).",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "speakers": [],
+  "lines": [
+    {
+      "id": "l01",
+      "speaker": "narrator",
+      "text": "Your immune system *may* still carry the fingerprints of the Black Death.",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l02",
+      "speaker": "narrator",
+      "text": "The people it spared left you a gift, and the gift has a *price*.",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l03",
+      "speaker": "narrator",
+      "text": "Normally, a plague that ended nearly seven hundred years ago is just *history*.",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l04",
+      "speaker": "narrator",
+      "text": "But the people who lived through it had children, so what did they pass down to *you*?",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l05",
+      "speaker": "narrator",
+      "text": "To find out, scientists read the DNA of over two hundred people *buried* in London and Denmark.",
+      "beat": "the-true-story",
+      "chapter": 1,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l06",
+      "speaker": "narrator",
+      "text": "Some died before the plague, some *during* it, and some after.",
+      "beat": "the-true-story",
+      "chapter": 1,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l07",
+      "speaker": "narrator",
+      "text": "That plague killed up to *half* of all people across Europe, Asia and Africa, but some lived.",
+      "beat": "the-true-story",
+      "chapter": 1,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l08",
+      "speaker": "narrator",
+      "text": "Your genes are *recipes* your cells follow, and people carry slightly different versions.",
+      "beat": "the-true-story",
+      "chapter": 2,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l09",
+      "speaker": "narrator",
+      "text": "After the plague, one version of an immune gene was more *common*, which suggests it saved lives.",
+      "beat": "the-true-story",
+      "chapter": 2,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l10",
+      "speaker": "narrator",
+      "text": "So how can a gene *save* a life?",
+      "beat": "the-true-story",
+      "chapter": 2,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l11",
+      "speaker": "narrator",
+      "text": "Right now, somewhere in your body, a cell is *cutting* a germ into small pieces.",
+      "beat": "the-hidden-rule",
+      "chapter": 2,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l12",
+      "speaker": "narrator",
+      "text": "It pins the pieces up like wanted *posters*, so your body's police know who to hunt.",
+      "beat": "the-hidden-rule",
+      "chapter": 2,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l13",
+      "speaker": "narrator",
+      "text": "It has no idea it is saving you, and nobody will *thank* it.",
+      "beat": "the-hidden-rule",
+      "chapter": 2,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l14",
+      "speaker": "narrator",
+      "text": "One gene that helps with the cutting is called *ERAP2*.",
+      "beat": "the-hidden-rule",
+      "chapter": 2,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l15",
+      "speaker": "narrator",
+      "text": "One version seems to cut the plague germ *better*, so the police can hunt it faster.",
+      "beat": "the-hidden-rule",
+      "chapter": 3,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l16",
+      "speaker": "narrator",
+      "text": "People with that version from both parents were about *forty* percent more likely to survive, the study estimated.",
+      "beat": "the-hidden-rule",
+      "chapter": 3,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l17",
+      "speaker": "narrator",
+      "text": "Picture one woman in London in 1349, holding her *newborn*.",
+      "beat": "the-twist",
+      "chapter": 3,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l18",
+      "speaker": "narrator",
+      "text": "Say the better version *saved* her, so her baby got it too.",
+      "beat": "the-twist",
+      "chapter": 3,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l19",
+      "speaker": "narrator",
+      "text": "About twenty generations later, the line ends with *you*, and you may carry it too.",
+      "beat": "the-twist",
+      "chapter": 3,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l20",
+      "speaker": "narrator",
+      "text": "But the same version also raises the risk of *Crohn's* disease, where the body attacks its own gut.",
+      "beat": "the-twist",
+      "chapter": 3,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l21",
+      "speaker": "narrator",
+      "text": "No one knows exactly why, but police who hunt hard can pick the *wrong* target.",
+      "beat": "the-twist",
+      "chapter": 3,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l22",
+      "speaker": "narrator",
+      "text": "That may be the *price*.",
+      "beat": "the-twist",
+      "chapter": 4,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l23",
+      "speaker": "narrator",
+      "text": "But not every scientist is *convinced*.",
+      "beat": "the-twist",
+      "chapter": 4,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l24",
+      "speaker": "narrator",
+      "text": "A second team says two hundred people are too *few* to be sure.",
+      "beat": "the-twist",
+      "chapter": 4,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l25",
+      "speaker": "narrator",
+      "text": "The first team ran new tests and says its result still *holds*.",
+      "beat": "the-twist",
+      "chapter": 4,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l26",
+      "speaker": "narrator",
+      "text": "Here is the rule: every body is built from *survivors*, and survival often has a price.",
+      "beat": "the-rule",
+      "chapter": 4,
+      "speed": 0.92,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l27",
+      "speaker": "narrator",
+      "text": "Every mother in your line survived something, all the way back to the first living *cell*.",
+      "beat": "the-rule",
+      "chapter": 4,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l28",
+      "speaker": "narrator",
+      "text": "So your immune system may still carry the fingerprints of the Black *Death*.",
+      "beat": "the-rule",
+      "chapter": 4,
+      "speed": 0.93,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l29",
+      "speaker": "narrator",
+      "text": "That is a gift from the people the plague spared, with a price we are still *counting*.",
+      "beat": "the-rule",
+      "chapter": 4,
+      "speed": 0.9,
+      "pauseAfterMs": 1300
+    }
+  ],
+  "sources": [
+    "Klunk, Vilgalys, Demeure and colleagues, 'Evolution of immune genes is associated with the Black Death', Nature 611, 312 to 319, 2022: ancient DNA from London and Denmark before, during and after the Black Death (206 extracts); rs2549794 near ERAP2 the strongest candidate, selection coefficient about 0.4 (95 percent interval 0.19 to 0.62); the Black Death killed up to 30 to 50 percent of Afro-Eurasia; ERAP2 trims protein pieces for the immune system's killer cells; the protective version overlaps a Crohn's disease risk variant. https://pmc.ncbi.nlm.nih.gov/articles/9580435",
+    "Barton and colleagues, Matters Arising in Nature, and the reply by Vilgalys, Klunk and colleagues: too small a sample and possible batch effects, against new tests that the authors say still hold. https://pmc.ncbi.nlm.nih.gov/articles/PMC11938207/ ; https://www.johnhawks.net/p/another-look-at-selection-and-the-black-death",
+    "Cross-checks: https://thepathologist.com/diagnostics/feeling-the-selective-pressure ; https://www.sciencedaily.com/releases/2022/10/221019111321.htm"
+  ],
+  "changes": [
+    "2026-11-22: Biku's script after the check (script-check.md): 'buried' added to line 5, 'it is saving you' to line 13, line 24's 'the sample is too small' said as 'two hundred people are too few'. Delivery notes kept as speed and pauses; ERAP2 left as written (the voice reads it as letters).",
+    "2026-11-23: a breath after every line (1.3 s asked, about 0.9 s said, the Trainer's voice scales pauses by 0.67); the narrator's speed cannot change with this voice engine, so the slower feel comes from the breaths and the slower pictures. Biku: the video changed picture too fast to be immersive."
+  ],
+  "masterPrompt": "prompts/dilemma-explainer.md"
+}

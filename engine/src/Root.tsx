@@ -40,7 +40,7 @@ import { Poster, calculatePosterMetadata } from './stage/Poster';
 import { ERASED_TEST_SECONDS, ErasedTest } from './compositions/ErasedTest';
 import { StoryboardVideo, calculateStoryboardMetadata } from './stage/StoryboardVideo';
 import { STORYBOARD_PLACEHOLDER } from './stage/placeholder';
-import { BACKGROUNDS, STILL_SHEETS, VIDEO_SHEETS, stillId, videoId } from './sandbox/sheets';
+import { BACKGROUNDS, STILL_SHEETS, VIDEO_SHEETS, WIDE_SHEETS, stillId, videoId } from './sandbox/sheets';
 import type { VideoSheet } from './sandbox/sheets';
 import { tokens } from './tokens';
 
@@ -255,8 +255,8 @@ export const RemotionRoot = () => {
           component={Sandbox}
           durationInFrames={VIDEO_SHEETS[sheet] * fps}
           fps={fps}
-          width={1080}
-          height={1920}
+          width={WIDE_SHEETS.has(sheet) ? 1920 : 1080}
+          height={WIDE_SHEETS.has(sheet) ? 1080 : 1920}
           defaultProps={{ sheet, bg: 'dark' as const }}
         />
       ))}

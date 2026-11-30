@@ -10,19 +10,23 @@
     "compositions": "remotion compositions src/index.ts"
   },
   "dependencies": {
+    "@react-three/fiber": "^9.8.2",
     "@remotion/captions": "4.0.532",
     "@remotion/cli": "4.0.532",
     "@remotion/fonts": "4.0.532",
     "@remotion/media": "4.0.532",
     "@remotion/paths": "4.0.532",
     "@remotion/shapes": "4.0.532",
+    "@remotion/three": "4.0.532",
     "@studio/shared": "0.1.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "remotion": "4.0.532"
+    "remotion": "4.0.532",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@types/react": "^19.0.0",
-    "@types/react-dom": "^19.0.0"
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.187.0"
   }
 }

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "2026-11-27-falling-into-jupiter",
+  "created": "2026-11-27",
+  "mode": "as-is",
+  "format": "dilemma-explainer",
+  "brand": "dilemma-table",
+  "voice": "leak",
+  "sizes": [
+    "16:9"
+  ],
+  "vertical": "full",
+  "masterPrompt": "prompts/dilemma-explainer.md"
+}

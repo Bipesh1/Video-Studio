@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "score": {
+    "seed": 62661,
+    "shift": 1,
+    "tempo": 1.019,
+    "palette": "mystery",
+    "profile": "short",
+    "style": "atmos"
+  },
+  "music": [
+    {
+      "mood": "unease",
+      "startMs": 0
+    },
+    {
+      "mood": "curious",
+      "startMs": 14163
+    }
+  ],
+  "sfx": [
+    {
+      "name": "underwater",
+      "atMs": 0,
+      "durationMs": 5678,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 0
+    },
+    {
+      "name": "bloom",
+      "atMs": 60,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 1
+    },
+    {
+      "name": "paper",
+      "atMs": 3881,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 2
+    },
+    {
+      "name": "wind",
+      "atMs": 5678,
+      "durationMs": 6029,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 3
+    },
+    {
+      "name": "heartbeat",
+      "atMs": 5738,
+      "durationMs": 1820,
+      "gainDb": -16,
+      "pan": 0,
+      "seed": 4
+    },
+    {
+      "name": "bloom",
+      "atMs": 9708,
+      "gainDb": -12,
+      "pan": 0,
+      "seed": 5
+    },
+    {
+      "name": "home",
+      "atMs": 11707,
+      "durationMs": 2456,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 6
+    },
+    {
+      "name": "bloom",
+      "atMs": 13713,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 7
+    },
+    {
+      "name": "underwater",
+      "atMs": 14163,
+      "durationMs": 19606,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 8
+    },
+    {
+      "name": "heartbeat-rising",
+      "atMs": 14223,
+      "durationMs": 1580,
+      "gainDb": -15,
+      "pan": 0,
+      "seed": 9
+    },
+    {
+      "name": "swish",
+      "atMs": 14223,
+      "gainDb": -10,
+      "pan": 0,
+      "seed": 17
+    },
+    {
+      "name": "hit",
+      "atMs": 17465,
+      "gainDb": -12,
+      "pan": 0,
+      "seed": 10
+    },
+    {
+      "name": "click",
+      "atMs": 18526,
+      "gainDb": -12,
+      "pan": 0,
+      "seed": 11
+    },
+    {
+      "name": "paper",
+      "atMs": 19036,
+      "gainDb": -12,
+      "pan": 0,
+      "seed": 12
+    },
+    {
+      "name": "footsteps",
+      "atMs": 22916,
+      "durationMs": 1210,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 13
+    },
+    {
+      "name": "whoosh",
+      "atMs": 23826,
+      "gainDb": -12,
+      "pan": 0,
+      "seed": 14
+    },
+    {
+      "name": "pop",
+      "atMs": 24336,
+      "gainDb": -16,
+      "pan": 0,
+      "seed": 15
+    },
+    {
+      "name": "click",
+      "atMs": 33319,
+      "gainDb": -11,
+      "pan": 0,
+      "seed": 16
+    }
+  ],
+  "musicGainDb": 0,
+  "hush": []
+}

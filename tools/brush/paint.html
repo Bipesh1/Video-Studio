@@ -1,0 +1,337 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>html,body{margin:0;padding:0;background:transparent;overflow:hidden}</style>
+<script src="node_modules/p5/lib/p5.min.js"></script>
+<script src="node_modules/p5.brush/dist/p5.brush.js"></script>
+</head>
+<body>
+<script>
+// The painted backgrounds of the channel's worlds (look 3 of the test of 2026-11-08, Biku's yes):
+// the far part of a world painted once in watercolour with p5.brush, laid behind the sharp
+// drawings. Run by `npm run paint` (cli/src/paint.ts), which passes the world's colours from its
+// token file; no colour is written here.
+//   ?layer=cells : the far cells of the body, soft and pooled, specks drifting in the fluid
+//   ?layer=soil  : the soil at the size of a cell: dark grains, a film of water, specks
+//   ?layer=street: an afternoon sky, long soft clouds, a hazy line of far roofs and trees
+//   ?layer=past  : a misty violet distance, three faint ridges, lone trees, motes
+//   ?layer=night : a night sky, a soft milky band, stars, two dark ridges of hills
+//   ?layer=sea   : under the sea: light from above, far reef ridges, kelp, specks
+//   ?layer=room  : a room's far wall: washed darker above, a pool of lamp light, soft far furniture, dust
+const q = new URLSearchParams(location.search);
+const LAYER = q.get('layer') || 'cells';
+const C = JSON.parse(decodeURIComponent(q.get('c') || '{}'));
+const SEED = Number(q.get('seed') || 30);
+const W = 1080, H = 1920;
+
+function setup() {
+  createCanvas(W, H, WEBGL);
+  randomSeed(SEED);
+  noiseSeed(SEED);
+  brush.scaleBrushes(2.4);
+  translate(-W / 2, -H / 2);
+  if (LAYER === 'cells') cells();
+  else if (LAYER === 'soil') soil();
+  else if (LAYER === 'street') street();
+  else if (LAYER === 'past') past();
+  else if (LAYER === 'night') night();
+  else if (LAYER === 'sea') sea();
+  else if (LAYER === 'room') room();
+  noLoop();
+  window.__done = true;
+}
+
+function cells() {
+  background(C.top);
+  brush.noStroke();
+  // the deep wash of the body, darker below
+  brush.fillBleed(0.25, 'out');
+  brush.fillTexture(0.45, 0.4);
+  brush.fill(C.low, 150);
+  brush.rect(-80, H * 0.35, W + 160, H * 0.75);
+  brush.fill(C.low, 90);
+  brush.rect(-80, -80, W + 160, H * 0.45);
+  // far cells, soft and pooled at the edges
+  brush.fillBleed(0.18, 'in');
+  brush.fillTexture(0.6, 0.45);
+  for (let i = 0; i < 30; i++) {
+    const x = random(-60, W + 60), y = random(-60, H + 60), r = random(110, 190);
+    brush.fill(i % 3 ? C.far : C.farShade, random(110, 160));
+    brush.circle(x, y, r, true);
+    brush.fill(C.core, random(60, 110));
+    brush.circle(x + r * 0.15, y + r * 0.1, r * 0.35, true);
+  }
+  // a few soft specks drifting in the fluid
+  brush.fillBleed(0.1, 'out');
+  brush.fillTexture(0.3, 0.3);
+  for (let i = 0; i < 40; i++) {
+    brush.fill(C.speck, random(40, 90));
+    brush.circle(random(W), random(H), random(4, 10), true);
+  }
+}
+
+function grain(x, y, r) {
+  const pts = [];
+  const n = 9;
+  for (let k = 0; k < n; k++) {
+    const a = (k / n) * TWO_PI + random(-0.2, 0.2);
+    const rr = r * random(0.75, 1.15);
+    pts.push([x + cos(a) * rr, y + sin(a) * rr * random(0.8, 1.0)]);
+  }
+  brush.polygon(pts);
+}
+
+function soil() {
+  background(C.top);
+  brush.noStroke();
+  // the deep wash, darker at the edges
+  brush.fillBleed(0.3, 'out');
+  brush.fillTexture(0.5, 0.45);
+  brush.fill(C.low, 120);
+  brush.rect(-80, H * 0.2, W + 160, H * 0.6);
+  // grains of soil, soft and pooled
+  brush.fillBleed(0.2, 'in');
+  brush.fillTexture(0.65, 0.5);
+  for (let i = 0; i < 26; i++) {
+    const x = random(-80, W + 80), y = random(-80, H + 80), r = random(70, 170);
+    brush.fill(i % 3 ? C.far : C.farShade, random(90, 150));
+    grain(x, y, r);
+  }
+  // the film of water between them, pale and thin
+  brush.fillBleed(0.35, 'out');
+  brush.fillTexture(0.3, 0.3);
+  for (let i = 0; i < 14; i++) {
+    brush.fill(C.speck, random(18, 34));
+    brush.circle(random(W), random(H), random(60, 160), true);
+  }
+  // specks
+  brush.fillBleed(0.1, 'out');
+  for (let i = 0; i < 50; i++) {
+    brush.fill(i % 2 ? C.speck : C.core, random(40, 90));
+    brush.circle(random(W), random(H), random(3, 9), true);
+  }
+}
+
+// ---- landscapes: washes in bands, silhouettes, long soft clouds --------------------------------
+
+/** A sky washed from `a` at the top to `b` below, in soft horizontal bands. */
+function sky(a, b, from, to) {
+  background(a);
+  brush.noStroke();
+  brush.fillBleed(0.12, 'in');
+  brush.fillTexture(0.35, 0.3);
+  const n = 7;
+  for (let i = 0; i < n; i++) {
+    const u = i / (n - 1);
+    brush.fill(b, 55 + u * 70);
+    brush.rect(-120, H * (from + (to - from) * u), W + 240, H);
+  }
+}
+
+/** A long soft cloud: a flat-bottomed shape with a few rounded humps on top. */
+function cloud(x, y, w, col, a) {
+  const pts = [];
+  const humps = 3 + floor(random(3));
+  const h = w * random(0.16, 0.24);
+  for (let k = 0; k <= 24; k++) {
+    const u = k / 24;
+    const hump = abs(sin(u * PI * humps + random(-0.15, 0.15)));
+    const env = sin(u * PI);
+    pts.push([x + u * w, y - h * env * (0.55 + 0.45 * hump)]);
+  }
+  for (let k = 8; k >= 0; k--) {
+    const u = k / 8;
+    pts.push([x + u * w, y + h * 0.12 * sin(u * PI)]);
+  }
+  brush.fill(col, a);
+  brush.polygon(pts);
+}
+
+/** A ridge of hills across the picture: a wavy top at `y`, filled to the bottom. */
+function ridge(y, amp, freq, col, a) {
+  const pts = [[-120, H + 120]];
+  const ph = random(1000);
+  for (let x = -120; x <= W + 120; x += 30) {
+    pts.push([x, y - amp * noise(ph + x * freq) - amp * 0.3 * sin(x * freq * 7 + ph)]);
+  }
+  pts.push([W + 120, H + 120]);
+  brush.fill(col, a);
+  brush.polygon(pts);
+}
+
+/** A skyline of houses with pitched roofs and chimneys, and round tree crowns between them. */
+function skyline(base, hMin, hMax, col, treeCol, a) {
+  let x = -100;
+  while (x < W + 100) {
+    const w = random(70, 120), h = random(hMin, hMax), r = w * random(0.28, 0.4);
+    if (random() < 0.3) {
+      // a tree: a trunk and a lumpy crown
+      const cx = x + w / 2, cy = base - h * 0.9;
+      const pts = [];
+      for (let k = 0; k < 14; k++) {
+        const t = (k / 14) * TWO_PI;
+        const rr = w * 0.5 * random(0.85, 1.1);
+        pts.push([cx + cos(t) * rr, cy + sin(t) * rr * 0.9]);
+      }
+      brush.fill(treeCol, a);
+      brush.polygon(pts);
+      brush.rect(cx - 5, cy, 10, base - cy + 200);
+    } else {
+      const pts = [[x, base + 300], [x, base - h], [x + w / 2, base - h - r], [x + w, base - h], [x + w, base + 300]];
+      brush.fill(col, a);
+      brush.polygon(pts);
+      if (random() < 0.5) brush.rect(x + w * 0.68, base - h - r * 0.9, w * 0.1, r * 0.6);
+    }
+    x += w + random(4, 26);
+  }
+}
+
+function street() {
+  // an afternoon sky, deep blue above, warm and hazy low down
+  sky(C.top, C.low, 0.22, 0.62);
+  brush.fillBleed(0.2, 'in');
+  brush.fillTexture(0.3, 0.25);
+  for (let i = 0; i < 6; i++) {
+    cloud(random(-200, W - 100), H * random(0.1, 0.42), random(260, 480), C.speck, random(120, 180));
+  }
+  // the haze where the sky meets the far roofs
+  brush.fillBleed(0.3, 'in');
+  brush.fill(C.core, 90);
+  brush.rect(-120, H * 0.5, W + 240, H * 0.2);
+  // two far skylines, the further one paler
+  brush.fillBleed(0.08, 'in');
+  brush.fillTexture(0.5, 0.35);
+  skyline(H * 0.62, 90, 190, C.far, C.far, 190);
+  skyline(H * 0.68, 70, 150, C.farShade, C.farShade, 220);
+}
+
+function past() {
+  // a misty violet distance, darker above
+  sky(C.top, C.low, 0.15, 0.7);
+  brush.fillBleed(0.25, 'in');
+  brush.fillTexture(0.35, 0.3);
+  for (let i = 0; i < 5; i++) {
+    cloud(random(-200, W - 100), H * random(0.12, 0.45), random(300, 520), C.far, random(50, 90));
+  }
+  // faint old hills, three ridges, the nearest the darkest
+  brush.fillBleed(0.1, 'in');
+  brush.fillTexture(0.5, 0.35);
+  ridge(H * 0.56, 120, 0.002, C.far, 90);
+  ridge(H * 0.62, 90, 0.003, C.farShade, 150);
+  ridge(H * 0.69, 60, 0.004, C.top, 190);
+  // a few lone trees standing in the mist
+  for (let i = 0; i < 5; i++) {
+    const x = random(60, W - 60), base = H * random(0.6, 0.68), r = random(40, 70);
+    brush.fill(C.farShade, random(150, 200));
+    brush.rect(x - 4, base - r * 1.4, 8, r * 1.6);
+    const pts = [];
+    for (let k = 0; k < 12; k++) {
+      const t = (k / 12) * TWO_PI;
+      pts.push([x + cos(t) * r * random(0.85, 1.1), base - r * 1.9 + sin(t) * r * 0.8]);
+    }
+    brush.polygon(pts);
+  }
+  // motes of mist
+  brush.fillBleed(0.05, 'out');
+  brush.fillTexture(0.2, 0.2);
+  for (let i = 0; i < 50; i++) {
+    brush.fill(C.speck, random(30, 70));
+    brush.circle(random(W), random(H), random(2, 5), true);
+  }
+}
+
+function night() {
+  // a night sky, a little lighter low down
+  sky(C.top, C.low, 0.2, 0.7);
+  // a soft band of the milky way, long thin washes on a slant
+  brush.fillBleed(0.3, 'in');
+  brush.fillTexture(0.45, 0.4);
+  brush.fillBleed(0.45, 'in');
+  brush.fillTexture(0.3, 0.3);
+  for (let i = 0; i < 16; i++) {
+    const u = i / 15;
+    const x = -300 + u * (W + 200), y = H * (0.08 + u * 0.28);
+    brush.fill(C.far, random(14, 24));
+    const pts = [];
+    for (let k = 0; k < 16; k++) {
+      const t = (k / 16) * TWO_PI;
+      pts.push([x + cos(t) * random(200, 260) + sin(t) * 40, y + sin(t) * random(50, 80) + cos(t) * 70]);
+    }
+    brush.polygon(pts);
+  }
+  // specks of stars
+  brush.fillBleed(0.02, 'out');
+  brush.fillTexture(0.1, 0.1);
+  for (let i = 0; i < 110; i++) {
+    brush.fill(C.speck, random(70, 170));
+    brush.circle(random(W), random(H * 0.58), random(1.5, 3.5), true);
+  }
+  // far hills in two ridges, a faint mist between
+  brush.fillBleed(0.08, 'in');
+  brush.fillTexture(0.5, 0.35);
+  ridge(H * 0.6, 110, 0.0025, C.core, 22);
+  ridge(H * 0.62, 100, 0.0025, C.low, 200);
+  ridge(H * 0.68, 70, 0.0035, C.farShade, 210);
+}
+
+function room() {
+  // the wall, darker above and warmer below
+  sky(C.top, C.low, 0.02, 0.7);
+  brush.noStroke();
+  // far furniture and shelves, soft blocks against the wall
+  brush.fillBleed(0.12, 'in');
+  brush.fillTexture(0.55, 0.4);
+  for (let i = 0; i < 8; i++) {
+    const x = random(-120, W), w = random(140, 340), h = random(160, 520);
+    brush.fill(i % 2 ? C.far : C.farShade, random(30, 60));
+    brush.rect(x, H * random(0.55, 0.7) - h, w, h);
+  }
+  // dust in the light
+  brush.fillBleed(0.05, 'out');
+  brush.fillTexture(0.2, 0.2);
+  for (let i = 0; i < 50; i++) {
+    brush.fill(C.speck, random(25, 70));
+    brush.circle(W * 0.48 + random(-420, 420), H * 0.3 + random(-500, 500), random(2, 5), true);
+  }
+}
+
+function sea() {
+  // the water, light near the surface, deep below
+  sky(C.top, C.low, 0.1, 0.8);
+  brush.fillBleed(0.3, 'in');
+  brush.fillTexture(0.3, 0.3);
+  for (let i = 0; i < 5; i++) {
+    cloud(random(-200, W - 100), H * random(0.02, 0.2), random(400, 700), C.speck, random(25, 45));
+  }
+  // far reef ridges
+  brush.fillBleed(0.08, 'in');
+  brush.fillTexture(0.5, 0.35);
+  ridge(H * 0.6, 140, 0.003, C.far, 120);
+  ridge(H * 0.68, 90, 0.004, C.farShade, 170);
+  // kelp: tall wavy strands
+  for (let i = 0; i < 9; i++) {
+    const x = random(W), base = H * random(0.62, 0.74), h = random(250, 520);
+    const pts = [];
+    for (let k = 0; k <= 12; k++) {
+      const u = k / 12;
+      pts.push([x + sin(u * 5 + i) * 18 - 7 * (1 - u), base - h * u]);
+    }
+    for (let k = 12; k >= 0; k--) {
+      const u = k / 12;
+      pts.push([x + sin(u * 5 + i) * 18 + 7 * (1 - u) + 3, base - h * u]);
+    }
+    brush.fill(C.farShade, random(110, 160));
+    brush.polygon(pts);
+  }
+  // specks drifting
+  brush.fillBleed(0.05, 'out');
+  brush.fillTexture(0.2, 0.2);
+  for (let i = 0; i < 60; i++) {
+    brush.fill(C.speck, random(30, 80));
+    brush.circle(random(W), random(H), random(2, 5), true);
+  }
+}
+</script>
+</body>
+</html>

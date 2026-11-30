@@ -1,0 +1,875 @@
+{
+  "version": 1,
+  "title": "What If You Fell Into Jupiter?",
+  "request": "Rule Zero's first long video, Falling Into Jupiter (script-v6.md), as written: Biku's chosen voice (inside the fall, with time steps, simple words), checked against NASA, Juno and published research (research.md).",
+  "mode": "as-is",
+  "format": "dilemma-explainer",
+  "style": "ink-stick",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "seed": 23632,
+  "finish": {
+    "acting": "gentle",
+    "onTwos": false,
+    "shadows": true,
+    "grain": 0.25,
+    "vignette": 0.2,
+    "boil": 0.1
+  },
+  "explainerLook": "world",
+  "score": {
+    "palette": "mystery",
+    "style": "cinema"
+  },
+  "sources": [
+    "See research.md: NASA Jupiter facts; JPL on the Galileo probe; Juno gravity and dilute core papers (Militzer et al. 2022; Meier et al. 2025; Sandnes et al. 2025); JPL and UC Berkeley on shallow lightning and mushballs; NASA/Hubble on the Great Red Spot; JPL on the 3,000 km jet streams."
+  ],
+  "appliedLessons": [],
+  "cast": [],
+  "scenes": [
+    {
+      "id": "s2",
+      "chapter": 1,
+      "beat": "the-strange-moment",
+      "mood": "unease",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l06",
+          "speaker": "narrator",
+          "text": "Down there, there's no rock. No ocean you could stand on. Just clouds, and under the clouds, more clouds.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l07",
+          "speaker": "narrator",
+          "text": "Your ship's alarms start, one after another. The space around you is full of invisible radiation, strong enough to break most machines.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l08",
+          "speaker": "narrator",
+          "text": "Then your ship starts to drift toward it. Slowly at first, as if the planet has noticed you.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l09",
+          "speaker": "narrator",
+          "text": "You switch off the engines. From this second on, nothing can stop what happens next.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l10",
+          "speaker": "narrator",
+          "text": "You are going to fall into Jupiter. And you are going to keep falling for a very long time.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l11",
+          "speaker": "narrator",
+          "text": "For a while, it's almost peaceful. You're just falling, faster and faster, as Jupiter pulls harder.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "shots": [
+        {
+          "id": "s016",
+          "line": "l06",
+          "words": "Down there, there's no rock. No ocean",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rocket",
+              "at": "start",
+              "gainDb": -12,
+              "on": "Down",
+              "forMs": 12500
+            },
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": -6,
+              "on": "Down"
+            },
+            {
+              "name": "blip",
+              "at": "start",
+              "gainDb": -6,
+              "on": "rock",
+              "pan": -0.6
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "decks",
+                "on": "Down"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "mood": "reflective",
+          "transition": "cut",
+          "startMs": 0,
+          "endMs": 2960
+        },
+        {
+          "id": "s017",
+          "line": "l06",
+          "words": "you could stand on. Just clouds,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "blip",
+              "at": "start",
+              "gainDb": -6,
+              "on": "stand",
+              "pan": -0.6
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "No"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 2960,
+          "endMs": 5380
+        },
+        {
+          "id": "s018",
+          "line": "l06",
+          "words": "and under the clouds, more clouds.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "thunder",
+              "at": "start",
+              "gainDb": -16,
+              "on": "clouds",
+              "pan": -0.4
+            },
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -4,
+              "on": "under"
+            },
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -6,
+              "on": "more",
+              "pan": 0.4
+            },
+            {
+              "name": "thunder",
+              "at": "start",
+              "gainDb": -18,
+              "on": "more",
+              "afterMs": 500,
+              "pan": 0.5
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "clouds"
+              },
+              {
+                "item": "more",
+                "on": "under"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 5380,
+          "endMs": 7940
+        },
+        {
+          "id": "s019",
+          "line": "l07",
+          "words": "Your ship's alarms start, one after another.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "alarm",
+              "at": "start",
+              "gainDb": 0,
+              "on": "alarms",
+              "forMs": 5200
+            },
+            {
+              "name": "clunk",
+              "at": "start",
+              "gainDb": -4,
+              "on": "alarms"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "Your"
+              },
+              {
+                "item": "alarm",
+                "on": "alarms"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "mood": "tense",
+          "transition": "cut",
+          "startMs": 7940,
+          "endMs": 10800
+        },
+        {
+          "id": "s020",
+          "line": "l07",
+          "words": "The space around you is full of invisible",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "click",
+              "at": "start",
+              "gainDb": -3,
+              "on": "invisible",
+              "pan": -0.7
+            },
+            {
+              "name": "click",
+              "at": "start",
+              "gainDb": -4,
+              "on": "invisible",
+              "afterMs": 260,
+              "pan": 0.5
+            },
+            {
+              "name": "click",
+              "at": "start",
+              "gainDb": -3,
+              "on": "radiation",
+              "pan": 0.1
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "The"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 10800,
+          "endMs": 12670
+        },
+        {
+          "id": "s021",
+          "line": "l07",
+          "words": "radiation, strong enough to break most machines.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "click",
+              "at": "start",
+              "gainDb": -4,
+              "on": "break",
+              "pan": -0.4
+            },
+            {
+              "name": "boom",
+              "at": "start",
+              "gainDb": -8,
+              "on": "machines"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "strong"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 12670,
+          "endMs": 16567
+        },
+        {
+          "id": "s022",
+          "line": "l08",
+          "words": "Then your ship starts to drift toward it.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": 0,
+              "on": "Then",
+              "afterMs": 300
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "Then"
+              },
+              {
+                "item": "drift",
+                "on": "drift"
+              }
+            ]
+          },
+          "ambience": "rocket",
+          "mood": "unease",
+          "transition": "cut",
+          "startMs": 16567,
+          "endMs": 18797
+        },
+        {
+          "id": "s023",
+          "line": "l08",
+          "words": "Slowly at first, as if the planet has noticed you.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "thunder",
+              "at": "start",
+              "gainDb": -10,
+              "on": "planet"
+            },
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": -2,
+              "on": "noticed"
+            },
+            {
+              "name": "boom",
+              "at": "start",
+              "gainDb": -6,
+              "on": "you"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "Slowly"
+              },
+              {
+                "item": "noticed",
+                "on": "noticed"
+              }
+            ]
+          },
+          "ambience": "rocket",
+          "transition": "cut",
+          "startMs": 18797,
+          "endMs": 22289
+        },
+        {
+          "id": "s024",
+          "line": "l09",
+          "words": "You switch off the engines.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "clunk",
+              "at": "start",
+              "gainDb": 2,
+              "on": "switch"
+            },
+            {
+              "name": "rocket",
+              "at": "start",
+              "gainDb": -3,
+              "on": "You",
+              "forMs": 1800
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "You"
+              },
+              {
+                "item": "off",
+                "on": "switch"
+              }
+            ]
+          },
+          "transition": "cut",
+          "startMs": 22289,
+          "endMs": 23790
+        },
+        {
+          "id": "s025",
+          "line": "l09",
+          "words": "From this second on, nothing",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "start",
+              "gainDb": -6,
+              "on": "From",
+              "forMs": 11500
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "From"
+              }
+            ]
+          },
+          "mood": "aftermath",
+          "transition": "cut",
+          "startMs": 23790,
+          "endMs": 25179
+        },
+        {
+          "id": "s026",
+          "line": "l09",
+          "words": "can stop what happens next.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "boom",
+              "at": "start",
+              "gainDb": -4,
+              "on": "stop"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "stop"
+              }
+            ]
+          },
+          "transition": "cut",
+          "startMs": 25179,
+          "endMs": 27298
+        },
+        {
+          "id": "s027",
+          "line": "l10",
+          "words": "You are going to fall into Jupiter.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": 0,
+              "on": "fall"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "You"
+              },
+              {
+                "item": "plunge",
+                "on": "fall"
+              }
+            ]
+          },
+          "transition": "cut",
+          "startMs": 27298,
+          "endMs": 29298
+        },
+        {
+          "id": "s028",
+          "line": "l10",
+          "words": "And you are going to keep",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -4,
+              "on": "falling",
+              "pan": -0.5
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "And"
+              }
+            ]
+          },
+          "transition": "cut",
+          "startMs": 29298,
+          "endMs": 30088
+        },
+        {
+          "id": "s029",
+          "line": "l10",
+          "words": "falling for a very long time.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -2,
+              "on": "long",
+              "pan": 0.4
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "for"
+              }
+            ]
+          },
+          "transition": "cut",
+          "startMs": 30088,
+          "endMs": 32613
+        },
+        {
+          "id": "s030",
+          "line": "l11",
+          "words": "For a while, it's almost peaceful.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "dream",
+              "at": "start",
+              "gainDb": -2,
+              "on": "For",
+              "forMs": 4200
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "For"
+              },
+              {
+                "item": "peace",
+                "on": "peaceful"
+              }
+            ]
+          },
+          "transition": "cut",
+          "startMs": 32613,
+          "endMs": 34743
+        },
+        {
+          "id": "s031",
+          "line": "l11",
+          "words": "You're just falling, faster and",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat-rising",
+              "at": "start",
+              "gainDb": -4,
+              "on": "falling",
+              "forMs": 6000
+            },
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -4,
+              "on": "faster",
+              "pan": -0.6
+            },
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -2,
+              "on": "faster",
+              "afterMs": 700,
+              "pan": 0.6
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "You're"
+              },
+              {
+                "item": "faster",
+                "on": "faster"
+              }
+            ]
+          },
+          "mood": "closing-in",
+          "transition": "cut",
+          "startMs": 34743,
+          "endMs": 36483
+        },
+        {
+          "id": "s032",
+          "line": "l11",
+          "words": "faster, as Jupiter pulls harder.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": 0,
+              "on": "Jupiter",
+              "pan": -0.2
+            },
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": 0,
+              "on": "harder"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "as"
+              }
+            ]
+          },
+          "transition": "cut",
+          "startMs": 36483,
+          "endMs": 40560
+        }
+      ]
+    }
+  ]
+}

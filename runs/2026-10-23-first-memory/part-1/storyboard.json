@@ -18,7 +18,8 @@
   },
   "explainerLook": "world",
   "score": {
-    "palette": "mystery"
+    "palette": "mystery",
+    "style": "atmos"
   },
   "sources": [
     "Akhtar, S., Justice, L. V., Morrison, C. M. and Conway, M. A., \"Fictional First Memories\", Psychological Science, 2018, 29(10): 1612-1619. A survey of 6,641 people in the UK: average age of first memory 3.2 years; 2,487 (nearly 40%) dated it to age two or younger and 893 to age one or younger; the authors judge these likely fictional. https://doi.org/10.1177/0956797618778831",
@@ -84,7 +85,7 @@
           "effects": [],
           "sfx": [
             {
-              "name": "pop",
+              "name": "glint",
               "at": "middle",
               "gainDb": -5
             }
@@ -113,6 +114,7 @@
               }
             ]
           },
+          "ambience": "dream",
           "transition": "cut",
           "startMs": 0,
           "endMs": 3162
@@ -131,7 +133,7 @@
           "effects": [],
           "sfx": [
             {
-              "name": "blip",
+              "name": "glint",
               "at": "end",
               "gainDb": -6
             }
@@ -160,6 +162,7 @@
               }
             ]
           },
+          "ambience": "dream",
           "transition": "cut",
           "startMs": 3162,
           "endMs": 5700
@@ -204,7 +207,7 @@
           "effects": [],
           "sfx": [
             {
-              "name": "pop",
+              "name": "glint",
               "at": "end",
               "gainDb": -5
             }
@@ -227,6 +230,7 @@
               }
             ]
           },
+          "ambience": "dream",
           "transition": "cut",
           "startMs": 5700,
           "endMs": 8817
@@ -245,7 +249,7 @@
           "effects": [],
           "sfx": [
             {
-              "name": "pop",
+              "name": "glint",
               "at": "start",
               "gainDb": -2
             }
@@ -268,6 +272,7 @@
               }
             ]
           },
+          "ambience": "dream",
           "transition": "cut",
           "startMs": 8817,
           "endMs": 11278
@@ -350,6 +355,7 @@
               }
             ]
           },
+          "ambience": "dream",
           "transition": "cut",
           "startMs": 11278,
           "endMs": 16414
@@ -393,6 +399,7 @@
               }
             ]
           },
+          "ambience": "dream",
           "transition": "cut",
           "startMs": 16414,
           "endMs": 22923
@@ -411,7 +418,7 @@
           "effects": [],
           "sfx": [
             {
-              "name": "whoosh",
+              "name": "swish",
               "at": "start",
               "gainDb": -4
             }
@@ -458,7 +465,7 @@
           "effects": [],
           "sfx": [
             {
-              "name": "blip",
+              "name": "glint",
               "at": "middle",
               "gainDb": -6
             }
@@ -500,7 +507,7 @@
           "effects": [],
           "sfx": [
             {
-              "name": "ding",
+              "name": "glint",
               "at": "middle",
               "gainDb": -6
             }

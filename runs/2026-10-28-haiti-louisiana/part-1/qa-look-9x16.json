@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "video": "haiti-louisiana-part-1-9x16-v1.mp4",
+  "stills": {
+    "s01": "ok",
+    "s02": "ok",
+    "s03": "ok",
+    "s04": "ok",
+    "s05": "ok",
+    "s06": "ok"
+  },
+  "strips": {},
+  "playbook": "ok",
+  "fixed": [
+    "Labels of places outside the picture (FRANCE) were pulled in over Canada; a label now shows only when its place is in the picture.",
+    "TODAY'S STATE sat under NEW ORLEANS; it stands over Mexico with a gold line to the small state.",
+    "The mascot's legs stuck out while he walked (the walk was pinned in place); the rig moves him itself now, at a stroll, and he stops near the middle so the tag FOR: NEW ORLEANS stays in the picture.",
+    "The tag was too small to read on a phone and came too late; it is twice the size and comes on 'buy'.",
+    "The doors closed in so far that France and the island became flat sheets of colour; they close in only to the land's own shape, and the circle opens a little bigger and sooner.",
+    "The night field ended a third of the way down with an empty band; ten rows of cane in perspective reach the bottom, the near ones darker, and the torch glows are soft light instead of discs.",
+    "The French fleet was tiny far out on an empty ocean; the camera waits off the island and the ships, three times bigger, come in on the last part of their way.",
+    "Napoleon from behind had a face-like band on the back of his head; it is dark hair with his ears and collar.",
+    "The rider vanished when the next shot began and the harbour had an empty green foreground; he stays, larger, on the crest with palms in front.",
+    "A pale strip showed under the bay; the sea reaches the bottom."
+  ],
+  "notes": [
+    "The tag FOR: NEW ORLEANS touches the top of the captions for about a second at 4.5 s; readable, to lift if Biku asks for changes.",
+    "The plan's notes about shot sizes and faces are for scenes with people in them; this part is one journey through the map and its scenes, with the camera always moving (the longest still stretch is 2.0 s)."
+  ]
+}

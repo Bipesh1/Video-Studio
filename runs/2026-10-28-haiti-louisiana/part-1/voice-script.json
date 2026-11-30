@@ -1,0 +1,67 @@
+{
+  "leadInMs": 300,
+  "tailMs": 900,
+  "questionLift": 1.5,
+  "lines": [
+    {
+      "id": "l01",
+      "speaker": "narrator",
+      "voice": "am_michael",
+      "text": "In 1803, America sent two men to Paris to buy *one* city.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/catch-narrator.wav",
+      "speed": 0.86,
+      "pauseAfterMs": 450
+    },
+    {
+      "id": "l02",
+      "speaker": "narrator",
+      "voice": "am_michael",
+      "text": "France offered them all of Louisiana, about as big as their whole *country*.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/catch-narrator.wav",
+      "speed": 0.86,
+      "pauseAfterMs": 1400
+    },
+    {
+      "id": "l03",
+      "speaker": "narrator",
+      "voice": "am_michael",
+      "text": "So why would Napoleon sell a land that *big*?",
+      "engine": "chatterbox",
+      "sample": "voices/samples/catch-narrator.wav",
+      "speed": 0.86,
+      "pauseAfterMs": 500
+    },
+    {
+      "id": "l04",
+      "speaker": "narrator",
+      "voice": "am_michael",
+      "text": "He wanted it to feed his richest colony, an island called *Saint-Domingue*.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/catch-narrator.wav",
+      "speed": 0.86,
+      "pauseAfterMs": 600
+    },
+    {
+      "id": "l05",
+      "speaker": "narrator",
+      "voice": "am_michael",
+      "text": "In 1791, the island's *enslaved* people rose up, and ten years later they ran it.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/catch-narrator.wav",
+      "speed": 0.8,
+      "pauseAfterMs": 550
+    },
+    {
+      "id": "l06",
+      "speaker": "narrator",
+      "voice": "am_michael",
+      "text": "In 1802, Napoleon sent an army to retake it and restore *slavery*.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/catch-narrator.wav",
+      "speed": 0.86,
+      "pauseAfterMs": 1400
+    }
+  ]
+}

@@ -53,6 +53,9 @@ def _key(line: dict) -> str:
     h = hashlib.sha256()
     for part in (line["say"], line["text"], WORKER_VERSION):
         h.update(part.encode("utf-8") + b"\0")
+    # A line said with its own delivery is another take (left out, the usual one: the same key).
+    if "exaggeration" in line or "cfg" in line:
+        h.update(f'{line.get("exaggeration", 0.5)}|{line.get("cfg", 0.5)}'.encode("utf-8") + b"\0")
     h.update(Path(line["sample"]).read_bytes())
     return h.hexdigest()[:24]
 

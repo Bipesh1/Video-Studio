@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "video": "plague-line-part-1-9x16-v2.mp4",
+  "stills": {
+    "s01": "ok",
+    "s02": "ok",
+    "s03": "ok",
+    "s04": "ok",
+    "s05": "ok",
+    "s06": "ok",
+    "s07": "ok",
+    "s08": "ok",
+    "s09": "ok",
+    "s10": "ok",
+    "s11": "ok",
+    "s12": "ok",
+    "s13": "ok",
+    "s14": "ok",
+    "s15": "ok",
+    "s16": "ok",
+    "s17": "ok",
+    "s18": "ok"
+  },
+  "strips": {},
+  "playbook": "ok",
+  "fixed": [
+    "Built under treatment.md (one place, one camera, no cuts): your chest's window and the fingerprints; out to you; the line fades up behind you; back along it, clothes growing older, each one handing their light forward; 1348, the smoke rising behind the roofs; it rolls down the street and half the crowd sink into the dark, the windows going out; she is still lit with her child; a window on her chest, the gene shining gold; down into the ground, graves before, during, after, read.",
+    "v1: the falls on 'killed' could not be seen (the smoke stopped far back, the fallen faded out behind the front rows); v2: the smoke rolls to just behind her, the fallen stay as dark shapes, the front of the crowd stands aside, the camera stays close. The far town and anyone off frame are no longer drawn (render 47 s a video second in v1, 26 s in v2).",
+    "Stills: the line and town sat small over empty floor (camera nearer and lower); the move from her window to the ground passed a giant bone (now out, then down); graves bigger, labels clear of the strands."
+  ],
+  "notes": [
+    "Looked at: two still sheets, stills at 0.9 of each shot, a one-frame-a-second sheet of v1 and v2, the killing moment at six times in v2."
+  ]
+}

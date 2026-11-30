@@ -9,6 +9,15 @@ import { WaterPicture } from './WaterWorld';
 import { SunsetPicture } from './SunsetWorld';
 import { BodyPicture } from './BodyWorld';
 import { MemoryPicture } from './MemoryWorld';
+import { HaitiPicture } from './HaitiWorld';
+import { SoilPicture } from './SoilWorld';
+import { BitePicture } from './BiteWorld';
+import { MotherPicture } from './MotherWorld';
+import { MoonPicture } from './MoonWorld';
+import { PlaguePicture } from './PlagueWorld';
+import { LinePicture } from './LineWorld';
+import { JupiterPicture } from './JupiterWorld';
+import type { JourneyShotBefore } from './PlagueWorld';
 import { DivePicture } from './DiveWorld';
 
 /**
@@ -1441,6 +1450,7 @@ export function ExplainerGraphic({
   bare = false,
   clock = local,
   fps = 30,
+  before = [],
 }: {
   graphic: Graphic;
   local: number;
@@ -1459,6 +1469,8 @@ export function ExplainerGraphic({
   /** The frame within the whole part: the time of a journey's world, which runs on across shots. */
   clock?: number;
   fps?: number;
+  /** For a journey whose camera runs on across shots: the shots of its world just before. */
+  before?: readonly JourneyShotBefore[];
 }) {
   const k = Math.min(width / PAGE.width, height / PAGE.height);
   // The camera never stops: it pushes slowly in, sways a little, and kicks in as each piece
@@ -1490,21 +1502,71 @@ export function ExplainerGraphic({
               ? BodyPicture
               : g.world === 'memory'
                 ? MemoryPicture
-                : JourneyPicture;
+                : g.world === 'haiti'
+                  ? HaitiPicture
+                  : g.world === 'soil'
+                    ? SoilPicture
+                    : g.world === 'bite'
+                      ? BitePicture
+                      : g.world === 'mother'
+                        ? MotherPicture
+                        : g.world === 'moon'
+                          ? MoonPicture
+                          : g.world === 'plague'
+                            ? PlaguePicture
+                            : JourneyPicture;
     // A journey has no page and no card: the camera flies through its world, and only the title
     // is laid over it.
     return (
       <g>
-        <Picture
-          g={g}
-          local={local}
-          duration={duration}
-          times={times}
-          clock={clock}
-          fps={fps}
-          width={width}
-          height={height}
-        />
+        {g.world === 'jupiter' ? (
+          <JupiterPicture
+            g={g}
+            local={local}
+            duration={duration}
+            times={times}
+            clock={clock}
+            fps={fps}
+            width={width}
+            height={height}
+            before={before}
+          />
+        ) : g.world === 'line' ? (
+          <LinePicture
+            g={g}
+            local={local}
+            duration={duration}
+            times={times}
+            clock={clock}
+            fps={fps}
+            width={width}
+            height={height}
+            before={before}
+          />
+        ) : g.world === 'plague' ? (
+          <PlaguePicture
+            g={g}
+            local={local}
+            duration={duration}
+            times={times}
+            clock={clock}
+            fps={fps}
+            width={width}
+            height={height}
+            before={before}
+          />
+        ) : (
+          <Picture
+            g={g}
+            local={local}
+            duration={duration}
+            times={times}
+            clock={clock}
+            fps={fps}
+            width={width}
+            height={height}
+          />
+        )}
         {g.title && (
           <g
             transform={

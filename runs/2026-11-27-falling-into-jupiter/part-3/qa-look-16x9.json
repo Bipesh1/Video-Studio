@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "video": "falling-into-jupiter-part-3-16x9-v8.mp4",
+  "stills": {
+    "s033": "ok",
+    "s034": "ok",
+    "s035": "ok",
+    "s036": "ok",
+    "s037": "ok",
+    "s038": "ok",
+    "s039": "ok",
+    "s040": "ok",
+    "s041": "ok",
+    "s042": "ok",
+    "s043": "ok",
+    "s044": "ok",
+    "s045": "ok",
+    "s046": "ok",
+    "s047": "ok",
+    "s048": "ok",
+    "s049": "ok"
+  },
+  "strips": {},
+  "playbook": "ok",
+  "fixed": [
+    "Built under treatment.md 'Part 3' and his sound approach: the 3D globe with its bands sliding past each other (winds) and the Great Red Spot spinning; a race of Earth's strongest hurricane against Jupiter's wind; the spot sliding in at the side, an Earth beside it then on it, the years rolling 1830 to 2026; the camera pushing in to a horizon with cloud streaks rushing under; 60 km/s on the gauge; a glowing sheath of fire round the ship; inside, the window white-hot, the cockpit shaking, HEAT; out again, the heat gauge passing the Sun's mark; the fire snapping off on 'suddenly'. A new entry-fire sound.",
+    "Stills: the spot sat under the captions with the Earth and years cut off (the planet now leans its south toward us); the race was tiny and crossed the rocket; the cloud tops were flat beige (streaks rushing past added); the fire was a hard-edged arrow (now a soft glowing teardrop); the window was orange (now white-hot); the camera came out on 'Sun' instead of 'Outside'.",
+    "QA: the picture held still 4.8 s after the spot swung in (now a slow push toward it); the spot's spin wound its clouds into rings (now it turns as a whole with swirl lines inside).",
+    "Rebuilt as a film (Biku 2026-11-29: mostly from inside the rocket, outside for the fire, like a movie; he picked framing B, the pilot's seat): Jupiter through one big curved window; the hurricane race, the spot's brackets, the Earth to scale, the years, 60 km/s and the heat past the Sun's mark all on the glass as the pilot's display; cut outside to the rocket bursting into fire and to the streak of fire, back inside for the white-hot window and the heat; the cabin lit by what is outside.",
+    "Film stills: the race and heat bars were small (enlarged); the spot slid off the right edge and sank under the frame during the push (the view steered and the planet tilted so it stays in the window); the rocket held still in the fire shot (it moves through it now).",
+    "Misty clouds and the cinematic rocket (Biku 2026-11-29: the rocket outside looked 'like a weird drawing object just sitting there'): in the fire shots the rocket shudders and drifts, lit by its flames, droplets streaking past; the outside shots show the planet unshifted (a hard edge at the bottom of the frame removed) and the streak shot zoomed a touch so its drift never bares the frame's edge."
+  ],
+  "notes": [
+    "Looked at: two still sheets at 0.6 of each shot at full size, then 8 frames of the rendered video in motion; the sound measured per stretch (fire 12 dB under the voice, the rest 20 to 27 dB under, music about 30 dB under).",
+    "Looked again at the still sheet after the spot fixes, at full size.",
+    "Film version: looked at two still sheets at full size, then 15 frames of the video at the key words.",
+    "Misty and cinematic version: looked at the still sheets at full size and frames of each outside shot in the video."
+  ]
+}

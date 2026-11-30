@@ -1,0 +1,927 @@
+{
+  "version": 1,
+  "title": "What If You Fell Into Jupiter?",
+  "request": "Rule Zero's first long video, Falling Into Jupiter (script-v6.md), as written: Biku's chosen voice (inside the fall, with time steps, simple words), checked against NASA, Juno and published research (research.md).",
+  "mode": "as-is",
+  "format": "dilemma-explainer",
+  "style": "ink-stick",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "seed": 23632,
+  "finish": {
+    "acting": "gentle",
+    "onTwos": false,
+    "shadows": true,
+    "grain": 0.25,
+    "vignette": 0.2,
+    "boil": 0.1
+  },
+  "explainerLook": "world",
+  "score": {
+    "palette": "mystery",
+    "style": "cinema"
+  },
+  "sources": [
+    "See research.md: NASA Jupiter facts; JPL on the Galileo probe; Juno gravity and dilute core papers (Militzer et al. 2022; Meier et al. 2025; Sandnes et al. 2025); JPL and UC Berkeley on shallow lightning and mushballs; NASA/Hubble on the Great Red Spot; JPL on the 3,000 km jet streams."
+  ],
+  "appliedLessons": [],
+  "cast": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "chapter": 1,
+      "beat": "the-strange-moment",
+      "mood": "unease",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l01",
+          "speaker": "narrator",
+          "text": "Jupiter has no ground. If you fell into it, you would drop through thunderstorms, an ocean of liquid metal, and a rain unlike anything on Earth, and you would never land.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l02",
+          "speaker": "narrator",
+          "text": "So let's fall.",
+          "speed": 0.93,
+          "pauseAfterMs": 1800
+        },
+        {
+          "id": "l03",
+          "speaker": "narrator",
+          "text": "Right now, you are floating in the dark, a few hours away from Jupiter. Your ship is made of something that cannot melt, break or be crushed. It's the only way anyone could make this trip.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l04",
+          "speaker": "narrator",
+          "text": "From here, Jupiter doesn't look like a planet anymore. It looks like a wall. Orange and white storms stretch from one side of your window to the other, and they're still growing.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l05",
+          "speaker": "narrator",
+          "text": "It is huge. You could line up eleven Earths across it.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "shots": [
+        {
+          "id": "s001",
+          "line": "l01",
+          "words": "Jupiter has no ground. If you fell into",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "dream",
+              "at": "start",
+              "gainDb": -2,
+              "afterMs": 0,
+              "forMs": 4200
+            },
+            {
+              "name": "boom",
+              "at": "start",
+              "gainDb": 0,
+              "on": "Jupiter"
+            },
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": -2,
+              "on": "ground"
+            },
+            {
+              "name": "glint",
+              "at": "start",
+              "gainDb": -4,
+              "on": "ground",
+              "afterMs": 500
+            },
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -4,
+              "on": "fell",
+              "pan": 0.3
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "slice",
+                "on": "Jupiter"
+              }
+            ]
+          },
+          "mood": "unease",
+          "transition": "cut",
+          "startMs": 0,
+          "endMs": 2700
+        },
+        {
+          "id": "s002",
+          "line": "l01",
+          "words": "it, you would drop through thunderstorms, an",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": 0,
+              "on": "through"
+            },
+            {
+              "name": "wind",
+              "at": "start",
+              "gainDb": 4,
+              "on": "through",
+              "forMs": 1900
+            },
+            {
+              "name": "rain",
+              "at": "start",
+              "gainDb": 4,
+              "on": "thunderstorms",
+              "forMs": 1600,
+              "pan": -0.2
+            },
+            {
+              "name": "thunder-close",
+              "at": "start",
+              "gainDb": 4,
+              "on": "thunderstorms",
+              "afterMs": 250
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "it"
+              },
+              {
+                "item": "storms",
+                "on": "thunderstorms"
+              }
+            ]
+          },
+          "mood": "tense",
+          "transition": "cut",
+          "startMs": 2700,
+          "endMs": 5000
+        },
+        {
+          "id": "s003",
+          "line": "l01",
+          "words": "ocean of liquid metal, and a rain unlike",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "waves",
+              "at": "start",
+              "gainDb": 0,
+              "on": "ocean",
+              "forMs": 5200
+            },
+            {
+              "name": "underwater",
+              "at": "start",
+              "gainDb": -6,
+              "on": "ocean",
+              "forMs": 5200
+            },
+            {
+              "name": "glint",
+              "at": "start",
+              "gainDb": 0,
+              "on": "metal"
+            },
+            {
+              "name": "bloom",
+              "at": "start",
+              "gainDb": -4,
+              "on": "liquid"
+            },
+            {
+              "name": "rain",
+              "at": "start",
+              "gainDb": 2,
+              "on": "rain",
+              "forMs": 3600
+            },
+            {
+              "name": "splash",
+              "at": "start",
+              "gainDb": -10,
+              "on": "rain",
+              "afterMs": 300,
+              "pan": -0.6
+            },
+            {
+              "name": "splash",
+              "at": "start",
+              "gainDb": -12,
+              "on": "rain",
+              "afterMs": 900,
+              "pan": 0.5
+            },
+            {
+              "name": "splash",
+              "at": "start",
+              "gainDb": -11,
+              "on": "unlike",
+              "afterMs": 200,
+              "pan": -0.2
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "ocean"
+              },
+              {
+                "item": "metal",
+                "on": "metal"
+              },
+              {
+                "item": "rain",
+                "on": "rain"
+              }
+            ]
+          },
+          "mood": "aftermath",
+          "transition": "cut",
+          "startMs": 5000,
+          "endMs": 7380
+        },
+        {
+          "id": "s004",
+          "line": "l01",
+          "words": "anything on Earth, and you would never land.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "splash",
+              "at": "start",
+              "gainDb": -12,
+              "on": "anything",
+              "afterMs": 400,
+              "pan": 0.6
+            },
+            {
+              "name": "splash",
+              "at": "start",
+              "gainDb": 2,
+              "on": "never"
+            },
+            {
+              "name": "underwater",
+              "at": "start",
+              "gainDb": 2,
+              "on": "never",
+              "afterMs": 200,
+              "forMs": 2600
+            },
+            {
+              "name": "boom",
+              "at": "start",
+              "gainDb": -6,
+              "on": "land"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "anything"
+              },
+              {
+                "item": "never",
+                "on": "never"
+              }
+            ]
+          },
+          "mood": "aftermath",
+          "transition": "cut",
+          "startMs": 7380,
+          "endMs": 10950
+        },
+        {
+          "id": "s005",
+          "line": "l02",
+          "words": "So let's fall.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": 0,
+              "on": "So"
+            },
+            {
+              "name": "dream",
+              "at": "start",
+              "gainDb": -6,
+              "on": "So",
+              "forMs": 2600
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "So"
+              },
+              {
+                "item": "fall",
+                "on": "fall"
+              }
+            ]
+          },
+          "ambience": "rocket",
+          "mood": "hope",
+          "transition": "cut",
+          "startMs": 10950,
+          "endMs": 13113
+        },
+        {
+          "id": "s006",
+          "line": "l03",
+          "words": "Right now, you are floating in the dark, a",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "now",
+                "on": "Right"
+              }
+            ]
+          },
+          "ambience": "rocket",
+          "transition": "cut",
+          "startMs": 13113,
+          "endMs": 15423
+        },
+        {
+          "id": "s007",
+          "line": "l03",
+          "words": "few hours away from Jupiter. Your ship is made",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "few"
+              }
+            ]
+          },
+          "ambience": "rocket",
+          "transition": "cut",
+          "startMs": 15423,
+          "endMs": 18363
+        },
+        {
+          "id": "s008",
+          "line": "l03",
+          "words": "of something that cannot melt, break or be crushed.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "glint",
+              "at": "start",
+              "gainDb": 3,
+              "on": "melt"
+            },
+            {
+              "name": "clunk",
+              "at": "start",
+              "gainDb": -6,
+              "on": "crushed"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "of"
+              },
+              {
+                "item": "melt",
+                "on": "melt"
+              }
+            ]
+          },
+          "ambience": "rocket",
+          "transition": "cut",
+          "startMs": 18363,
+          "endMs": 22223
+        },
+        {
+          "id": "s009",
+          "line": "l03",
+          "words": "It's the only way anyone could make this trip.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "only"
+              }
+            ]
+          },
+          "ambience": "rocket",
+          "transition": "cut",
+          "startMs": 22223,
+          "endMs": 25324
+        },
+        {
+          "id": "s010",
+          "line": "l04",
+          "words": "From here, Jupiter doesn't look like a planet",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": 2,
+              "on": "From"
+            },
+            {
+              "name": "clunk",
+              "at": "start",
+              "gainDb": -2,
+              "on": "Jupiter",
+              "afterMs": 200
+            },
+            {
+              "name": "rocket",
+              "at": "start",
+              "gainDb": -12,
+              "on": "Jupiter",
+              "afterMs": 200,
+              "forMs": 17000
+            },
+            {
+              "name": "blip",
+              "at": "start",
+              "gainDb": -6,
+              "on": "doesn't",
+              "afterMs": 300,
+              "pan": -0.6
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "inside",
+                "on": "From"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "mood": "reflective",
+          "transition": "cut",
+          "startMs": 25324,
+          "endMs": 27134
+        },
+        {
+          "id": "s011",
+          "line": "l04",
+          "words": "anymore. It looks like a wall. Orange and",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "start",
+              "gainDb": -2,
+              "on": "wall"
+            },
+            {
+              "name": "blip",
+              "at": "start",
+              "gainDb": -6,
+              "on": "anymore",
+              "afterMs": 200,
+              "pan": -0.6
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "anymore"
+              },
+              {
+                "item": "wall",
+                "on": "wall"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 27134,
+          "endMs": 32174
+        },
+        {
+          "id": "s012",
+          "line": "l04",
+          "words": "white storms stretch from one side of your window",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "blip",
+              "at": "start",
+              "gainDb": -6,
+              "on": "white",
+              "pan": -0.6
+            },
+            {
+              "name": "click",
+              "at": "start",
+              "gainDb": -6,
+              "on": "storms",
+              "pan": 0.5
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "white"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 32174,
+          "endMs": 34514
+        },
+        {
+          "id": "s013",
+          "line": "l04",
+          "words": "to the other, and they're still growing.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "blip",
+              "at": "start",
+              "gainDb": -6,
+              "on": "still",
+              "pan": -0.6
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "to"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 34514,
+          "endMs": 37276
+        },
+        {
+          "id": "s014",
+          "line": "l05",
+          "words": "It is huge.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "blip",
+              "at": "start",
+              "gainDb": -6,
+              "on": "huge",
+              "pan": -0.6
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "It"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 37276,
+          "endMs": 38246
+        },
+        {
+          "id": "s015",
+          "line": "l05",
+          "words": "You could line up eleven Earths across it.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "pop",
+              "at": "start",
+              "gainDb": -3,
+              "on": "eleven",
+              "afterMs": 0,
+              "pan": -0.8
+            },
+            {
+              "name": "pop",
+              "at": "start",
+              "gainDb": -3,
+              "on": "eleven",
+              "afterMs": 100,
+              "pan": -0.64
+            },
+            {
+              "name": "pop",
+              "at": "start",
+              "gainDb": -3,
+              "on": "eleven",
+              "afterMs": 200,
+              "pan": -0.48000000000000004
+            },
+            {
+              "name": "pop",
+              "at": "start",
+              "gainDb": -3,
+              "on": "eleven",
+              "afterMs": 300,
+              "pan": -0.32000000000000006
+            },
+            {
+              "name": "pop",
+              "at": "start",
+              "gainDb": -3,
+              "on": "eleven",
+              "afterMs": 400,
+              "pan": -0.16000000000000003
+            },
+            {
+              "name": "pop",
+              "at": "start",
+              "gainDb": -3,
+              "on": "eleven",
+              "afterMs": 500,
+              "pan": 0
+            },
+            {
+              "name": "pop",
+              "at": "start",
+              "gainDb": -3,
+              "on": "eleven",
+              "afterMs": 600,
+              "pan": 0.15999999999999992
+            },
+            {
+              "name": "pop",
+              "at": "start",
+              "gainDb": -3,
+              "on": "eleven",
+              "afterMs": 700,
+              "pan": 0.32000000000000006
+            },
+            {
+              "name": "pop",
+              "at": "start",
+              "gainDb": -3,
+              "on": "eleven",
+              "afterMs": 800,
+              "pan": 0.48
+            },
+            {
+              "name": "pop",
+              "at": "start",
+              "gainDb": -3,
+              "on": "eleven",
+              "afterMs": 900,
+              "pan": 0.6399999999999999
+            },
+            {
+              "name": "pop",
+              "at": "start",
+              "gainDb": -3,
+              "on": "eleven",
+              "afterMs": 1000,
+              "pan": 0.8
+            },
+            {
+              "name": "ding",
+              "at": "start",
+              "gainDb": -2,
+              "on": "across"
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "jupiter",
+            "at": "jupiter",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "You"
+              },
+              {
+                "item": "eleven",
+                "on": "eleven"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 38246,
+          "endMs": 42459
+        }
+      ]
+    }
+  ]
+}

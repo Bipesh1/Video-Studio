@@ -1,0 +1,183 @@
+2026-11-15T22:01:49.188Z  part 1  part 1 of 3, 9:16: 2 scenes, 14 shots
+2026-11-15T22:01:49.190Z  part 1  time: start
+2026-11-15T22:01:59.471Z  part 1  part 1 of 3, 9:16: 2 scenes, 14 shots
+2026-11-15T22:01:59.472Z  part 1  voice: start
+2026-11-15T22:21:32.857Z  part 1    voice.wav: 37.03 s, 117 words, timings from estimated, -17.16 LUFS
+2026-11-15T22:21:32.857Z  part 1  voice: done in 1173.4 s
+2026-11-15T22:21:32.858Z  part 1  time: start
+2026-11-15T22:21:32.923Z  part 1    14 shots over 37.0 s: shortest 1.0 s, longest 5.4 s
+2026-11-15T22:21:32.924Z  part 1    note: shot "s08" is only 1.3 s long
+2026-11-15T22:21:32.924Z  part 1    note: shot "s13" is only 1.0 s long
+2026-11-15T22:21:32.924Z  part 1    PROBLEM: shot "s14" stays on screen 5.4 s; split its words into two shots
+2026-11-15T22:22:09.158Z  part 1  part 1 of 3, 9:16: 2 scenes, 14 shots
+2026-11-15T22:22:09.160Z  part 1  stills: start
+2026-11-15T22:22:09.162Z  part 1  bundle: start
+2026-11-15T22:23:12.479Z  part 1  bundle: done in 63.3 s
+2026-11-15T22:24:10.225Z  part 1    14 stills in runs\2026-11-16-mother-cells\part-1\stills\9x16
+2026-11-15T22:24:12.101Z  part 1    runs\2026-11-16-mother-cells\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-15T22:24:13.463Z  part 1    runs\2026-11-16-mother-cells\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-15T22:24:13.869Z  part 1    runs\2026-11-16-mother-cells\part-1\stills\sheet-9x16-2.png (2 shots, 1 rows)
+2026-11-15T22:24:13.869Z  part 1  stills: done in 124.7 s
+2026-11-15T22:27:47.834Z  part 1  part 1 of 3, 9:16: 2 scenes, 15 shots
+2026-11-15T22:27:47.836Z  part 1  time: start
+2026-11-15T22:27:47.849Z  part 1    15 shots over 37.0 s: shortest 1.0 s, longest 3.8 s
+2026-11-15T22:27:47.850Z  part 1    note: shot "s08" is only 1.3 s long
+2026-11-15T22:27:47.850Z  part 1    note: shot "s13" is only 1.0 s long
+2026-11-15T22:27:47.850Z  part 1  time: done in 0.0 s
+2026-11-15T22:27:47.850Z  part 1  stills: start
+2026-11-15T22:27:47.851Z  part 1  bundle: start
+2026-11-15T22:28:19.186Z  part 1  bundle: done in 31.3 s
+2026-11-15T22:28:57.626Z  part 1    15 stills in runs\2026-11-16-mother-cells\part-1\stills\9x16
+2026-11-15T22:28:58.533Z  part 1    runs\2026-11-16-mother-cells\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-15T22:29:00.067Z  part 1    runs\2026-11-16-mother-cells\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-15T22:29:00.558Z  part 1    runs\2026-11-16-mother-cells\part-1\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-15T22:29:00.558Z  part 1  stills: done in 72.7 s
+2026-11-15T22:29:28.191Z  part 1  part 1 of 3, 9:16: 2 scenes, 15 shots
+2026-11-15T22:29:28.192Z  part 1  sound: start
+2026-11-15T22:29:59.296Z  part 1    F:\Video Studio\runs\2026-11-16-mother-cells\part-1\audio\mix.wav: 37.03 s, -14.01 LUFS, true peak -1.28 dB, 2 music moods, 32 effects, music -31.4 dB under the voice
+2026-11-15T22:29:59.296Z  part 1  sound: done in 31.1 s
+2026-11-15T22:29:59.296Z  part 1  video: start
+2026-11-15T22:29:59.317Z  part 1  bundle: start
+2026-11-15T22:30:31.034Z  part 1  bundle: done in 31.7 s
+2026-11-15T22:43:07.844Z  part 1    runs\2026-11-16-mother-cells\part-1\out\mother-cells-part-1-9x16-v1.mp4: 37.03 s of video, 1080x1920, in 751.7 s (20.30 s per video second)
+2026-11-15T22:43:07.848Z  part 1    runs\2026-11-16-mother-cells\part-1\out\mother-cells-part-1-9x16-v1.srt
+2026-11-15T22:43:07.860Z  part 1  video: done in 788.6 s
+2026-11-16T16:02:41.254Z  part 2  part 2 of 3, 9:16: 1 scenes, 12 shots
+2026-11-16T16:02:41.276Z  part 2  voice: start
+2026-11-16T16:36:53.772Z  part 2    voice.wav: 30.51 s, 98 words, timings from estimated, -17.12 LUFS
+2026-11-16T16:36:54.294Z  part 2  voice: done in 2053.0 s
+2026-11-16T16:36:54.395Z  part 2  time: start
+2026-11-16T16:36:58.239Z  part 2    12 shots over 30.5 s: shortest 1.3 s, longest 5.3 s
+2026-11-16T16:36:58.382Z  part 2    note: shot "s23" is only 1.3 s long
+2026-11-16T16:36:58.382Z  part 2    PROBLEM: shot "s27" stays on screen 5.3 s; split its words into two shots
+2026-11-16T16:38:44.803Z  part 2  part 2 of 3, 9:16: 1 scenes, 12 shots
+2026-11-16T16:38:44.824Z  part 2  stills: start
+2026-11-16T16:38:44.827Z  part 2  bundle: start
+2026-11-16T16:40:01.118Z  part 2  bundle: done in 76.3 s
+2026-11-16T16:41:26.987Z  part 2    12 stills in runs\2026-11-16-mother-cells\part-2\stills\9x16
+2026-11-16T16:41:28.211Z  part 2    runs\2026-11-16-mother-cells\part-2\stills\colours-9x16.png (the first shot of each of 1 scenes)
+2026-11-16T16:41:29.642Z  part 2    runs\2026-11-16-mother-cells\part-2\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-16T16:41:29.643Z  part 2  stills: done in 164.8 s
+2026-11-16T16:42:15.899Z  part 2  part 2 of 3, 9:16: 1 scenes, 13 shots
+2026-11-16T16:42:15.901Z  part 2  time: start
+2026-11-16T16:42:15.906Z  part 2    13 shots over 30.5 s: shortest 1.3 s, longest 5.3 s
+2026-11-16T16:42:15.906Z  part 2    note: shot "s23" is only 1.3 s long
+2026-11-16T16:42:15.907Z  part 2    PROBLEM: shot "s28" stays on screen 5.3 s; split its words into two shots
+2026-11-16T16:42:34.326Z  part 2  part 2 of 3, 9:16: 1 scenes, 14 shots
+2026-11-16T16:42:34.328Z  part 2  time: start
+2026-11-16T16:42:34.332Z  part 2    14 shots over 30.5 s: shortest 1.3 s, longest 3.2 s
+2026-11-16T16:42:34.332Z  part 2    note: shot "s23" is only 1.3 s long
+2026-11-16T16:42:34.332Z  part 2  time: done in 0.0 s
+2026-11-16T16:42:34.333Z  part 2  stills: start
+2026-11-16T16:42:34.333Z  part 2  bundle: start
+2026-11-16T16:42:56.478Z  part 2  bundle: done in 22.1 s
+2026-11-16T16:43:34.034Z  part 2    14 stills in runs\2026-11-16-mother-cells\part-2\stills\9x16
+2026-11-16T16:43:34.290Z  part 2    runs\2026-11-16-mother-cells\part-2\stills\colours-9x16.png (the first shot of each of 1 scenes)
+2026-11-16T16:43:35.958Z  part 2    runs\2026-11-16-mother-cells\part-2\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-16T16:43:36.373Z  part 2    runs\2026-11-16-mother-cells\part-2\stills\sheet-9x16-2.png (2 shots, 1 rows)
+2026-11-16T16:43:36.373Z  part 2  stills: done in 62.0 s
+2026-11-16T16:43:58.593Z  part 2  part 2 of 3, 9:16: 1 scenes, 14 shots
+2026-11-16T16:43:58.595Z  part 2  sound: start
+2026-11-16T16:44:23.855Z  part 2    F:\Video Studio\runs\2026-11-16-mother-cells\part-2\audio\mix.wav: 30.51 s, -14.0 LUFS, true peak -1.29 dB, 1 music moods, 26 effects, music -31.5 dB under the voice
+2026-11-16T16:44:23.856Z  part 2  sound: done in 25.3 s
+2026-11-16T16:44:23.856Z  part 2  video: start
+2026-11-16T16:44:23.875Z  part 2  bundle: start
+2026-11-16T16:44:32.071Z  part 2  bundle: done in 8.2 s
+2026-11-16T16:53:53.353Z  part 2    runs\2026-11-16-mother-cells\part-2\out\mother-cells-part-2-9x16-v1.mp4: 30.53 s of video, 1080x1920, in 552.1 s (18.08 s per video second)
+2026-11-16T16:53:53.356Z  part 2    runs\2026-11-16-mother-cells\part-2\out\mother-cells-part-2-9x16-v1.srt
+2026-11-16T16:53:53.367Z  part 2  video: done in 569.5 s
+2026-11-16T16:54:26.863Z  part 2  part 2 of 3, 9:16: 1 scenes, 14 shots
+2026-11-16T16:54:26.865Z  part 2  video: start
+2026-11-16T16:54:26.877Z  part 2  bundle: start
+2026-11-16T16:54:58.939Z  part 2  bundle: done in 32.1 s
+2026-11-16T17:04:31.719Z  part 2    runs\2026-11-16-mother-cells\part-2\out\mother-cells-part-2-9x16-v2.mp4: 30.53 s of video, 1080x1920, in 568.8 s (18.63 s per video second)
+2026-11-16T17:04:31.746Z  part 2    runs\2026-11-16-mother-cells\part-2\out\mother-cells-part-2-9x16-v2.srt
+2026-11-16T17:04:31.968Z  part 2  video: done in 605.1 s
+2026-11-16T17:19:02.500Z  part 3  part 3 of 3, 9:16: 2 scenes, 10 shots
+2026-11-16T17:19:02.502Z  part 3  voice: start
+2026-11-16T17:35:11.649Z  part 3    voice.wav: 24.62 s, 85 words, timings from heard, -17.08 LUFS
+2026-11-16T17:35:11.697Z  part 3  voice: done in 969.2 s
+2026-11-16T17:35:11.729Z  part 3  time: start
+2026-11-16T17:35:11.946Z  part 3    10 shots over 24.6 s: shortest 1.4 s, longest 4.1 s
+2026-11-16T17:35:11.947Z  part 3  time: done in 0.2 s
+2026-11-16T17:35:45.551Z  part 3  part 3 of 3, 9:16: 2 scenes, 10 shots
+2026-11-16T17:35:45.552Z  part 3  stills: start
+2026-11-16T17:35:45.554Z  part 3  bundle: start
+2026-11-16T17:36:25.080Z  part 3  bundle: done in 39.5 s
+2026-11-16T17:37:16.167Z  part 3    10 stills in runs\2026-11-16-mother-cells\part-3\stills\9x16
+2026-11-16T17:37:16.690Z  part 3    runs\2026-11-16-mother-cells\part-3\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-16T17:37:17.879Z  part 3    runs\2026-11-16-mother-cells\part-3\stills\sheet-9x16-1.png (10 shots, 3 rows)
+2026-11-16T17:37:17.879Z  part 3  stills: done in 92.3 s
+2026-11-16T17:38:05.370Z  part 3  part 3 of 3, 9:16: 2 scenes, 10 shots
+2026-11-16T17:38:05.371Z  part 3  stills: start
+2026-11-16T17:38:05.373Z  part 3  bundle: start
+2026-11-16T17:38:19.636Z  part 3  bundle: done in 14.3 s
+2026-11-16T17:38:48.890Z  part 3    10 stills in runs\2026-11-16-mother-cells\part-3\stills\9x16
+2026-11-16T17:38:49.183Z  part 3    runs\2026-11-16-mother-cells\part-3\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-16T17:38:50.390Z  part 3    runs\2026-11-16-mother-cells\part-3\stills\sheet-9x16-1.png (10 shots, 3 rows)
+2026-11-16T17:38:50.390Z  part 3  stills: done in 45.0 s
+2026-11-16T17:39:11.384Z  part 3  part 3 of 3, 9:16: 2 scenes, 10 shots
+2026-11-16T17:39:11.385Z  part 3  sound: start
+2026-11-16T17:39:30.183Z  part 3    F:\Video Studio\runs\2026-11-16-mother-cells\part-3\audio\mix.wav: 24.62 s, -14.0 LUFS, true peak -1.29 dB, 2 music moods, 26 effects, music -31.2 dB under the voice
+2026-11-16T17:39:30.184Z  part 3  sound: done in 18.8 s
+2026-11-16T17:39:30.184Z  part 3  video: start
+2026-11-16T17:39:30.200Z  part 3  bundle: start
+2026-11-16T17:39:34.977Z  part 3  bundle: done in 4.8 s
+2026-11-16T17:50:25.461Z  part 3    runs\2026-11-16-mother-cells\part-3\out\mother-cells-part-3-9x16-v1.mp4: 24.63 s of video, 1080x1920, in 644.8 s (26.18 s per video second)
+2026-11-16T17:50:25.554Z  part 3    runs\2026-11-16-mother-cells\part-3\out\mother-cells-part-3-9x16-v1.srt
+2026-11-16T17:50:26.002Z  part 3  video: done in 655.8 s
+2026-11-16T17:52:45.959Z  part 3  part 3 of 3, 9:16: 2 scenes, 10 shots
+2026-11-16T17:52:45.960Z  part 3  time: start
+2026-11-16T17:52:45.963Z  part 3    10 shots over 24.6 s: shortest 1.4 s, longest 4.1 s
+2026-11-16T17:52:45.964Z  part 3  time: done in 0.0 s
+2026-11-16T17:52:45.964Z  part 3  video: start
+2026-11-16T17:52:45.975Z  part 3  bundle: start
+2026-11-16T17:53:08.370Z  part 3  bundle: done in 22.4 s
+2026-11-16T18:04:05.277Z  part 3    runs\2026-11-16-mother-cells\part-3\out\mother-cells-part-3-9x16-v2.mp4: 24.63 s of video, 1080x1920, in 652.3 s (26.48 s per video second)
+2026-11-16T18:04:05.320Z  part 3    runs\2026-11-16-mother-cells\part-3\out\mother-cells-part-3-9x16-v2.srt
+2026-11-16T18:04:05.516Z  part 3  video: done in 679.6 s
+2026-11-16T18:06:09.000Z  output  9:16 full video:
+2026-11-16T18:06:46.654Z  output      F:\Video Studio\runs\2026-11-16-mother-cells\cuts\full\audio\mix.wav: 92.20 s, -14.0 LUFS, true peak -1.27 dB, 5 music moods, 84 effects, music -31.4 dB under the voice
+2026-11-16T18:10:17.836Z  output    runs\2026-11-16-mother-cells\out\mother-cells-9x16-v1.mp4: 92.20 s, 1080x1920
+2026-11-16T18:10:17.836Z  output      ok   The file plays: 1080x1920, 30 pictures a second, 92.2 s, picture and sound both there; played through from start to finish
+2026-11-16T18:10:17.837Z  output      ok   It is as long as its parts together: 92.2 s; its 3 pieces add up to 92.2 s
+2026-11-16T18:10:17.837Z  output      ok   Its pictures are the parts that passed: every frame against mother-cells-part-1-9x16-v1.mp4 and mother-cells-part-2-9x16-v2.mp4 and mother-cells-part-3-9x16-v2.mp4 (the strongest difference is 1 of 255; over 16 would be a different picture)
+2026-11-16T18:10:17.837Z  output      ok   Its sound is the mix made for the whole video: second for second (what is left over is 37 dB under it at most)
+2026-11-16T18:10:17.837Z  output      ok   There is no dead silence: the sound never drops out; the longest pause between words is 2.1 s
+2026-11-16T18:10:17.837Z  output      ok   The sound is at the right level: loudness -14.0 LUFS, the level video sites play at (the target is -14, give or take 0.5); highest peak -1.2 dB (the limit is -1)
+2026-11-16T18:10:17.838Z  output      ok   Nothing drowns the words: 84 sound effects, the loudest of those over words 22 dB under the voice; the music sits 31.4 dB under the voice while someone speaks
+2026-11-16T18:10:17.838Z  output      FIX  Every join and the cover hold up: a strip of frames across each of the 2 joins between parts, and the cover picture
+2026-11-16T18:10:17.838Z  output            problem: the joins and the cover have not been looked at yet
+2026-11-16T18:10:17.838Z  output      to look at: runs\2026-11-16-mother-cells\out\look\mother-cells-9x16-v1 (each join) and runs\2026-11-16-mother-cells\out\mother-cells-9x16-v1-cover-side.jpg; then write runs\2026-11-16-mother-cells\out\mother-cells-9x16-v1.look.json
+2026-11-16T18:10:17.840Z  output  runs\2026-11-16-mother-cells\delivery.md
+2026-11-16T18:10:45.679Z  part 2  part 2 of 3, 9:16: 1 scenes, 14 shots
+2026-11-16T18:10:45.681Z  part 2  time: start
+2026-11-16T18:10:45.684Z  part 2    14 shots over 30.5 s: shortest 1.3 s, longest 3.2 s
+2026-11-16T18:10:45.685Z  part 2    note: shot "s23" is only 1.3 s long
+2026-11-16T18:10:45.685Z  part 2  time: done in 0.0 s
+2026-11-16T18:10:45.686Z  part 2  video: start
+2026-11-16T18:10:45.725Z  part 2  bundle: start
+2026-11-16T18:10:51.198Z  part 2  bundle: done in 5.5 s
+2026-11-16T18:19:52.546Z  part 2    runs\2026-11-16-mother-cells\part-2\out\mother-cells-part-2-9x16-v3.mp4: 30.53 s of video, 1080x1920, in 535.1 s (17.53 s per video second)
+2026-11-16T18:19:52.551Z  part 2    runs\2026-11-16-mother-cells\part-2\out\mother-cells-part-2-9x16-v3.srt
+2026-11-16T18:19:52.862Z  part 2  video: done in 547.2 s
+2026-11-16T18:20:29.314Z  output  9:16 full video:
+2026-11-16T18:20:30.015Z  output      mix is already up to date (the plan and the voice have not changed)
+2026-11-16T18:23:53.983Z  output    runs\2026-11-16-mother-cells\out\mother-cells-9x16-v2.mp4: 92.20 s, 1080x1920
+2026-11-16T18:23:53.984Z  output      ok   The file plays: 1080x1920, 30 pictures a second, 92.2 s, picture and sound both there; played through from start to finish
+2026-11-16T18:23:53.984Z  output      ok   It is as long as its parts together: 92.2 s; its 3 pieces add up to 92.2 s
+2026-11-16T18:23:53.984Z  output      ok   Its pictures are the parts that passed: every frame against mother-cells-part-1-9x16-v1.mp4 and mother-cells-part-2-9x16-v3.mp4 and mother-cells-part-3-9x16-v2.mp4 (the strongest difference is 1 of 255; over 16 would be a different picture)
+2026-11-16T18:23:53.984Z  output      ok   Its sound is the mix made for the whole video: second for second (what is left over is 37 dB under it at most)
+2026-11-16T18:23:53.984Z  output      ok   There is no dead silence: the sound never drops out; the longest pause between words is 2.1 s
+2026-11-16T18:23:53.985Z  output      ok   The sound is at the right level: loudness -14.0 LUFS, the level video sites play at (the target is -14, give or take 0.5); highest peak -1.2 dB (the limit is -1)
+2026-11-16T18:23:53.985Z  output      ok   Nothing drowns the words: 84 sound effects, the loudest of those over words 22 dB under the voice; the music sits 31.4 dB under the voice while someone speaks
+2026-11-16T18:23:53.985Z  output      FIX  Every join and the cover hold up: a strip of frames across each of the 2 joins between parts, and the cover picture
+2026-11-16T18:23:53.986Z  output            problem: the joins and the cover have not been looked at yet
+2026-11-16T18:23:53.987Z  output      to look at: runs\2026-11-16-mother-cells\out\look\mother-cells-9x16-v2 (each join) and runs\2026-11-16-mother-cells\out\mother-cells-9x16-v2-cover-side.jpg; then write runs\2026-11-16-mother-cells\out\mother-cells-9x16-v2.look.json
+2026-11-16T18:23:54.019Z  output  runs\2026-11-16-mother-cells\delivery.md
+2026-11-16T18:24:11.530Z  output  9:16 full video:
+2026-11-16T18:24:11.920Z  output    runs\2026-11-16-mother-cells\out\mother-cells-9x16-v2.mp4: already made from these parts
+2026-11-16T18:24:12.041Z  output  runs\2026-11-16-mother-cells\delivery.md
+2026-11-16T19:39:51.402Z  output  9:16 full video:
+2026-11-16T19:39:55.418Z  output    runs\2026-11-16-mother-cells\out\mother-cells-9x16-v2.mp4: already made from these parts
+2026-11-16T19:39:55.591Z  output  runs\2026-11-16-mother-cells\delivery.md

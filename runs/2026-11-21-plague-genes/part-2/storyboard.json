@@ -1,0 +1,605 @@
+{
+  "version": 1,
+  "title": "Did a Plague Rewrite Your Immune System?",
+  "request": "Biku's Rule Zero script ('make a short on this', 2026-11-22), checked against the guide v4.4 (script-check.md); he took all three of the check's additions (buried; it is saving you; two hundred people are too few).",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "style": "ink-stick",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "seed": 62661,
+  "finish": {
+    "acting": "gentle",
+    "onTwos": false,
+    "shadows": true,
+    "grain": 0.25,
+    "vignette": 0.2,
+    "boil": 0.1
+  },
+  "explainerLook": "world",
+  "score": {
+    "palette": "mystery",
+    "style": "atmos"
+  },
+  "sources": [
+    "Klunk, Vilgalys, Demeure and colleagues, 'Evolution of immune genes is associated with the Black Death', Nature 611, 312 to 319, 2022: ancient DNA from London and Denmark before, during and after the Black Death (206 extracts); rs2549794 near ERAP2 the strongest candidate, selection coefficient about 0.4 (95 percent interval 0.19 to 0.62); the Black Death killed up to 30 to 50 percent of Afro-Eurasia; ERAP2 trims protein pieces for the immune system's killer cells; the protective version overlaps a Crohn's disease risk variant. https://pmc.ncbi.nlm.nih.gov/articles/9580435",
+    "Barton and colleagues, Matters Arising in Nature, and the reply by Vilgalys, Klunk and colleagues: too small a sample and possible batch effects, against new tests that the authors say still hold. https://pmc.ncbi.nlm.nih.gov/articles/PMC11938207/ ; https://www.johnhawks.net/p/another-look-at-selection-and-the-black-death",
+    "Cross-checks: https://thepathologist.com/diagnostics/feeling-the-selective-pressure ; https://www.sciencedaily.com/releases/2022/10/221019111321.htm"
+  ],
+  "appliedLessons": [],
+  "cast": [],
+  "scenes": [
+    {
+      "id": "s3",
+      "chapter": 1,
+      "beat": "the-true-story",
+      "mood": "unease",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l08",
+          "speaker": "narrator",
+          "text": "Your genes are *recipes* your cells follow, and people carry slightly different versions.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l09",
+          "speaker": "narrator",
+          "text": "After the plague, one version of an immune gene was more *common*, which suggests it saved lives.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l10",
+          "speaker": "narrator",
+          "text": "So how can a gene *save* a life?",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "shots": [
+        {
+          "id": "s16",
+          "line": "l08",
+          "words": "Your genes are *recipes* your cells",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "start",
+              "gainDb": -13
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-gene",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "page",
+                "on": "genes"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 0,
+          "endMs": 2083
+        },
+        {
+          "id": "s17",
+          "line": "l08",
+          "words": "follow, and people carry slightly different versions.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "paper",
+              "at": "middle",
+              "gainDb": -13
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-gene",
+            "fly": "start",
+            "keep": [
+              "page"
+            ],
+            "show": [
+              {
+                "item": "versions2",
+                "on": "different"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 2083,
+          "endMs": 5678
+        },
+        {
+          "id": "s18",
+          "line": "l09",
+          "words": "After the plague, one version of an immune",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "start",
+              "gainDb": -16
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "crowd-close",
+            "fly": "start",
+            "keep": [
+              "half",
+              "lived"
+            ],
+            "show": [
+              {
+                "item": "common",
+                "on": "After"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 5678,
+          "endMs": 7708
+        },
+        {
+          "id": "s19",
+          "line": "l09",
+          "words": "gene was more *common*, which suggests it saved lives.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "middle",
+              "gainDb": -12
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "crowd-close",
+            "fly": "start",
+            "keep": [
+              "half",
+              "lived",
+              "common"
+            ],
+            "show": [
+              {
+                "item": "glow-a",
+                "on": "suggests"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 7708,
+          "endMs": 11707
+        },
+        {
+          "id": "s20",
+          "line": "l10",
+          "words": "So how can a gene *save* a life?",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -13
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-you",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "quiet",
+                "on": "So"
+              },
+              {
+                "item": "lens",
+                "on": "gene"
+              }
+            ]
+          },
+          "ambience": "home",
+          "transition": "cut",
+          "startMs": 11707,
+          "endMs": 14163
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "chapter": 1,
+      "beat": "the-hidden-rule",
+      "mood": "curious",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l11",
+          "speaker": "narrator",
+          "text": "Right now, somewhere in your body, a cell is *cutting* a germ into small pieces.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l12",
+          "speaker": "narrator",
+          "text": "It pins the pieces up like wanted *posters*, so your body's police know who to hunt.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l13",
+          "speaker": "narrator",
+          "text": "It has no idea it is saving you, and nobody will *thank* it.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l14",
+          "speaker": "narrator",
+          "text": "One gene that helps with the cutting is called *ERAP2*.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "shots": [
+        {
+          "id": "s21",
+          "line": "l11",
+          "words": "Right now, somewhere in your body, a",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat-rising",
+              "at": "start",
+              "gainDb": -15
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "from": "p-you",
+            "at": "p-body",
+            "fly": "start",
+            "keep": [
+              "quiet",
+              "lens"
+            ],
+            "show": [
+              {
+                "item": "germ",
+                "on": "somewhere"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 14163,
+          "endMs": 15953
+        },
+        {
+          "id": "s22",
+          "line": "l11",
+          "words": "cell is *cutting* a germ into small pieces.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "hit",
+              "at": "middle",
+              "gainDb": -12
+            },
+            {
+              "name": "click",
+              "at": "end",
+              "gainDb": -12
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-body",
+            "fly": "start",
+            "keep": [
+              "germ"
+            ],
+            "show": [
+              {
+                "item": "grab",
+                "on": "cell"
+              },
+              {
+                "item": "cut",
+                "on": "cutting"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 15953,
+          "endMs": 18976
+        },
+        {
+          "id": "s23",
+          "line": "l12",
+          "words": "It pins the pieces up like wanted *posters*,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "paper",
+              "at": "start",
+              "gainDb": -12
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-body",
+            "fly": "start",
+            "keep": [
+              "germ",
+              "grab",
+              "cut"
+            ],
+            "show": [
+              {
+                "item": "posters",
+                "on": "pins"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 18976,
+          "endMs": 21556
+        },
+        {
+          "id": "s24",
+          "line": "l12",
+          "words": "so your body's police know who to hunt.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "footsteps",
+              "at": "middle",
+              "gainDb": -13
+            },
+            {
+              "name": "whoosh",
+              "at": "end",
+              "gainDb": -12
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-body",
+            "fly": "start",
+            "keep": [
+              "germ",
+              "grab",
+              "cut",
+              "posters"
+            ],
+            "show": [
+              {
+                "item": "police",
+                "on": "police"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 21556,
+          "endMs": 24276
+        },
+        {
+          "id": "s25",
+          "line": "l13",
+          "words": "It has no idea it is",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "pop",
+              "at": "start",
+              "gainDb": -16
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-body",
+            "fly": "start",
+            "keep": [
+              "germ",
+              "grab",
+              "cut",
+              "posters",
+              "police"
+            ],
+            "show": [
+              {
+                "item": "shrug",
+                "on": "idea"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 24276,
+          "endMs": 25786
+        },
+        {
+          "id": "s26",
+          "line": "l13",
+          "words": "saving you, and nobody will *thank* it.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-body",
+            "fly": "start",
+            "keep": [
+              "germ",
+              "grab",
+              "cut",
+              "posters",
+              "police",
+              "shrug"
+            ],
+            "show": []
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 25786,
+          "endMs": 28579
+        },
+        {
+          "id": "s27",
+          "line": "l14",
+          "words": "One gene that helps with the cutting is called *ERAP2*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "click",
+              "at": "end",
+              "gainDb": -11
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "plague",
+            "at": "p-body-close",
+            "fly": "start",
+            "keep": [
+              "germ",
+              "grab",
+              "cut",
+              "posters",
+              "police",
+              "shrug"
+            ],
+            "show": [
+              {
+                "item": "scissors",
+                "on": "gene"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 28579,
+          "endMs": 33769
+        }
+      ]
+    }
+  ]
+}

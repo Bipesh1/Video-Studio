@@ -1,0 +1,98 @@
+{
+  "lufs": -14.01,
+  "truePeakDb": -1.22,
+  "clipped": false,
+  "onTarget": true,
+  "silent": false,
+  "version": 1,
+  "audioFile": "mix.wav",
+  "sampleRate": 48000,
+  "durationMs": 70319,
+  "targetLufs": -14.0,
+  "truePeakLimitDb": -1.0,
+  "hasVoice": true,
+  "voiceLufs": -14.05,
+  "speechShare": 0.736,
+  "musicUnderVoiceDb": -31.2,
+  "musicInPausesDb": -26.2,
+  "music": [
+    {
+      "mood": "curious",
+      "startMs": 0
+    },
+    {
+      "mood": "unease",
+      "startMs": 24584
+    },
+    {
+      "mood": "tense",
+      "startMs": 38305
+    },
+    {
+      "mood": "closing-in",
+      "startMs": 45658
+    },
+    {
+      "mood": "reflective",
+      "startMs": 64452
+    }
+  ],
+  "sfx": [
+    {
+      "name": "dream",
+      "atMs": 0,
+      "seconds": 70.32,
+      "levelAgainstVoiceDb": -36.0,
+      "overVoice": true
+    },
+    {
+      "name": "bloom",
+      "atMs": 0,
+      "seconds": 2.6,
+      "levelAgainstVoiceDb": -24.0,
+      "overVoice": true
+    },
+    {
+      "name": "glint",
+      "atMs": 21942,
+      "seconds": 1.4,
+      "levelAgainstVoiceDb": -34.0,
+      "overVoice": true
+    },
+    {
+      "name": "glint",
+      "atMs": 36430,
+      "seconds": 1.4,
+      "levelAgainstVoiceDb": -34.0,
+      "overVoice": true
+    },
+    {
+      "name": "rise",
+      "atMs": 37425,
+      "seconds": 0.9,
+      "levelAgainstVoiceDb": -18.0,
+      "overVoice": false
+    },
+    {
+      "name": "bloom",
+      "atMs": 38305,
+      "seconds": 2.6,
+      "levelAgainstVoiceDb": -22.0,
+      "overVoice": true
+    },
+    {
+      "name": "swish",
+      "atMs": 45658,
+      "seconds": 0.9,
+      "levelAgainstVoiceDb": -30.0,
+      "overVoice": true
+    },
+    {
+      "name": "bloom",
+      "atMs": 62498,
+      "seconds": 2.6,
+      "levelAgainstVoiceDb": -27.0,
+      "overVoice": true
+    }
+  ]
+}

@@ -1,0 +1,905 @@
+{
+  "version": 1,
+  "title": "Did a Plague Rewrite Your Immune System?",
+  "request": "The one-thread version (2026-11-26): Biku found the first version random; the story rewritten as one thread, the line of everyone you come from (script-one-thread.md in the first run), his correction on line 15 and 16 applied (the immune system named, never 'defenders').",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "style": "ink-stick",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "seed": 62661,
+  "finish": {
+    "acting": "gentle",
+    "onTwos": false,
+    "shadows": true,
+    "grain": 0.25,
+    "vignette": 0.2,
+    "boil": 0.1
+  },
+  "explainerLook": "world",
+  "score": {
+    "palette": "mystery",
+    "style": "atmos"
+  },
+  "sources": [
+    "Klunk, Vilgalys, Demeure and colleagues, 'Evolution of immune genes is associated with the Black Death', Nature 611, 312 to 319, 2022: ancient DNA from London and Denmark before, during and after the Black Death (206 extracts); rs2549794 near ERAP2 the strongest candidate, selection coefficient about 0.4 (95 percent interval 0.19 to 0.62); the Black Death killed up to 30 to 50 percent of Afro-Eurasia; ERAP2 trims protein pieces for the immune system's killer cells; the protective version overlaps a Crohn's disease risk variant. https://pmc.ncbi.nlm.nih.gov/articles/9580435",
+    "Barton and colleagues, Matters Arising in Nature, and the reply by Vilgalys, Klunk and colleagues: too small a sample and possible batch effects, against new tests that the authors say still hold. https://pmc.ncbi.nlm.nih.gov/articles/PMC11938207/ ; https://www.johnhawks.net/p/another-look-at-selection-and-the-black-death",
+    "Cross-checks: https://thepathologist.com/diagnostics/feeling-the-selective-pressure ; https://www.sciencedaily.com/releases/2022/10/221019111321.htm"
+  ],
+  "appliedLessons": [],
+  "cast": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "chapter": 1,
+      "beat": "the-strange-moment",
+      "mood": "tense",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l01",
+          "speaker": "narrator",
+          "text": "Your immune system *may* still carry the fingerprints of the Black Death.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l02",
+          "speaker": "narrator",
+          "text": "Picture everyone you come from, standing in a line behind you.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l03",
+          "speaker": "narrator",
+          "text": "Your parents, their parents, and back and back for centuries.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l04",
+          "speaker": "narrator",
+          "text": "Every one of them lived long enough to have a child. Not one link *broke*.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "shots": [
+        {
+          "id": "s01",
+          "line": "l01",
+          "words": "Your immune system *may* still carry",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "start",
+              "gainDb": -16
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "title": {
+              "lines": [
+                "YOUR IMMUNE SYSTEM MAY",
+                "CARRY THE BLACK DEATH"
+              ],
+              "stress": 1,
+              "now": true
+            },
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "Your"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 0,
+          "endMs": 1780
+        },
+        {
+          "id": "s02",
+          "line": "l01",
+          "words": "the fingerprints of the Black Death.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "thud",
+              "at": "start",
+              "gainDb": -12
+            },
+            {
+              "name": "boom",
+              "at": "end",
+              "gainDb": -16
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "title": {
+              "lines": [
+                "YOUR IMMUNE SYSTEM MAY",
+                "CARRY THE BLACK DEATH"
+              ],
+              "stress": 1,
+              "now": true
+            },
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "the"
+              },
+              {
+                "item": "prints",
+                "on": "fingerprints"
+              },
+              {
+                "item": "death",
+                "on": "Black"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 1780,
+          "endMs": 4181
+        },
+        {
+          "id": "s03",
+          "line": "l02",
+          "words": "Picture everyone you come from,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -13
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "pull",
+                "on": "Picture"
+              }
+            ]
+          },
+          "ambience": "night",
+          "transition": "cut",
+          "startMs": 4181,
+          "endMs": 5751
+        },
+        {
+          "id": "s04",
+          "line": "l02",
+          "words": "standing in a line behind you.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": -15
+            },
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -18
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "line",
+                "on": "standing"
+              }
+            ]
+          },
+          "ambience": "night",
+          "transition": "cut",
+          "startMs": 5751,
+          "endMs": 7902
+        },
+        {
+          "id": "s05",
+          "line": "l03",
+          "words": "Your parents, their parents, and",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -15
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "parents",
+                "on": "Your"
+              }
+            ]
+          },
+          "ambience": "night",
+          "transition": "cut",
+          "startMs": 7902,
+          "endMs": 9932
+        },
+        {
+          "id": "s06",
+          "line": "l03",
+          "words": "back and back for centuries.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "wind",
+              "at": "middle",
+              "gainDb": -18
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "back"
+              },
+              {
+                "item": "centuries",
+                "on": "centuries"
+              }
+            ]
+          },
+          "ambience": "night",
+          "transition": "cut",
+          "startMs": 9932,
+          "endMs": 12140
+        },
+        {
+          "id": "s07",
+          "line": "l04",
+          "words": "Every one of them lived long enough to have a child.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -16
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "Every"
+              },
+              {
+                "item": "child",
+                "on": "child"
+              }
+            ]
+          },
+          "ambience": "night",
+          "transition": "cut",
+          "startMs": 12140,
+          "endMs": 14590
+        },
+        {
+          "id": "s08",
+          "line": "l04",
+          "words": "Not one link *broke*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "start",
+              "gainDb": -14
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "broke",
+                "on": "Not"
+              }
+            ]
+          },
+          "ambience": "night",
+          "transition": "cut",
+          "startMs": 14590,
+          "endMs": 16641
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "chapter": 1,
+      "beat": "the-true-story",
+      "mood": "unease",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l05",
+          "speaker": "narrator",
+          "text": "For most people alive today, the line runs straight into the Black Death.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l06",
+          "speaker": "narrator",
+          "text": "It killed up to *half* of all people in Europe, Asia and Africa.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l07",
+          "speaker": "narrator",
+          "text": "But someone in your line faced it, and lived. So what did they leave in *you*?",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "shots": [
+        {
+          "id": "s09",
+          "line": "l05",
+          "words": "For most people alive today,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "crowd-murmur",
+              "at": "start",
+              "gainDb": -18
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "For"
+              }
+            ]
+          },
+          "ambience": "night",
+          "transition": "cut",
+          "startMs": 16641,
+          "endMs": 18301
+        },
+        {
+          "id": "s10",
+          "line": "l05",
+          "words": "the line runs straight into the Black Death.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat-rising",
+              "at": "middle",
+              "gainDb": -14
+            },
+            {
+              "name": "boom",
+              "at": "end",
+              "gainDb": -13
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "the"
+              },
+              {
+                "item": "town",
+                "on": "straight"
+              },
+              {
+                "item": "smoke",
+                "on": "Black"
+              }
+            ]
+          },
+          "ambience": "night",
+          "transition": "cut",
+          "startMs": 18301,
+          "endMs": 20904
+        },
+        {
+          "id": "s11",
+          "line": "l06",
+          "words": "It killed up to *half*",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "thunder",
+              "at": "start",
+              "gainDb": -12
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "It"
+              },
+              {
+                "item": "killed",
+                "on": "killed"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 20904,
+          "endMs": 21754
+        },
+        {
+          "id": "s12",
+          "line": "l06",
+          "words": "of all people in Europe, Asia and Africa.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "wind",
+              "at": "start",
+              "gainDb": -14
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "of"
+              },
+              {
+                "item": "wide",
+                "on": "Europe"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 21754,
+          "endMs": 24869
+        },
+        {
+          "id": "s13",
+          "line": "l07",
+          "words": "But someone in your line faced it, and lived.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "start",
+              "gainDb": -15
+            },
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -13
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "her",
+                "on": "But"
+              },
+              {
+                "item": "lived",
+                "on": "lived"
+              }
+            ]
+          },
+          "ambience": "night",
+          "transition": "cut",
+          "startMs": 24869,
+          "endMs": 28029
+        },
+        {
+          "id": "s14",
+          "line": "l07",
+          "words": "So what did they leave in *you*?",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": -16
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "leave",
+                "on": "So"
+              }
+            ]
+          },
+          "ambience": "night",
+          "transition": "cut",
+          "startMs": 28029,
+          "endMs": 30047
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "chapter": 1,
+      "beat": "the-hidden-rule",
+      "mood": "curious",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l08",
+          "speaker": "narrator",
+          "text": "Maybe a better version of one gene.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l09",
+          "speaker": "narrator",
+          "text": "Scientists read the DNA of over two hundred people buried in London and Denmark, from before, during and after the plague.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "shots": [
+        {
+          "id": "s15",
+          "line": "l08",
+          "words": "Maybe a better version of one gene.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -12
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "window",
+                "on": "Maybe"
+              },
+              {
+                "item": "gene",
+                "on": "gene"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 30047,
+          "endMs": 32546
+        },
+        {
+          "id": "s16",
+          "line": "l09",
+          "words": "Scientists read the DNA of over two hundred people buried",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -13
+            },
+            {
+              "name": "ding",
+              "at": "end",
+              "gainDb": -18
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "ground",
+                "on": "Scientists"
+              },
+              {
+                "item": "count",
+                "on": "over"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 32546,
+          "endMs": 35496
+        },
+        {
+          "id": "s17",
+          "line": "l09",
+          "words": "in London and Denmark,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "clunk",
+              "at": "start",
+              "gainDb": -16
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "in"
+              },
+              {
+                "item": "london",
+                "on": "London"
+              },
+              {
+                "item": "denmark",
+                "on": "Denmark"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 35496,
+          "endMs": 36976
+        },
+        {
+          "id": "s18",
+          "line": "l09",
+          "words": "from before, during and after the plague.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "blip",
+              "at": "end",
+              "gainDb": -16
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "before",
+                "on": "from"
+              },
+              {
+                "item": "during",
+                "on": "during"
+              },
+              {
+                "item": "after",
+                "on": "after"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 36976,
+          "endMs": 41065
+        }
+      ]
+    }
+  ]
+}

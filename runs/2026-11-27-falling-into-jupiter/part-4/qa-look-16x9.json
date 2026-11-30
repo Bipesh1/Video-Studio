@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "video": "falling-into-jupiter-part-4-16x9-v5.mp4",
+  "stills": {
+    "s050": "ok",
+    "s051": "ok",
+    "s052": "ok",
+    "s053": "ok",
+    "s054": "ok",
+    "s055": "ok",
+    "s056": "ok",
+    "s057": "ok",
+    "s058": "ok",
+    "s059": "ok",
+    "s060": "ok",
+    "s061": "ok",
+    "s062": "ok",
+    "s063": "ok",
+    "s064": "ok",
+    "s065": "ok"
+  },
+  "strips": {},
+  "playbook": "ok",
+  "fixed": [
+    "Built under treatment.md 'Part 4': one camera sinking with the ship (always moving, nose along its way); the pale freezing sky with white clouds in three depths and frost glints; the labelled ammonia cloud and a cleaning bottle marked AMMONIA; a cold gauge dropping past Earth's coldest (-89 C) to about -120 C; the ship sagging on 'heavy', air chevrons holding it up, Jupiter's pull arrow 2.5 times Earth's; in the cockpit, both arms filling with sand and sinking; the fast sink through white, brown and dark water clouds with a DEPTH gauge; thunder glowing inside far clouds; bolts around, then above, then below, each lighting the ship. A new sand-pouring sound.",
+    "Stills: the clouds were flat buns with a dark stripe (now flat-based, shaded, softly lit); grey storm towers showed in the white sky (each cloud now takes the deck you are in); the towers were stacked rows of bubbles (now billowing columns); brown read as salmon (now brown); the lightning was thin and the 'above' flash fell on the last 'around' bolt (bigger bolts, each on its own word); the ship stayed bright in the dark storm (dimmed, lit by each flash); a near cloud covered the ship; small labels enlarged.",
+    "Sound: the glints, clicks, rain and sand were too quiet against part 3 (raised 4 to 6 dB); the thunder is now a far rumble after 'hear it' and a crack just after 'Thunder.'",
+    "Rebuilt as a film (Biku 2026-11-29): inside the pilot's seat for the fading scorch, the frost creeping over the glass, the ammonia cloud bracketed with a cleaning bottle drawn on the glass, the cold scale past Earth's coldest, the cabin dipping and a pen dropping on 'heavy', the pull arrows, your arms filling with sand, the dark cabin for the thunder and the flashes around, above and below; outside for the air holding the rocket up, the dive through the white, brown and water clouds, and the tiny rocket among the storm clouds at the end. The rocket outside is tinted by its air and rim-lit.",
+    "Film stills: the display vanished on the pale sky (a firm dark edge now); the sand arms bent into a horseshoe with raised gloves (straight forearms, gloves resting flat).",
+    "Misty clouds (his pick, wispy mist 2) through the window and outside, and the cinematic rocket outside (chased by the camera, shuddering, hazed and lit by the sky, trails off its fins, droplets streaking past, wisps in front) for the air holding it up, the dive, and the tiny rocket in the storm."
+  ],
+  "notes": [
+    "Looked at: three still sheets at full size, then 21 frames of the video at the key words (bottle, heavy, pull, sand, sink, brown, thunder, each bolt).",
+    "Sound measured on the final mix: effects 7 to 11 dB under the speech level in the pauses (thunder crack, the last flashes), music about 30 dB under the voice.",
+    "Film version: looked at two still sheets and a closer sheet at full size, then 9 frames of the video at the key words.",
+    "Misty and cinematic version: looked at the still sheets at full size and frames of each outside shot in the video."
+  ]
+}

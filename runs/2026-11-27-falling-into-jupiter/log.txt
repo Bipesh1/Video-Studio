@@ -1,0 +1,629 @@
+2026-11-28T12:12:53.726Z  part 1  part 1 of 12, 9:16: 1 scenes, 15 shots
+2026-11-28T12:12:53.727Z  part 1  voice: start
+2026-11-28T12:32:50.796Z  part 1    voice.wav: 42.46 s, 113 words, timings from heard, -17.21 LUFS
+2026-11-28T12:32:50.800Z  part 1  voice: done in 1197.1 s
+2026-11-28T12:33:20.955Z  part 1  part 1 of 12, 9:16: 1 scenes, 15 shots
+2026-11-28T12:33:20.958Z  part 1  time: start
+2026-11-28T12:33:21.007Z  part 1    15 shots over 42.5 s: shortest 1.0 s, longest 5.0 s
+2026-11-28T12:33:21.009Z  part 1    note: shot "s011" is 5.0 s long, a little over the 4 s a shot should take
+2026-11-28T12:33:21.010Z  part 1    note: shot "s014" is only 1.0 s long
+2026-11-28T12:33:21.011Z  part 1  time: done in 0.1 s
+2026-11-28T12:33:21.012Z  part 1  stills: start
+2026-11-28T12:33:21.016Z  part 1  bundle: start
+2026-11-28T12:34:20.618Z  part 1  bundle: done in 59.6 s
+2026-11-28T12:35:42.791Z  part 1    15 stills in runs\2026-11-27-falling-into-jupiter\part-1\stills\9x16
+2026-11-28T12:35:46.432Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\colours-9x16.png (the first shot of each of 1 scenes)
+2026-11-28T12:35:48.501Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-28T12:35:49.131Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-28T12:35:49.132Z  part 1  stills: done in 148.1 s
+2026-11-28T12:36:07.106Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T12:36:07.108Z  part 1  time: start
+2026-11-28T12:36:07.123Z  part 1    15 shots over 42.5 s: shortest 1.0 s, longest 5.0 s
+2026-11-28T12:36:07.125Z  part 1    note: shot "s011" is 5.0 s long, a little over the 4 s a shot should take
+2026-11-28T12:36:07.126Z  part 1    note: shot "s014" is only 1.0 s long
+2026-11-28T12:36:07.127Z  part 1  time: done in 0.0 s
+2026-11-28T12:36:07.128Z  part 1  stills: start
+2026-11-28T12:36:07.131Z  part 1  bundle: start
+2026-11-28T12:36:22.133Z  part 1  bundle: done in 15.0 s
+2026-11-28T12:37:16.016Z  part 1    15 stills in runs\2026-11-27-falling-into-jupiter\part-1\stills\16x9
+2026-11-28T12:37:16.392Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-28T12:37:18.152Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-28T12:37:18.782Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\sheet-16x9-2.png (3 shots, 1 rows)
+2026-11-28T12:37:18.783Z  part 1  stills: done in 71.7 s
+2026-11-28T12:39:13.627Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T12:39:13.629Z  part 1  stills: start
+2026-11-28T12:39:13.637Z  part 1  bundle: start
+2026-11-28T12:39:37.785Z  part 1  bundle: done in 24.1 s
+2026-11-28T12:40:34.513Z  part 1    15 stills in runs\2026-11-27-falling-into-jupiter\part-1\stills\16x9
+2026-11-28T12:40:34.875Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-28T12:40:36.826Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-28T12:40:37.463Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\sheet-16x9-2.png (3 shots, 1 rows)
+2026-11-28T12:40:37.464Z  part 1  stills: done in 83.8 s
+2026-11-28T12:41:01.507Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T12:41:01.510Z  part 1  stills: start
+2026-11-28T12:41:01.516Z  part 1  bundle: start
+2026-11-28T12:41:31.687Z  part 1  bundle: done in 30.2 s
+2026-11-28T12:42:24.897Z  part 1    15 stills in runs\2026-11-27-falling-into-jupiter\part-1\stills\16x9
+2026-11-28T12:42:25.261Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-28T12:42:27.282Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-28T12:42:27.909Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\sheet-16x9-2.png (3 shots, 1 rows)
+2026-11-28T12:42:27.910Z  part 1  stills: done in 86.4 s
+2026-11-28T12:42:41.327Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T12:42:41.330Z  part 1  sound: start
+2026-11-28T12:43:29.674Z  part 1    F:\Video Studio\runs\2026-11-27-falling-into-jupiter\part-1\audio\mix.wav: 42.46 s, -14.04 LUFS, true peak -1.28 dB, 1 music moods, 14 effects, music -31.4 dB under the voice
+2026-11-28T12:43:29.675Z  part 1  sound: done in 48.3 s
+2026-11-28T12:43:29.676Z  part 1  video: start
+2026-11-28T12:43:29.746Z  part 1  bundle: start
+2026-11-28T12:43:50.393Z  part 1  bundle: done in 20.6 s
+2026-11-28T12:54:14.487Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v1.mp4: 42.47 s of video, 1920x1080, in 620.7 s (14.62 s per video second)
+2026-11-28T12:54:14.513Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v1.srt
+2026-11-28T12:54:14.581Z  part 1  video: done in 644.9 s
+2026-11-28T12:58:15.649Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T12:58:15.650Z  part 1  video: start
+2026-11-28T12:58:15.675Z  part 1  bundle: start
+2026-11-28T12:58:42.570Z  part 1  bundle: done in 26.9 s
+2026-11-28T13:03:07.550Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v2.mp4: 42.47 s of video, 1920x1080, in 261.0 s (6.14 s per video second)
+2026-11-28T13:03:07.612Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v2.srt
+2026-11-28T13:03:07.996Z  part 1  video: done in 292.3 s
+2026-11-28T13:04:50.074Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T13:04:50.075Z  part 1  video: start
+2026-11-28T13:04:50.095Z  part 1  bundle: start
+2026-11-28T13:05:29.498Z  part 1  bundle: done in 39.4 s
+2026-11-28T13:10:14.558Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v3.mp4: 42.47 s of video, 1920x1080, in 249.9 s (5.89 s per video second)
+2026-11-28T13:10:14.726Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v3.srt
+2026-11-28T13:10:15.150Z  part 1  video: done in 325.1 s
+2026-11-28T15:40:53.901Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T15:40:53.919Z  part 1  time: start
+2026-11-28T15:40:53.991Z  part 1    15 shots over 42.5 s: shortest 1.0 s, longest 5.0 s
+2026-11-28T15:40:53.995Z  part 1    note: shot "s011" is 5.0 s long, a little over the 4 s a shot should take
+2026-11-28T15:40:53.996Z  part 1    note: shot "s014" is only 1.0 s long
+2026-11-28T15:40:53.996Z  part 1  time: done in 0.1 s
+2026-11-28T15:40:53.996Z  part 1  sound: start
+2026-11-28T15:41:08.367Z  part 1    F:\Video Studio\runs\2026-11-27-falling-into-jupiter\part-1\audio\mix.wav: 42.46 s, -14.03 LUFS, true peak -1.28 dB, 1 music moods, 45 effects, music -19.8 dB under the voice
+2026-11-28T15:41:08.367Z  part 1  sound: done in 14.4 s
+2026-11-28T15:41:20.192Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T15:41:20.193Z  part 1  stills: start
+2026-11-28T15:41:20.224Z  part 1  bundle: start
+2026-11-28T15:41:45.748Z  part 1  bundle: done in 25.5 s
+2026-11-28T15:42:18.168Z  part 1    15 stills in runs\2026-11-27-falling-into-jupiter\part-1\stills\16x9
+2026-11-28T15:42:18.445Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-28T15:42:20.146Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-28T15:42:20.603Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\sheet-16x9-2.png (3 shots, 1 rows)
+2026-11-28T15:42:20.604Z  part 1  stills: done in 60.4 s
+2026-11-28T15:42:58.055Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T15:42:58.056Z  part 1  video: start
+2026-11-28T15:42:58.075Z  part 1  bundle: start
+2026-11-28T15:43:19.806Z  part 1  bundle: done in 21.7 s
+2026-11-28T15:48:10.126Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v4.mp4: 42.47 s of video, 1920x1080, in 285.3 s (6.72 s per video second)
+2026-11-28T15:48:10.163Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v4.srt
+2026-11-28T15:48:10.349Z  part 1  video: done in 312.3 s
+2026-11-28T15:49:37.956Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T15:49:37.956Z  part 1  video: start
+2026-11-28T15:49:37.973Z  part 1  bundle: start
+2026-11-28T15:50:09.102Z  part 1  bundle: done in 31.1 s
+2026-11-28T15:55:31.074Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v5.mp4: 42.47 s of video, 1920x1080, in 318.2 s (7.49 s per video second)
+2026-11-28T15:55:31.190Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v5.srt
+2026-11-28T15:55:31.448Z  part 1  video: done in 353.5 s
+2026-11-28T16:30:39.242Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T16:30:39.243Z  part 1  time: start
+2026-11-28T16:30:39.256Z  part 1    15 shots over 42.5 s: shortest 1.0 s, longest 5.0 s
+2026-11-28T16:30:39.270Z  part 1    note: shot "s011" is 5.0 s long, a little over the 4 s a shot should take
+2026-11-28T16:30:39.270Z  part 1    note: shot "s014" is only 1.0 s long
+2026-11-28T16:30:39.271Z  part 1  time: done in 0.0 s
+2026-11-28T16:30:39.271Z  part 1  sound: start
+2026-11-28T16:31:02.712Z  part 1    F:\Video Studio\runs\2026-11-27-falling-into-jupiter\part-1\audio\mix.wav: 42.46 s, -14.03 LUFS, true peak -1.28 dB, 1 music moods, 22 effects, music -16.8 dB under the voice
+2026-11-28T16:31:02.712Z  part 1  sound: done in 23.4 s
+2026-11-28T16:31:11.772Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T16:31:11.773Z  part 1  video: start
+2026-11-28T16:31:11.797Z  part 1  bundle: start
+2026-11-28T16:31:41.896Z  part 1  bundle: done in 30.1 s
+2026-11-28T16:37:16.740Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v6.mp4: 42.47 s of video, 1920x1080, in 329.2 s (7.75 s per video second)
+2026-11-28T16:37:16.759Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v6.srt
+2026-11-28T16:37:17.321Z  part 1  video: done in 365.5 s
+2026-11-28T16:51:33.298Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T16:51:33.299Z  part 1  sound: start
+2026-11-28T16:51:50.369Z  part 1    F:\Video Studio\runs\2026-11-27-falling-into-jupiter\part-1\audio\mix.wav: 42.46 s, -14.03 LUFS, true peak -1.28 dB, 1 music moods, 22 effects, music -21.8 dB under the voice
+2026-11-28T16:51:50.369Z  part 1  sound: done in 17.1 s
+2026-11-28T16:51:50.370Z  part 1  resound: start
+2026-11-28T16:51:53.899Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v7.mp4: the pictures of falling-into-jupiter-part-1-16x9-v6.mp4 with the sound as it stands
+2026-11-28T16:51:53.899Z  part 1  resound: done in 3.5 s
+2026-11-28T16:58:35.351Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T16:58:35.352Z  part 1  time: start
+2026-11-28T16:58:35.357Z  part 1    15 shots over 42.5 s: shortest 1.0 s, longest 5.0 s
+2026-11-28T16:58:35.357Z  part 1    note: shot "s011" is 5.0 s long, a little over the 4 s a shot should take
+2026-11-28T16:58:35.357Z  part 1    note: shot "s014" is only 1.0 s long
+2026-11-28T16:58:35.358Z  part 1  time: done in 0.0 s
+2026-11-28T16:58:35.359Z  part 1  sound: start
+2026-11-28T16:58:43.557Z  part 1    F:\Video Studio\runs\2026-11-27-falling-into-jupiter\part-1\audio\mix.wav: 42.46 s, -14.02 LUFS, true peak -1.28 dB, 1 music moods, 49 effects, music -28.8 dB under the voice
+2026-11-28T16:58:43.558Z  part 1  sound: done in 8.2 s
+2026-11-28T16:58:43.558Z  part 1  resound: start
+2026-11-28T16:58:46.754Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v8.mp4: the pictures of falling-into-jupiter-part-1-16x9-v7.mp4 with the sound as it stands
+2026-11-28T16:58:46.754Z  part 1  resound: done in 3.2 s
+2026-11-28T17:03:17.250Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T17:03:17.251Z  part 1  time: start
+2026-11-28T17:03:17.255Z  part 1    15 shots over 42.5 s: shortest 1.0 s, longest 5.0 s
+2026-11-28T17:03:17.255Z  part 1    note: shot "s011" is 5.0 s long, a little over the 4 s a shot should take
+2026-11-28T17:03:17.256Z  part 1    note: shot "s014" is only 1.0 s long
+2026-11-28T17:03:17.256Z  part 1  time: done in 0.0 s
+2026-11-28T17:03:17.256Z  part 1  sound: start
+2026-11-28T17:03:32.989Z  part 1    F:\Video Studio\runs\2026-11-27-falling-into-jupiter\part-1\audio\mix.wav: 42.46 s, -14.02 LUFS, true peak -1.28 dB, 5 music moods, 49 effects, music -25.3 dB under the voice
+2026-11-28T17:03:32.990Z  part 1  sound: done in 15.7 s
+2026-11-28T17:03:32.990Z  part 1  resound: start
+2026-11-28T17:03:42.954Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T17:03:42.954Z  part 1  video: start
+2026-11-28T17:03:42.977Z  part 1  bundle: start
+2026-11-28T17:04:14.139Z  part 1  bundle: done in 31.2 s
+2026-11-28T17:09:50.266Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v9.mp4: 42.47 s of video, 1920x1080, in 331.8 s (7.81 s per video second)
+2026-11-28T17:09:50.288Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v9.srt
+2026-11-28T17:09:50.802Z  part 1  video: done in 367.8 s
+2026-11-28T17:16:35.406Z  part 2  part 2 of 12, 16:9: 1 scenes, 17 shots
+2026-11-28T17:16:35.407Z  part 2  voice: start
+2026-11-28T17:27:06.429Z  part 2    voice.wav: 40.56 s, 109 words, timings from estimated, -17.2 LUFS
+2026-11-28T17:27:06.464Z  part 2  voice: done in 631.1 s
+2026-11-28T17:27:30.486Z  part 2  part 2 of 12, 16:9: 1 scenes, 17 shots
+2026-11-28T17:27:30.487Z  part 2  time: start
+2026-11-28T17:27:30.519Z  part 2    17 shots over 40.6 s: shortest 0.8 s, longest 4.1 s
+2026-11-28T17:27:30.519Z  part 2    note: shot "s025" is only 1.4 s long
+2026-11-28T17:27:30.519Z  part 2    note: shot "s028" is only 0.8 s long
+2026-11-28T17:27:30.520Z  part 2  time: done in 0.0 s
+2026-11-28T17:27:30.520Z  part 2  sound: start
+2026-11-28T17:27:49.227Z  part 2    F:\Video Studio\runs\2026-11-27-falling-into-jupiter\part-2\audio\mix.wav: 40.56 s, -14.01 LUFS, true peak -1.28 dB, 3 music moods, 32 effects, music -25.4 dB under the voice
+2026-11-28T17:27:49.227Z  part 2  sound: done in 18.7 s
+2026-11-28T17:28:01.220Z  part 2  part 2 of 12, 16:9: 1 scenes, 17 shots
+2026-11-28T17:28:01.221Z  part 2  time: start
+2026-11-28T17:28:01.224Z  part 2    17 shots over 40.6 s: shortest 0.8 s, longest 4.1 s
+2026-11-28T17:28:01.224Z  part 2    note: shot "s025" is only 1.4 s long
+2026-11-28T17:28:01.225Z  part 2    note: shot "s028" is only 0.8 s long
+2026-11-28T17:28:01.225Z  part 2  time: done in 0.0 s
+2026-11-28T17:28:01.225Z  part 2  sound: start
+2026-11-28T17:28:21.168Z  part 2  part 2 of 12, 16:9: 1 scenes, 17 shots
+2026-11-28T17:28:21.169Z  part 2  time: start
+2026-11-28T17:28:21.172Z  part 2    17 shots over 40.6 s: shortest 0.8 s, longest 4.1 s
+2026-11-28T17:28:21.173Z  part 2    note: shot "s025" is only 1.4 s long
+2026-11-28T17:28:21.173Z  part 2    note: shot "s028" is only 0.8 s long
+2026-11-28T17:28:21.173Z  part 2  time: done in 0.0 s
+2026-11-28T17:28:21.173Z  part 2  sound: start
+2026-11-28T17:28:29.784Z  part 2    F:\Video Studio\runs\2026-11-27-falling-into-jupiter\part-2\audio\mix.wav: 40.56 s, -14.01 LUFS, true peak -1.28 dB, 3 music moods, 32 effects, music -25.4 dB under the voice
+2026-11-28T17:28:29.785Z  part 2  sound: done in 8.6 s
+2026-11-28T17:28:29.785Z  part 2  stills: start
+2026-11-28T17:28:29.808Z  part 2  bundle: start
+2026-11-28T17:29:05.613Z  part 2  bundle: done in 35.8 s
+2026-11-28T17:29:55.761Z  part 2    17 stills in runs\2026-11-27-falling-into-jupiter\part-2\stills\16x9
+2026-11-28T17:29:56.019Z  part 2    runs\2026-11-27-falling-into-jupiter\part-2\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-28T17:29:57.255Z  part 2    runs\2026-11-27-falling-into-jupiter\part-2\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-28T17:29:57.848Z  part 2    runs\2026-11-27-falling-into-jupiter\part-2\stills\sheet-16x9-2.png (5 shots, 2 rows)
+2026-11-28T17:29:57.848Z  part 2  stills: done in 88.1 s
+2026-11-28T17:30:52.551Z  part 2  part 2 of 12, 16:9: 1 scenes, 17 shots
+2026-11-28T17:30:52.552Z  part 2  stills: start
+2026-11-28T17:30:52.570Z  part 2  bundle: start
+2026-11-28T17:31:02.435Z  part 2  bundle: done in 9.9 s
+2026-11-28T17:31:39.898Z  part 2    17 stills in runs\2026-11-27-falling-into-jupiter\part-2\stills\16x9
+2026-11-28T17:31:40.120Z  part 2    runs\2026-11-27-falling-into-jupiter\part-2\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-28T17:31:41.415Z  part 2    runs\2026-11-27-falling-into-jupiter\part-2\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-28T17:31:42.044Z  part 2    runs\2026-11-27-falling-into-jupiter\part-2\stills\sheet-16x9-2.png (5 shots, 2 rows)
+2026-11-28T17:31:42.044Z  part 2  stills: done in 49.5 s
+2026-11-28T17:31:52.825Z  part 2  part 2 of 12, 16:9: 1 scenes, 17 shots
+2026-11-28T17:31:52.826Z  part 2  video: start
+2026-11-28T17:31:52.845Z  part 2  bundle: start
+2026-11-28T17:31:57.613Z  part 2  bundle: done in 4.8 s
+2026-11-28T17:37:34.983Z  part 2    runs\2026-11-27-falling-into-jupiter\part-2\out\falling-into-jupiter-part-2-16x9-v1.mp4: 40.57 s of video, 1920x1080, in 329.8 s (8.13 s per video second)
+2026-11-28T17:37:34.987Z  part 2    runs\2026-11-27-falling-into-jupiter\part-2\out\falling-into-jupiter-part-2-16x9-v1.srt
+2026-11-28T17:37:35.035Z  part 2  video: done in 342.2 s
+2026-11-28T20:08:22.232Z  part 2  part 2 of 12, 16:9: 1 scenes, 17 shots
+2026-11-28T20:08:22.233Z  part 2  sound: start
+2026-11-28T20:08:40.302Z  part 2    F:\Video Studio\runs\2026-11-27-falling-into-jupiter\part-2\audio\mix.wav: 40.56 s, -14.02 LUFS, true peak -1.29 dB, 3 music moods, 32 effects, music -25.8 dB under the voice
+2026-11-28T20:08:40.302Z  part 2  sound: done in 18.1 s
+2026-11-28T20:08:43.648Z  part 2  part 2 of 12, 16:9: 1 scenes, 17 shots
+2026-11-28T20:08:43.649Z  part 2  resound: start
+2026-11-28T20:08:46.411Z  part 2    runs\2026-11-27-falling-into-jupiter\part-2\out\falling-into-jupiter-part-2-16x9-v2.mp4: the pictures of falling-into-jupiter-part-2-16x9-v1.mp4 with the sound as it stands
+2026-11-28T20:08:46.411Z  part 2  resound: done in 2.8 s
+2026-11-28T20:09:10.116Z  part 2  part 2 of 12, 16:9: 1 scenes, 17 shots
+2026-11-28T20:09:10.117Z  part 2  time: start
+2026-11-28T20:09:10.125Z  part 2    17 shots over 40.6 s: shortest 0.8 s, longest 4.1 s
+2026-11-28T20:09:10.126Z  part 2    note: shot "s025" is only 1.4 s long
+2026-11-28T20:09:10.126Z  part 2    note: shot "s028" is only 0.8 s long
+2026-11-28T20:09:10.127Z  part 2  time: done in 0.0 s
+2026-11-28T20:09:13.672Z  part 2  part 2 of 12, 16:9: 1 scenes, 17 shots
+2026-11-28T20:09:13.673Z  part 2  sound: start
+2026-11-28T20:09:24.638Z  part 2    F:\Video Studio\runs\2026-11-27-falling-into-jupiter\part-2\audio\mix.wav: 40.56 s, -14.01 LUFS, true peak -1.28 dB, 5 music moods, 34 effects, music -25.7 dB under the voice
+2026-11-28T20:09:24.639Z  part 2  sound: done in 11.0 s
+2026-11-28T20:09:28.382Z  part 2  part 2 of 12, 16:9: 1 scenes, 17 shots
+2026-11-28T20:09:28.383Z  part 2  resound: start
+2026-11-28T20:09:41.486Z  part 2  part 2 of 12, 16:9: 1 scenes, 17 shots
+2026-11-28T20:09:41.488Z  part 2  video: start
+2026-11-28T20:09:41.528Z  part 2  bundle: start
+2026-11-28T20:10:01.633Z  part 2  bundle: done in 20.1 s
+2026-11-28T20:16:59.449Z  part 2    runs\2026-11-27-falling-into-jupiter\part-2\out\falling-into-jupiter-part-2-16x9-v3.mp4: 40.57 s of video, 1920x1080, in 414.6 s (10.22 s per video second)
+2026-11-28T20:16:59.527Z  part 2    runs\2026-11-27-falling-into-jupiter\part-2\out\falling-into-jupiter-part-2-16x9-v3.srt
+2026-11-28T20:16:59.811Z  part 2  video: done in 438.3 s
+2026-11-28T20:19:50.964Z  part 2  part 2 of 12, 16:9: 1 scenes, 17 shots
+2026-11-28T20:19:50.965Z  part 2  sound: start
+2026-11-28T20:19:59.687Z  part 2    F:\Video Studio\runs\2026-11-27-falling-into-jupiter\part-2\audio\mix.wav: 40.56 s, -14.05 LUFS, true peak -1.28 dB, 5 music moods, 34 effects, music -29.7 dB under the voice
+2026-11-28T20:19:59.688Z  part 2  sound: done in 8.7 s
+2026-11-28T20:20:03.598Z  part 2  part 2 of 12, 16:9: 1 scenes, 17 shots
+2026-11-28T20:20:03.598Z  part 2  resound: start
+2026-11-28T20:20:14.050Z  part 2    runs\2026-11-27-falling-into-jupiter\part-2\out\falling-into-jupiter-part-2-16x9-v4.mp4: the pictures of falling-into-jupiter-part-2-16x9-v3.mp4 with the sound as it stands
+2026-11-28T20:20:14.050Z  part 2  resound: done in 10.5 s
+2026-11-28T20:51:49.374Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T20:51:49.375Z  part 1  stills: start
+2026-11-28T20:51:49.877Z  part 1  bundle: start
+2026-11-28T20:52:05.320Z  part 1  bundle: done in 15.4 s
+2026-11-28T20:53:24.477Z  part 1    15 stills in runs\2026-11-27-falling-into-jupiter\part-1\stills\16x9
+2026-11-28T20:53:24.720Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-28T20:53:26.265Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-28T20:53:26.743Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\sheet-16x9-2.png (3 shots, 1 rows)
+2026-11-28T20:53:26.743Z  part 1  stills: done in 97.4 s
+2026-11-28T20:53:31.602Z  part 2  part 2 of 12, 16:9: 1 scenes, 17 shots
+2026-11-28T20:53:31.603Z  part 2  stills: start
+2026-11-28T20:53:31.626Z  part 2  bundle: start
+2026-11-28T20:53:39.550Z  part 2  bundle: done in 7.9 s
+2026-11-28T20:55:11.955Z  part 2    17 stills in runs\2026-11-27-falling-into-jupiter\part-2\stills\16x9
+2026-11-28T20:55:12.207Z  part 2    runs\2026-11-27-falling-into-jupiter\part-2\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-28T20:55:13.679Z  part 2    runs\2026-11-27-falling-into-jupiter\part-2\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-28T20:55:14.337Z  part 2    runs\2026-11-27-falling-into-jupiter\part-2\stills\sheet-16x9-2.png (5 shots, 2 rows)
+2026-11-28T20:55:14.337Z  part 2  stills: done in 102.7 s
+2026-11-28T20:55:42.539Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T20:55:42.540Z  part 1  sound: start
+2026-11-28T20:55:59.860Z  part 1    F:\Video Studio\runs\2026-11-27-falling-into-jupiter\part-1\audio\mix.wav: 42.46 s, -14.02 LUFS, true peak -1.28 dB, 5 music moods, 49 effects, music -29.6 dB under the voice
+2026-11-28T20:55:59.861Z  part 1  sound: done in 17.3 s
+2026-11-28T20:56:03.463Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-28T20:56:03.464Z  part 1  video: start
+2026-11-28T20:56:03.488Z  part 1  bundle: start
+2026-11-28T20:56:09.353Z  part 1  bundle: done in 5.9 s
+2026-11-28T21:04:10.772Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v10.mp4: 42.47 s of video, 1920x1080, in 475.3 s (11.19 s per video second)
+2026-11-28T21:04:10.808Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v10.srt
+2026-11-28T21:04:11.309Z  part 1  video: done in 487.8 s
+2026-11-28T21:04:27.606Z  part 2  part 2 of 12, 16:9: 1 scenes, 17 shots
+2026-11-28T21:04:27.606Z  part 2  video: start
+2026-11-28T21:04:27.865Z  part 2  bundle: start
+2026-11-28T21:05:02.702Z  part 2  bundle: done in 34.8 s
+2026-11-28T21:17:51.460Z  part 2    runs\2026-11-27-falling-into-jupiter\part-2\out\falling-into-jupiter-part-2-16x9-v5.mp4: 40.57 s of video, 1920x1080, in 764.2 s (18.84 s per video second)
+2026-11-28T21:17:51.507Z  part 2    runs\2026-11-27-falling-into-jupiter\part-2\out\falling-into-jupiter-part-2-16x9-v5.srt
+2026-11-28T21:17:51.875Z  part 2  video: done in 804.3 s
+2026-11-29T11:49:01.411Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-29T11:49:01.429Z  part 1  time: start
+2026-11-29T11:49:01.528Z  part 1    15 shots over 42.5 s: shortest 1.0 s, longest 5.0 s
+2026-11-29T11:49:01.530Z  part 1    note: shot "s011" is 5.0 s long, a little over the 4 s a shot should take
+2026-11-29T11:49:01.531Z  part 1    note: shot "s014" is only 1.0 s long
+2026-11-29T11:49:01.532Z  part 1  time: done in 0.1 s
+2026-11-29T11:49:07.534Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-29T11:49:07.537Z  part 1  stills: start
+2026-11-29T11:49:07.753Z  part 1  bundle: start
+2026-11-29T11:49:49.321Z  part 1  bundle: done in 41.6 s
+2026-11-29T11:51:48.207Z  part 1    15 stills in runs\2026-11-27-falling-into-jupiter\part-1\stills\16x9
+2026-11-29T11:51:48.689Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-29T11:51:50.626Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-29T11:51:51.262Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\stills\sheet-16x9-2.png (3 shots, 1 rows)
+2026-11-29T11:51:51.263Z  part 1  stills: done in 163.7 s
+2026-11-29T11:52:16.199Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-29T11:52:16.202Z  part 1  sound: start
+2026-11-29T11:53:19.089Z  part 1    F:\Video Studio\runs\2026-11-27-falling-into-jupiter\part-1\audio\mix.wav: 42.46 s, -14.02 LUFS, true peak -1.28 dB, 5 music moods, 49 effects, music -29.6 dB under the voice
+2026-11-29T11:53:19.090Z  part 1  sound: done in 62.9 s
+2026-11-29T11:53:26.687Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-29T11:53:26.690Z  part 1  video: start
+2026-11-29T11:53:26.768Z  part 1  bundle: start
+2026-11-29T11:53:55.562Z  part 1  bundle: done in 28.8 s
+2026-11-29T12:08:35.872Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v11.mp4: 42.47 s of video, 1920x1080, in 874.0 s (20.58 s per video second)
+2026-11-29T12:08:35.965Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v11.srt
+2026-11-29T12:08:36.509Z  part 1  video: done in 909.8 s
+2026-11-29T12:10:02.653Z  part 1  part 1 of 12, 16:9: 1 scenes, 15 shots
+2026-11-29T12:10:02.654Z  part 1  video: start
+2026-11-29T12:10:02.672Z  part 1  bundle: start
+2026-11-29T12:10:42.838Z  part 1  bundle: done in 40.2 s
+2026-11-29T12:19:04.145Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v12.mp4: 42.47 s of video, 1920x1080, in 496.5 s (11.69 s per video second)
+2026-11-29T12:19:04.243Z  part 1    runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v12.srt
+2026-11-29T12:19:05.081Z  part 1  video: done in 542.4 s
+2026-11-29T12:30:06.493Z  part 3  part 3 of 12, 16:9: 1 scenes, 20 shots
+2026-11-29T12:30:06.494Z  part 3  voice: start
+2026-11-29T12:44:49.057Z  part 3    voice.wav: 44.21 s, 118 words, timings from estimated, -17.19 LUFS
+2026-11-29T12:44:49.081Z  part 3  voice: done in 882.6 s
+2026-11-29T12:45:04.588Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T12:45:04.589Z  part 3  time: start
+2026-11-29T12:45:04.601Z  part 3    17 shots over 44.2 s: shortest 1.0 s, longest 5.0 s
+2026-11-29T12:45:04.602Z  part 3    note: shot "s039" is only 1.0 s long
+2026-11-29T12:45:04.602Z  part 3    note: shot "s044" is only 1.1 s long
+2026-11-29T12:45:04.602Z  part 3    note: shot "s049" is 5.0 s long, a little over the 4 s a shot should take
+2026-11-29T12:45:04.603Z  part 3  time: done in 0.0 s
+2026-11-29T12:45:15.456Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T12:45:15.457Z  part 3  stills: start
+2026-11-29T12:45:15.459Z  part 3  bundle: start
+2026-11-29T12:46:02.550Z  part 3  bundle: done in 47.1 s
+2026-11-29T12:47:38.759Z  part 3    17 stills in runs\2026-11-27-falling-into-jupiter\part-3\stills\16x9
+2026-11-29T12:47:42.340Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-29T12:47:43.605Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-29T12:47:44.169Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\stills\sheet-16x9-2.png (5 shots, 2 rows)
+2026-11-29T12:47:44.169Z  part 3  stills: done in 148.7 s
+2026-11-29T12:49:46.037Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T12:49:46.038Z  part 3  time: start
+2026-11-29T12:49:46.041Z  part 3    17 shots over 44.2 s: shortest 1.0 s, longest 5.0 s
+2026-11-29T12:49:46.042Z  part 3    note: shot "s039" is only 1.0 s long
+2026-11-29T12:49:46.042Z  part 3    note: shot "s044" is only 1.1 s long
+2026-11-29T12:49:46.042Z  part 3    note: shot "s049" is 5.0 s long, a little over the 4 s a shot should take
+2026-11-29T12:49:46.042Z  part 3  time: done in 0.0 s
+2026-11-29T12:49:49.449Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T12:49:49.450Z  part 3  stills: start
+2026-11-29T12:49:49.452Z  part 3  bundle: start
+2026-11-29T12:50:00.930Z  part 3  bundle: done in 11.5 s
+2026-11-29T12:51:23.718Z  part 3    17 stills in runs\2026-11-27-falling-into-jupiter\part-3\stills\16x9
+2026-11-29T12:51:23.968Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-29T12:51:25.295Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-29T12:51:25.893Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\stills\sheet-16x9-2.png (5 shots, 2 rows)
+2026-11-29T12:51:25.894Z  part 3  stills: done in 96.4 s
+2026-11-29T12:52:22.015Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T12:52:22.015Z  part 3  time: start
+2026-11-29T12:52:22.019Z  part 3    17 shots over 44.2 s: shortest 1.0 s, longest 5.0 s
+2026-11-29T12:52:22.019Z  part 3    note: shot "s039" is only 1.0 s long
+2026-11-29T12:52:22.019Z  part 3    note: shot "s044" is only 1.1 s long
+2026-11-29T12:52:22.020Z  part 3    note: shot "s049" is 5.0 s long, a little over the 4 s a shot should take
+2026-11-29T12:52:22.020Z  part 3  time: done in 0.0 s
+2026-11-29T12:52:25.623Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T12:52:25.625Z  part 3  sound: start
+2026-11-29T12:53:08.461Z  part 3    F:\Video Studio\runs\2026-11-27-falling-into-jupiter\part-3\audio\mix.wav: 44.21 s, -14.03 LUFS, true peak -1.28 dB, 4 music moods, 33 effects, music -29.7 dB under the voice
+2026-11-29T12:53:08.461Z  part 3  sound: done in 42.8 s
+2026-11-29T12:53:24.508Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T12:53:24.509Z  part 3  video: start
+2026-11-29T12:53:24.533Z  part 3  bundle: start
+2026-11-29T12:53:40.998Z  part 3  bundle: done in 16.5 s
+2026-11-29T13:00:27.628Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\out\falling-into-jupiter-part-3-16x9-v1.mp4: 44.23 s of video, 1920x1080, in 401.5 s (9.08 s per video second)
+2026-11-29T13:00:27.682Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\out\falling-into-jupiter-part-3-16x9-v1.srt
+2026-11-29T13:00:29.705Z  part 3  video: done in 425.2 s
+2026-11-29T13:02:56.869Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T13:02:56.870Z  part 3  stills: start
+2026-11-29T13:02:56.888Z  part 3  bundle: start
+2026-11-29T13:03:35.191Z  part 3  bundle: done in 38.3 s
+2026-11-29T13:04:54.277Z  part 3    17 stills in runs\2026-11-27-falling-into-jupiter\part-3\stills\16x9
+2026-11-29T13:04:54.507Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-29T13:04:55.731Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-29T13:04:56.303Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\stills\sheet-16x9-2.png (5 shots, 2 rows)
+2026-11-29T13:04:56.303Z  part 3  stills: done in 119.4 s
+2026-11-29T13:05:08.506Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T13:05:08.507Z  part 3  video: start
+2026-11-29T13:05:08.525Z  part 3  bundle: start
+2026-11-29T13:05:15.469Z  part 3  bundle: done in 6.9 s
+2026-11-29T13:11:02.585Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\out\falling-into-jupiter-part-3-16x9-v2.mp4: 44.23 s of video, 1920x1080, in 338.7 s (7.66 s per video second)
+2026-11-29T13:11:02.686Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\out\falling-into-jupiter-part-3-16x9-v2.srt
+2026-11-29T13:11:03.190Z  part 3  video: done in 354.7 s
+2026-11-29T15:26:51.670Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T15:26:51.681Z  part 3  stills: start
+2026-11-29T15:26:52.162Z  part 3  bundle: start
+2026-11-29T15:27:37.147Z  part 3  bundle: done in 45.0 s
+2026-11-29T15:29:43.087Z  part 3    17 stills in runs\2026-11-27-falling-into-jupiter\part-3\stills\16x9
+2026-11-29T15:29:45.991Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-29T15:29:47.428Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-29T15:29:48.099Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\stills\sheet-16x9-2.png (5 shots, 2 rows)
+2026-11-29T15:29:48.100Z  part 3  stills: done in 176.4 s
+2026-11-29T15:30:29.294Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T15:30:29.295Z  part 3  video: start
+2026-11-29T15:30:29.721Z  part 3  bundle: start
+2026-11-29T15:31:08.931Z  part 3  bundle: done in 39.1 s
+2026-11-29T15:38:44.066Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\out\falling-into-jupiter-part-3-16x9-v3.mp4: 44.23 s of video, 1920x1080, in 436.6 s (9.87 s per video second)
+2026-11-29T15:38:44.140Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\out\falling-into-jupiter-part-3-16x9-v3.srt
+2026-11-29T15:38:44.812Z  part 3  video: done in 495.5 s
+2026-11-29T17:03:08.616Z  part 4  part 4 of 12, 16:9: 1 scenes, 16 shots
+2026-11-29T17:03:08.637Z  part 4  voice: start
+2026-11-29T17:13:43.671Z  part 4    voice.wav: 39.64 s, 107 words, timings from heard, -17.17 LUFS
+2026-11-29T17:13:43.687Z  part 4  voice: done in 635.1 s
+2026-11-29T17:15:40.339Z  part 4  part 4 of 12, 16:9: 1 scenes, 16 shots
+2026-11-29T17:15:40.339Z  part 4  time: start
+2026-11-29T17:15:40.351Z  part 4    16 shots over 39.6 s: shortest 1.3 s, longest 3.7 s
+2026-11-29T17:15:40.351Z  part 4    note: shot "s055" is only 1.3 s long
+2026-11-29T17:15:40.352Z  part 4  time: done in 0.0 s
+2026-11-29T17:16:19.974Z  part 4  part 4 of 12, 16:9: 1 scenes, 16 shots
+2026-11-29T17:16:19.975Z  part 4  stills: start
+2026-11-29T17:16:19.977Z  part 4  bundle: start
+2026-11-29T17:17:11.290Z  part 4  bundle: done in 51.3 s
+2026-11-29T17:18:17.646Z  part 4    16 stills in runs\2026-11-27-falling-into-jupiter\part-4\stills\16x9
+2026-11-29T17:18:18.027Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-29T17:18:19.142Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-29T17:18:19.666Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\stills\sheet-16x9-2.png (4 shots, 2 rows)
+2026-11-29T17:18:19.666Z  part 4  stills: done in 119.7 s
+2026-11-29T17:20:16.881Z  part 4  part 4 of 12, 16:9: 1 scenes, 16 shots
+2026-11-29T17:20:16.881Z  part 4  stills: start
+2026-11-29T17:20:16.883Z  part 4  bundle: start
+2026-11-29T17:20:29.214Z  part 4  bundle: done in 12.3 s
+2026-11-29T17:21:08.216Z  part 4    16 stills in runs\2026-11-27-falling-into-jupiter\part-4\stills\16x9
+2026-11-29T17:21:08.418Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-29T17:21:09.540Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-29T17:21:10.052Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\stills\sheet-16x9-2.png (4 shots, 2 rows)
+2026-11-29T17:21:10.052Z  part 4  stills: done in 53.2 s
+2026-11-29T17:22:03.731Z  part 4  part 4 of 12, 16:9: 1 scenes, 16 shots
+2026-11-29T17:22:03.732Z  part 4  stills: start
+2026-11-29T17:22:03.734Z  part 4  bundle: start
+2026-11-29T17:22:16.297Z  part 4  bundle: done in 12.6 s
+2026-11-29T17:22:51.835Z  part 4    16 stills in runs\2026-11-27-falling-into-jupiter\part-4\stills\16x9
+2026-11-29T17:22:52.052Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-29T17:22:53.320Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-29T17:22:53.901Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\stills\sheet-16x9-2.png (4 shots, 2 rows)
+2026-11-29T17:22:53.902Z  part 4  stills: done in 50.2 s
+2026-11-29T17:23:06.722Z  part 4  part 4 of 12, 16:9: 1 scenes, 16 shots
+2026-11-29T17:23:06.723Z  part 4  sound: start
+2026-11-29T17:23:33.860Z  part 4    F:\Video Studio\runs\2026-11-27-falling-into-jupiter\part-4\audio\mix.wav: 39.64 s, -14.01 LUFS, true peak -1.28 dB, 4 music moods, 35 effects, music -29.9 dB under the voice
+2026-11-29T17:23:33.861Z  part 4  sound: done in 27.1 s
+2026-11-29T17:23:40.351Z  part 4  part 4 of 12, 16:9: 1 scenes, 16 shots
+2026-11-29T17:23:40.352Z  part 4  video: start
+2026-11-29T17:23:40.378Z  part 4  bundle: start
+2026-11-29T17:23:46.250Z  part 4  bundle: done in 5.9 s
+2026-11-29T17:26:10.643Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\out\falling-into-jupiter-part-4-16x9-v1.mp4: 39.67 s of video, 1920x1080, in 137.4 s (3.46 s per video second)
+2026-11-29T17:26:10.647Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\out\falling-into-jupiter-part-4-16x9-v1.srt
+2026-11-29T17:26:10.662Z  part 4  video: done in 150.3 s
+2026-11-29T17:27:33.217Z  part 4  part 4 of 12, 16:9: 1 scenes, 16 shots
+2026-11-29T17:27:33.218Z  part 4  video: start
+2026-11-29T17:27:33.234Z  part 4  bundle: start
+2026-11-29T17:28:06.067Z  part 4  bundle: done in 32.8 s
+2026-11-29T17:30:24.773Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\out\falling-into-jupiter-part-4-16x9-v2.mp4: 39.67 s of video, 1920x1080, in 132.7 s (3.34 s per video second)
+2026-11-29T17:30:24.776Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\out\falling-into-jupiter-part-4-16x9-v2.srt
+2026-11-29T17:30:24.902Z  part 4  video: done in 171.7 s
+2026-11-29T17:31:29.918Z  part 4  part 4 of 12, 16:9: 1 scenes, 16 shots
+2026-11-29T17:31:29.919Z  part 4  time: start
+2026-11-29T17:31:29.923Z  part 4    16 shots over 39.6 s: shortest 1.3 s, longest 3.7 s
+2026-11-29T17:31:29.923Z  part 4    note: shot "s055" is only 1.3 s long
+2026-11-29T17:31:29.923Z  part 4  time: done in 0.0 s
+2026-11-29T17:31:33.290Z  part 4  part 4 of 12, 16:9: 1 scenes, 16 shots
+2026-11-29T17:31:33.291Z  part 4  sound: start
+2026-11-29T17:31:45.491Z  part 4    F:\Video Studio\runs\2026-11-27-falling-into-jupiter\part-4\audio\mix.wav: 39.64 s, -14.03 LUFS, true peak -1.28 dB, 4 music moods, 36 effects, music -29.9 dB under the voice
+2026-11-29T17:31:45.492Z  part 4  sound: done in 12.2 s
+2026-11-29T17:32:15.522Z  part 4  part 4 of 12, 16:9: 1 scenes, 16 shots
+2026-11-29T17:32:15.523Z  part 4  resound: start
+2026-11-29T17:32:16.832Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\out\falling-into-jupiter-part-4-16x9-v3.mp4: the pictures of falling-into-jupiter-part-4-16x9-v2.mp4 with the sound as it stands
+2026-11-29T17:32:16.833Z  part 4  resound: done in 1.3 s
+2026-11-29T20:16:49.609Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T20:16:49.625Z  part 3  time: start
+2026-11-29T20:16:49.668Z  part 3    17 shots over 44.2 s: shortest 1.0 s, longest 5.0 s
+2026-11-29T20:16:49.725Z  part 3    note: shot "s039" is only 1.0 s long
+2026-11-29T20:16:49.760Z  part 3    note: shot "s044" is only 1.1 s long
+2026-11-29T20:16:49.761Z  part 3    note: shot "s049" is 5.0 s long, a little over the 4 s a shot should take
+2026-11-29T20:16:49.761Z  part 3  time: done in 0.1 s
+2026-11-29T20:16:53.313Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T20:16:53.314Z  part 3  stills: start
+2026-11-29T20:16:53.784Z  part 3  bundle: start
+2026-11-29T20:17:19.714Z  part 3  bundle: done in 25.9 s
+2026-11-29T20:18:31.105Z  part 3    17 stills in runs\2026-11-27-falling-into-jupiter\part-3\stills\16x9
+2026-11-29T20:18:31.417Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-29T20:18:32.975Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-29T20:18:33.662Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\stills\sheet-16x9-2.png (5 shots, 2 rows)
+2026-11-29T20:18:33.662Z  part 3  stills: done in 100.3 s
+2026-11-29T20:20:12.685Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T20:20:12.685Z  part 3  video: start
+2026-11-29T20:20:12.706Z  part 3  bundle: start
+2026-11-29T20:20:23.831Z  part 3  bundle: done in 11.1 s
+2026-11-29T20:26:00.386Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\out\falling-into-jupiter-part-3-16x9-v4.mp4: 44.23 s of video, 1920x1080, in 330.4 s (7.47 s per video second)
+2026-11-29T20:26:00.508Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\out\falling-into-jupiter-part-3-16x9-v4.srt
+2026-11-29T20:26:00.870Z  part 3  video: done in 348.2 s
+2026-11-29T20:26:42.458Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T20:26:42.459Z  part 3  stills: start
+2026-11-29T20:26:42.479Z  part 3  bundle: start
+2026-11-29T20:27:21.726Z  part 3  bundle: done in 39.2 s
+2026-11-29T20:28:34.293Z  part 3    17 stills in runs\2026-11-27-falling-into-jupiter\part-3\stills\16x9
+2026-11-29T20:28:34.517Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-29T20:28:35.851Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-29T20:28:36.451Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\stills\sheet-16x9-2.png (5 shots, 2 rows)
+2026-11-29T20:28:36.451Z  part 3  stills: done in 114.0 s
+2026-11-29T20:28:58.534Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T20:28:58.534Z  part 3  video: start
+2026-11-29T20:28:58.554Z  part 3  bundle: start
+2026-11-29T20:29:10.252Z  part 3  bundle: done in 11.7 s
+2026-11-29T20:34:50.394Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\out\falling-into-jupiter-part-3-16x9-v5.mp4: 44.23 s of video, 1920x1080, in 331.2 s (7.49 s per video second)
+2026-11-29T20:34:50.399Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\out\falling-into-jupiter-part-3-16x9-v5.srt
+2026-11-29T20:34:50.868Z  part 3  video: done in 352.3 s
+2026-11-29T20:36:24.416Z  part 4  part 4 of 12, 16:9: 1 scenes, 16 shots
+2026-11-29T20:36:24.417Z  part 4  time: start
+2026-11-29T20:36:24.465Z  part 4    16 shots over 39.6 s: shortest 1.3 s, longest 3.7 s
+2026-11-29T20:36:24.465Z  part 4    note: shot "s055" is only 1.3 s long
+2026-11-29T20:36:24.466Z  part 4  time: done in 0.0 s
+2026-11-29T20:36:28.118Z  part 4  part 4 of 12, 16:9: 1 scenes, 16 shots
+2026-11-29T20:36:28.119Z  part 4  stills: start
+2026-11-29T20:36:28.456Z  part 4  bundle: start
+2026-11-29T20:36:55.454Z  part 4  bundle: done in 27.0 s
+2026-11-29T20:37:30.737Z  part 4    16 stills in runs\2026-11-27-falling-into-jupiter\part-4\stills\16x9
+2026-11-29T20:37:30.957Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-29T20:37:32.229Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-29T20:37:32.750Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\stills\sheet-16x9-2.png (4 shots, 2 rows)
+2026-11-29T20:37:32.750Z  part 4  stills: done in 64.6 s
+2026-11-29T20:38:45.596Z  part 4  part 4 of 12, 16:9: 1 scenes, 16 shots
+2026-11-29T20:38:45.597Z  part 4  stills: start
+2026-11-29T20:38:45.618Z  part 4  bundle: start
+2026-11-29T20:38:58.762Z  part 4  bundle: done in 13.1 s
+2026-11-29T20:39:38.433Z  part 4    16 stills in runs\2026-11-27-falling-into-jupiter\part-4\stills\16x9
+2026-11-29T20:39:38.652Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-29T20:39:39.897Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-29T20:39:40.478Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\stills\sheet-16x9-2.png (4 shots, 2 rows)
+2026-11-29T20:39:40.478Z  part 4  stills: done in 54.9 s
+2026-11-29T20:40:00.951Z  part 4  part 4 of 12, 16:9: 1 scenes, 16 shots
+2026-11-29T20:40:00.952Z  part 4  video: start
+2026-11-29T20:40:00.972Z  part 4  bundle: start
+2026-11-29T20:40:07.091Z  part 4  bundle: done in 6.1 s
+2026-11-29T20:46:41.815Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\out\falling-into-jupiter-part-4-16x9-v4.mp4: 39.67 s of video, 1920x1080, in 388.3 s (9.79 s per video second)
+2026-11-29T20:46:41.821Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\out\falling-into-jupiter-part-4-16x9-v4.srt
+2026-11-29T20:46:41.944Z  part 4  video: done in 401.0 s
+2026-11-29T21:31:51.162Z  part 4  part 4 of 12, 16:9: 1 scenes, 16 shots
+2026-11-29T21:31:51.163Z  part 4  stills: start
+2026-11-29T21:31:51.184Z  part 4  bundle: start
+2026-11-29T21:32:19.488Z  part 4  bundle: done in 28.3 s
+2026-11-29T21:33:06.151Z  part 4    16 stills in runs\2026-11-27-falling-into-jupiter\part-4\stills\16x9
+2026-11-29T21:33:06.419Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-29T21:33:07.905Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-29T21:33:08.460Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\stills\sheet-16x9-2.png (4 shots, 2 rows)
+2026-11-29T21:33:08.460Z  part 4  stills: done in 77.3 s
+2026-11-29T21:33:20.427Z  part 4  part 4 of 12, 16:9: 1 scenes, 16 shots
+2026-11-29T21:33:20.428Z  part 4  video: start
+2026-11-29T21:33:20.448Z  part 4  bundle: start
+2026-11-29T21:33:33.975Z  part 4  bundle: done in 13.5 s
+2026-11-29T21:57:50.908Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\out\falling-into-jupiter-part-4-16x9-v5.mp4: 39.67 s of video, 1920x1080, in 1452.1 s (36.61 s per video second)
+2026-11-29T21:57:50.975Z  part 4    runs\2026-11-27-falling-into-jupiter\part-4\out\falling-into-jupiter-part-4-16x9-v5.srt
+2026-11-29T21:57:51.661Z  part 4  video: done in 1471.2 s
+2026-11-29T21:58:07.022Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T21:58:07.023Z  part 3  video: start
+2026-11-29T21:58:07.406Z  part 3  bundle: start
+2026-11-29T21:58:37.785Z  part 3  bundle: done in 30.4 s
+2026-11-29T22:04:46.208Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\out\falling-into-jupiter-part-3-16x9-v6.mp4: 44.23 s of video, 1920x1080, in 363.8 s (8.22 s per video second)
+2026-11-29T22:04:46.324Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\out\falling-into-jupiter-part-3-16x9-v6.srt
+2026-11-29T22:04:46.965Z  part 3  video: done in 399.9 s
+2026-11-29T22:06:34.095Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T22:06:34.095Z  part 3  video: start
+2026-11-29T22:06:34.116Z  part 3  bundle: start
+2026-11-29T22:07:27.960Z  part 3  bundle: done in 53.8 s
+2026-11-29T22:18:47.873Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\out\falling-into-jupiter-part-3-16x9-v7.mp4: 44.23 s of video, 1920x1080, in 673.9 s (15.24 s per video second)
+2026-11-29T22:18:48.049Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\out\falling-into-jupiter-part-3-16x9-v7.srt
+2026-11-29T22:18:48.530Z  part 3  video: done in 734.4 s
+2026-11-29T22:21:08.229Z  part 3  part 3 of 12, 16:9: 1 scenes, 17 shots
+2026-11-29T22:21:08.231Z  part 3  video: start
+2026-11-29T22:21:08.287Z  part 3  bundle: start
+2026-11-29T22:22:01.044Z  part 3  bundle: done in 52.8 s
+2026-11-29T22:33:05.372Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\out\falling-into-jupiter-part-3-16x9-v8.mp4: 44.23 s of video, 1920x1080, in 660.4 s (14.93 s per video second)
+2026-11-29T22:33:05.496Z  part 3    runs\2026-11-27-falling-into-jupiter\part-3\out\falling-into-jupiter-part-3-16x9-v8.srt
+2026-11-29T22:33:06.076Z  part 3  video: done in 717.8 s
+2026-11-30T10:49:40.269Z  part 5  part 5 of 12, 16:9: 1 scenes, 21 shots
+2026-11-30T10:49:40.274Z  part 5  voice: start
+2026-11-30T11:05:26.023Z  part 5    voice.wav: 48.96 s, 127 words, timings from heard, -17.16 LUFS
+2026-11-30T11:05:26.031Z  part 5  voice: done in 945.8 s
+2026-11-30T11:07:44.104Z  part 5  part 5 of 12, 16:9: 1 scenes, 21 shots
+2026-11-30T11:07:44.105Z  part 5  time: start
+2026-11-30T11:07:44.121Z  part 5    21 shots over 49.0 s: shortest 0.9 s, longest 4.5 s
+2026-11-30T11:07:44.122Z  part 5    note: shot "s067" is only 0.9 s long
+2026-11-30T11:07:44.122Z  part 5    note: shot "s071" is only 1.4 s long
+2026-11-30T11:07:44.122Z  part 5    note: shot "s075" is only 1.3 s long
+2026-11-30T11:07:44.122Z  part 5    note: shot "s081" is 4.5 s long, a little over the 4 s a shot should take
+2026-11-30T11:07:44.133Z  part 5  time: done in 0.0 s
+2026-11-30T11:07:52.883Z  part 5  part 5 of 12, 16:9: 1 scenes, 21 shots
+2026-11-30T11:07:52.884Z  part 5  stills: start
+2026-11-30T11:07:52.886Z  part 5  bundle: start
+2026-11-30T11:08:55.188Z  part 5  bundle: done in 62.3 s
+2026-11-30T11:10:10.816Z  part 5    21 stills in runs\2026-11-27-falling-into-jupiter\part-5\stills\16x9
+2026-11-30T11:10:11.193Z  part 5    runs\2026-11-27-falling-into-jupiter\part-5\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-30T11:10:12.561Z  part 5    runs\2026-11-27-falling-into-jupiter\part-5\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-30T11:10:13.685Z  part 5    runs\2026-11-27-falling-into-jupiter\part-5\stills\sheet-16x9-2.png (9 shots, 3 rows)
+2026-11-30T11:10:13.685Z  part 5  stills: done in 140.8 s
+2026-11-30T11:11:03.720Z  part 5  part 5 of 12, 16:9: 1 scenes, 21 shots
+2026-11-30T11:11:03.722Z  part 5  sound: start
+2026-11-30T11:11:37.239Z  part 5    F:\Video Studio\runs\2026-11-27-falling-into-jupiter\part-5\audio\mix.wav: 48.96 s, -14.04 LUFS, true peak -1.27 dB, 4 music moods, 38 effects, music -29.5 dB under the voice
+2026-11-30T11:11:37.239Z  part 5  sound: done in 33.5 s
+2026-11-30T11:12:04.251Z  part 5  part 5 of 12, 16:9: 1 scenes, 21 shots
+2026-11-30T11:12:04.252Z  part 5  video: start
+2026-11-30T11:12:04.272Z  part 5  bundle: start
+2026-11-30T11:12:26.905Z  part 5  bundle: done in 22.6 s
+2026-11-30T11:27:17.685Z  part 5    runs\2026-11-27-falling-into-jupiter\part-5\out\falling-into-jupiter-part-5-16x9-v1.mp4: 48.97 s of video, 1920x1080, in 885.5 s (18.08 s per video second)
+2026-11-30T11:27:17.690Z  part 5    runs\2026-11-27-falling-into-jupiter\part-5\out\falling-into-jupiter-part-5-16x9-v1.srt
+2026-11-30T11:27:18.207Z  part 5  video: done in 914.0 s
+2026-11-30T11:29:04.571Z  part 5  part 5 of 12, 16:9: 1 scenes, 21 shots
+2026-11-30T11:29:04.572Z  part 5  video: start
+2026-11-30T11:29:04.593Z  part 5  bundle: start
+2026-11-30T11:29:40.050Z  part 5  bundle: done in 35.5 s
+2026-11-30T11:45:36.128Z  part 5    runs\2026-11-27-falling-into-jupiter\part-5\out\falling-into-jupiter-part-5-16x9-v2.mp4: 48.97 s of video, 1920x1080, in 950.9 s (19.42 s per video second)
+2026-11-30T11:45:36.132Z  part 5    runs\2026-11-27-falling-into-jupiter\part-5\out\falling-into-jupiter-part-5-16x9-v2.srt
+2026-11-30T11:45:36.648Z  part 5  video: done in 992.1 s
+2026-11-30T12:01:30.714Z  part 5  part 5 of 12, 16:9: 1 scenes, 21 shots
+2026-11-30T12:01:30.715Z  part 5  stills: start
+2026-11-30T12:01:30.738Z  part 5  bundle: start
+2026-11-30T12:02:07.729Z  part 5  bundle: done in 37.0 s
+2026-11-30T12:03:00.433Z  part 5    21 stills in runs\2026-11-27-falling-into-jupiter\part-5\stills\16x9
+2026-11-30T12:03:00.702Z  part 5    runs\2026-11-27-falling-into-jupiter\part-5\stills\colours-16x9.png (the first shot of each of 1 scenes)
+2026-11-30T12:03:02.159Z  part 5    runs\2026-11-27-falling-into-jupiter\part-5\stills\sheet-16x9-1.png (12 shots, 4 rows)
+2026-11-30T12:03:03.337Z  part 5    runs\2026-11-27-falling-into-jupiter\part-5\stills\sheet-16x9-2.png (9 shots, 3 rows)
+2026-11-30T12:03:03.337Z  part 5  stills: done in 92.6 s
+2026-11-30T12:04:02.495Z  part 5  part 5 of 12, 16:9: 1 scenes, 21 shots
+2026-11-30T12:04:02.496Z  part 5  video: start
+2026-11-30T12:04:02.528Z  part 5  bundle: start
+2026-11-30T12:04:28.103Z  part 5  bundle: done in 25.6 s
+2026-11-30T12:21:22.858Z  part 5    runs\2026-11-27-falling-into-jupiter\part-5\out\falling-into-jupiter-part-5-16x9-v3.mp4: 48.97 s of video, 1920x1080, in 1010.8 s (20.64 s per video second)
+2026-11-30T12:21:22.920Z  part 5    runs\2026-11-27-falling-into-jupiter\part-5\out\falling-into-jupiter-part-5-16x9-v3.srt
+2026-11-30T12:21:23.435Z  part 5  video: done in 1040.9 s

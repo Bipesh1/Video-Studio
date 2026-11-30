@@ -1,0 +1,692 @@
+{
+  "version": 1,
+  "title": "The Cancer That Outlived Its Dog",
+  "request": "Biku's Rule Zero script (2026-11-10, 'make a short for this script now'), checked against the guide v3.4 and rewritten in four lines where it scored below 9 (script-check.md); he said 'yes' to v2. Rule Zero's second Short.",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "style": "ink-stick",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "seed": 76125,
+  "finish": {
+    "acting": "gentle",
+    "onTwos": false,
+    "shadows": true,
+    "grain": 0.25,
+    "vignette": 0.2,
+    "boil": 0.1
+  },
+  "sources": [
+    "Murchison and others, 'Transmissible dog cancer genome reveals the origin and history of an ancient cell lineage', Science, 2014: the dog cancer began in one dog, about 11,000 years ago (other studies: 4,000 to 8,500).",
+    "Pearse and Swift, 'Allograft theory: transmission of devil facial-tumour disease', Nature, 2006: the devil cancer passes from devil to devil as living cells, by biting.",
+    "Siddle and others, PNAS, 2013: devil tumour cells switch off the surface markers (MHC) the immune system checks.",
+    "Cunningham and others, Ecology Letters, 2021 (University of Tasmania, https://www.utas.edu.au/about/news-and-stories/articles/2021/1116-study-quantifies-devils-decline-due-to-facial-tumour-disease): first seen in 1996; about 53,000 devils then, about 17,000 now.",
+    "Metzger and others, 'Widespread transmission of independent cancer lineages within multiple bivalve species', Nature, 2016 (https://www.nature.com/articles/nature18599): transmissible cancers in mussels, cockles and golden carpet shell clams.",
+    "Epstein and others, 'Rapid evolutionary response to a transmissible cancer in Tasmanian devils', Nature Communications, 2016: changes in immune genes within four to six generations."
+  ],
+  "appliedLessons": [],
+  "cast": [
+    {
+      "id": "saint",
+      "name": "The Saint",
+      "voice": "saint"
+    },
+    {
+      "id": "cheat",
+      "name": "The Cheat",
+      "voice": "cheat"
+    },
+    {
+      "id": "copycat",
+      "name": "The Copycat",
+      "voice": "copycat"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "chapter": 1,
+      "beat": "the-strange-moment",
+      "mood": "curious",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l01",
+          "speaker": "narrator",
+          "text": "This dog's *cancer* began in another dog, thousands of years ago."
+        },
+        {
+          "id": "l02",
+          "speaker": "narrator",
+          "text": "Normally, you can't *catch* cancer: it dies with the body it grew in."
+        },
+        {
+          "id": "l03",
+          "speaker": "narrator",
+          "text": "But this one *jumps* from dog to dog when they touch, as living cells."
+        },
+        {
+          "id": "l04",
+          "speaker": "narrator",
+          "text": "So why doesn't the new dog's body *kill* them?"
+        }
+      ],
+      "shots": [
+        {
+          "id": "s1a",
+          "line": "l01",
+          "words": "This dog's *cancer* began in another dog, thousands of years ago.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "overlay": {
+            "kind": "title",
+            "text": "The Cancer That Outlived Its Dog"
+          },
+          "transition": "cut"
+        },
+        {
+          "id": "s1b",
+          "line": "l02",
+          "words": "Normally, you can't *catch* cancer:",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1c",
+          "line": "l02",
+          "words": "it dies with the body it grew in.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1d",
+          "line": "l03",
+          "words": "But this one *jumps* from dog to dog",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1e",
+          "line": "l03",
+          "words": "when they touch, as living cells.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1f",
+          "line": "l04",
+          "words": "So why doesn't the new dog's body *kill* them?",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "chapter": 1,
+      "beat": "the-true-story",
+      "mood": "curious",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l05",
+          "speaker": "narrator",
+          "text": "Because these cancer cells *cheat*: they hide from the body's police."
+        },
+        {
+          "id": "l06",
+          "speaker": "narrator",
+          "text": "Tasmanian devils, island animals, pass their own cancer by *biting*."
+        },
+        {
+          "id": "l07",
+          "speaker": "narrator",
+          "text": "Since 1996, it has killed most wild *devils*."
+        }
+      ],
+      "shots": [
+        {
+          "id": "s2a",
+          "line": "l05",
+          "words": "Because these cancer cells *cheat*: they hide from the body's police.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s2b",
+          "line": "l06",
+          "words": "Tasmanian devils, island animals, pass their own cancer by *biting*.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s2c",
+          "line": "l07",
+          "words": "Since 1996, it has killed most wild *devils*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "chapter": 1,
+      "beat": "the-hidden-rule",
+      "mood": "curious",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l08",
+          "speaker": "narrator",
+          "text": "To see how the cancer hides, we go inside a devil's *wound*.",
+          "speed": 0.95
+        },
+        {
+          "id": "l09",
+          "speaker": "narrator",
+          "text": "Every cell wears a *name tag* saying which body it belongs to."
+        },
+        {
+          "id": "l10",
+          "speaker": "narrator",
+          "text": "The body's police, immune cells, kill any cell with a *stranger's* tag."
+        },
+        {
+          "id": "l11",
+          "speaker": "saint",
+          "text": "Tag, *please*."
+        },
+        {
+          "id": "l12",
+          "speaker": "narrator",
+          "text": "But these cancer cells stop *making* their tags."
+        },
+        {
+          "id": "l13",
+          "speaker": "cheat",
+          "text": "What *tag*?"
+        }
+      ],
+      "shots": [
+        {
+          "id": "s3a",
+          "line": "l08",
+          "words": "To see how the cancer hides,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3b",
+          "line": "l08",
+          "words": "we go inside a devil's *wound*.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3c",
+          "line": "l09",
+          "words": "Every cell wears a *name tag* saying which body it belongs to.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3d",
+          "line": "l10",
+          "words": "The body's police, immune cells,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3e",
+          "line": "l10",
+          "words": "kill any cell with a *stranger's* tag.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3f",
+          "line": "l11",
+          "words": "Tag, *please*.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [
+            {
+              "character": "saint",
+              "pose": "stand",
+              "expression": "todo",
+              "facing": "right",
+              "headTurn": "three-quarter",
+              "lookAt": "ahead",
+              "back": false,
+              "then": []
+            }
+          ],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3g",
+          "line": "l12",
+          "words": "But these cancer cells stop *making* their tags.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3h",
+          "line": "l13",
+          "words": "What *tag*?",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [
+            {
+              "character": "cheat",
+              "pose": "stand",
+              "expression": "todo",
+              "facing": "right",
+              "headTurn": "three-quarter",
+              "lookAt": "ahead",
+              "back": false,
+              "then": []
+            }
+          ],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "chapter": 2,
+      "beat": "the-hidden-rule",
+      "mood": "curious",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l14",
+          "speaker": "narrator",
+          "text": "So the police pass them by, and the next *bite* carries them on."
+        }
+      ],
+      "shots": [
+        {
+          "id": "s4a",
+          "line": "l14",
+          "words": "So the police pass them by,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s4b",
+          "line": "l14",
+          "words": "and the next *bite* carries them on.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "chapter": 2,
+      "beat": "the-twist",
+      "mood": "tense",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l15",
+          "speaker": "narrator",
+          "text": "But in 2016, scientists found cancers jumping between *shellfish* too."
+        },
+        {
+          "id": "l16",
+          "speaker": "narrator",
+          "text": "Yet the devils are fighting *back*."
+        },
+        {
+          "id": "l17",
+          "speaker": "narrator",
+          "text": "Within a few generations, survivors began evolving police that look *harder*."
+        },
+        {
+          "id": "l18",
+          "speaker": "copycat",
+          "text": "You hid. We look *harder*."
+        }
+      ],
+      "shots": [
+        {
+          "id": "s5a",
+          "line": "l15",
+          "words": "But in 2016, scientists found cancers jumping between *shellfish* too.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s5b",
+          "line": "l16",
+          "words": "Yet the devils are fighting *back*.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s5c",
+          "line": "l17",
+          "words": "Within a few generations, survivors began evolving police that look *harder*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s5d",
+          "line": "l18",
+          "words": "You hid. We look *harder*.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [
+            {
+              "character": "copycat",
+              "pose": "stand",
+              "expression": "todo",
+              "facing": "right",
+              "headTurn": "three-quarter",
+              "lookAt": "ahead",
+              "back": false,
+              "then": []
+            }
+          ],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "chapter": 2,
+      "beat": "the-rule",
+      "mood": "hope",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l19",
+          "speaker": "narrator",
+          "text": "Rule two: every body must keep catching its cheating cells, because they keep finding new ways to *hide*.",
+          "speed": 0.92,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "l20",
+          "speaker": "narrator",
+          "text": "Long ago, in one dog, the police missed one *cell*."
+        },
+        {
+          "id": "l21",
+          "speaker": "narrator",
+          "text": "Inside you, they catch cells like it every day, and you never *notice*.",
+          "speed": 0.9,
+          "pauseAfterMs": 900
+        }
+      ],
+      "shots": [
+        {
+          "id": "s6a",
+          "line": "l19",
+          "words": "Rule two: every body must keep catching its cheating cells,",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6b",
+          "line": "l19",
+          "words": "because they keep finding new ways to *hide*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6c",
+          "line": "l20",
+          "words": "Long ago, in one dog, the police missed one *cell*.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6d",
+          "line": "l21",
+          "words": "Inside you, they catch cells like it every day,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s6e",
+          "line": "l21",
+          "words": "and you never *notice*.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    }
+  ]
+}

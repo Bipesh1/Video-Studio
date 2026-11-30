@@ -1,7 +1,7 @@
 {
   "id": "cheat",
   "name": "The Cheat",
-  "description": "The Cheat of the game theory cast: he always takes the selfish option. A white-headed figure in a navy suit and a red striped tie, with a sly half grin. He leans in, rubs his hands, winks, smirks when he wins and shrugs when he is caught. He began as the Stranger in Split or Steal. Clothes picked by Biku from three looks on 2026-10-14 (look 3).",
+  "description": "The Cheat of the game theory cast: he always takes the selfish option. A man with neat short black hair and a thin moustache in a navy suit and a red striped tie, with a sly half grin. He leans in, rubs his hands, winks, smirks when he wins and shrugs when he is caught. He began as the Stranger in Split or Steal. Clothes picked by Biku from three looks on 2026-10-14 (look 3). Redrawn on 2026-11-08 at Biku's pick (look 2 of the redraw test, runs/2026-11-07-dilemma-cast-look/: \"2 looks good\"): skin, hair and age, drawn in the toned look, the same clothes and colours. Drawn finer from 2026-11-08 (version 6, Biku's pick of level 2 in runs/2026-11-08-cast-finish/): soft light and shade, texture in the hair, colour in the cheeks, creases at elbows and knees, set for the channel by figures.finish in styles/dilemma/tokens.json; the look itself (skin, hair, clothes, colours) is unchanged.",
   "tags": [
     "game theory",
     "cast",
@@ -16,6 +16,12 @@
   ],
   "age": "adult",
   "size": 1,
+  "identity": {
+    "skinTone": 3,
+    "hair": "short-crop",
+    "hairColor": "black",
+    "facialHair": "moustache"
+  },
   "outfit": {
     "clothes": {
       "top": {
@@ -62,6 +68,6 @@
   ],
   "poses": ["stand", "sit", "point", "cross-arms", "hands-up", "sit-reach", "walk"],
   "signature": ["rub-hands", "shrug", "sit-reach"],
-  "version": 4,
+  "version": 6,
   "added": "2026-10-11"
 }

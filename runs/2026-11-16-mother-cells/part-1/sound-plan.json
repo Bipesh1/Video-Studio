@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "score": {
+    "seed": 73330,
+    "shift": 2,
+    "tempo": 0.987,
+    "palette": "body",
+    "profile": "short",
+    "style": "atmos"
+  },
+  "music": [
+    {
+      "mood": "curious",
+      "startMs": 0
+    },
+    {
+      "mood": "reflective",
+      "startMs": 17882
+    }
+  ],
+  "sfx": [
+    {
+      "name": "home",
+      "atMs": 0,
+      "durationMs": 5797,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 0
+    },
+    {
+      "name": "bloom",
+      "atMs": 60,
+      "gainDb": -9,
+      "pan": 0,
+      "seed": 1
+    },
+    {
+      "name": "swish",
+      "atMs": 60,
+      "gainDb": -10,
+      "pan": 0,
+      "seed": 18
+    },
+    {
+      "name": "glint",
+      "atMs": 773,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 19
+    },
+    {
+      "name": "glint",
+      "atMs": 3540,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 20
+    },
+    {
+      "name": "glint",
+      "atMs": 4399,
+      "gainDb": -10,
+      "pan": 0,
+      "seed": 2
+    },
+    {
+      "name": "underwater",
+      "atMs": 5797,
+      "durationMs": 4731,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 3
+    },
+    {
+      "name": "swish",
+      "atMs": 5857,
+      "gainDb": -9,
+      "pan": 0,
+      "seed": 4
+    },
+    {
+      "name": "bubbles",
+      "atMs": 7907,
+      "gainDb": -12,
+      "pan": 0,
+      "seed": 5
+    },
+    {
+      "name": "swish",
+      "atMs": 7907,
+      "gainDb": -10,
+      "pan": 0,
+      "seed": 21
+    },
+    {
+      "name": "home",
+      "atMs": 10528,
+      "durationMs": 4621,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 6
+    },
+    {
+      "name": "rise",
+      "atMs": 11548,
+      "gainDb": -11,
+      "pan": 0,
+      "seed": 7
+    },
+    {
+      "name": "glint",
+      "atMs": 12058,
+      "gainDb": -10,
+      "pan": 0,
+      "seed": 8
+    },
+    {
+      "name": "glint",
+      "atMs": 12473,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 22
+    },
+    {
+      "name": "underwater",
+      "atMs": 15149,
+      "durationMs": 2733,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 9
+    },
+    {
+      "name": "glint",
+      "atMs": 17432,
+      "gainDb": -10,
+      "pan": 0,
+      "seed": 10
+    },
+    {
+      "name": "dream",
+      "atMs": 17882,
+      "durationMs": 4750,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 11
+    },
+    {
+      "name": "swish",
+      "atMs": 17942,
+      "gainDb": -9,
+      "pan": 0,
+      "seed": 12
+    },
+    {
+      "name": "swish",
+      "atMs": 19272,
+      "gainDb": -10,
+      "pan": 0,
+      "seed": 23
+    },
+    {
+      "name": "glint",
+      "atMs": 19973,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 24
+    },
+    {
+      "name": "bloom",
+      "atMs": 22182,
+      "gainDb": -10,
+      "pan": 0,
+      "seed": 13
+    },
+    {
+      "name": "underwater",
+      "atMs": 22632,
+      "durationMs": 14395,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 14
+    },
+    {
+      "name": "bubbles",
+      "atMs": 22692,
+      "gainDb": -12,
+      "pan": 0,
+      "seed": 15
+    },
+    {
+      "name": "swish",
+      "atMs": 22692,
+      "gainDb": -10,
+      "pan": 0,
+      "seed": 25
+    },
+    {
+      "name": "glint",
+      "atMs": 25307,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 26
+    },
+    {
+      "name": "glint",
+      "atMs": 26507,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 27
+    },
+    {
+      "name": "glint",
+      "atMs": 27524,
+      "gainDb": -11,
+      "pan": 0,
+      "seed": 16
+    },
+    {
+      "name": "glint",
+      "atMs": 29207,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 28
+    },
+    {
+      "name": "bloom",
+      "atMs": 30652,
+      "gainDb": -9,
+      "pan": 0,
+      "seed": 17
+    },
+    {
+      "name": "glint",
+      "atMs": 31007,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 29
+    },
+    {
+      "name": "swish",
+      "atMs": 31684,
+      "gainDb": -10,
+      "pan": 0,
+      "seed": 30
+    },
+    {
+      "name": "swish",
+      "atMs": 33255,
+      "gainDb": -10,
+      "pan": 0,
+      "seed": 31
+    }
+  ],
+  "musicGainDb": 0,
+  "hush": []
+}

@@ -1,6 +1,38 @@
+import { CloudFullSheet, CloudOptionsSheet, MistOptionsSheet } from '../explainer/JupiterCloudLook';
+import { InsideOptionsSheet } from '../explainer/JupiterInsideLook';
+import { RocketShotSheet } from '../explainer/JupiterRocketShot';
 import { DilemmaArenaVideo, DilemmaWorldVideo } from './part-v';
 import { DrawingLookSheet, DrawingPeopleSheet } from './part-w';
 import { SmallsTest } from './part-x';
+import { AlaskaTest } from './part-y';
+import { HaitiThumb } from '../explainer/HaitiWorld';
+import { DilemmaCastLook } from './part-z';
+import { DilemmaMoveTest } from './part-z2';
+import { ChannelBrand } from './part-z4';
+import { SoilThumb } from '../explainer/SoilWorld';
+import { BiteThumb } from '../explainer/BiteWorld';
+import { MotherCover } from '../explainer/MotherCover';
+import { MoonCover } from '../explainer/MoonCover';
+import { DrawLook } from '../explainer/DrawLook';
+import { FaceLook } from '../explainer/FaceLook';
+import { RuleZeroLook } from '../explainer/RuleZeroLook';
+import { RZSheet } from '../explainer/RZSheets';
+import { RZDiveDemo } from '../explainer/RZDiveDemo';
+import { PlagueOpenTest } from '../explainer/PlagueOpenTest';
+import { PlagueKeyFrames } from '../explainer/PlagueKeyFrames';
+import { PoseTest } from '../explainer/PoseTest';
+import { PlagueCover } from '../explainer/PlagueCover';
+import { JupiterKeyFrames } from '../explainer/JupiterKeyFrames';
+import { JupiterLook, JupiterLookSample } from '../explainer/JupiterLook';
+import { JupiterShipOptions } from '../explainer/JupiterShipOptions';
+import { Jupiter3DTest } from '../explainer/Jupiter3D';
+import { MetalOptionsSheet } from '../explainer/JupiterMetal';
+import { RZMotherDemo } from '../explainer/RZMotherDemo';
+import { MoonLook } from '../explainer/MoonLook';
+import { StoryDemo } from '../explainer/StoryDemo';
+import { EmotionDemo } from '../explainer/EmotionDemo';
+import { BiteCover } from '../explainer/BiteCover';
+import { CellsTest } from './part-z3';
 import { MemoryThumb } from '../explainer/MemoryWorld';
 import { FinePrintLooksBSheet, FinePrintLooksSheet } from './part-o';
 import { MotionLooksSheet } from './part-p';
@@ -46,6 +78,7 @@ import { StoryVideo, TitlesSheet } from './part-l';
 import { TableLooksBSheet, TableLooksSheet } from './part-m';
 import { TableFacesSheet, TableRowsSheet, TableShotsSheet, TrainerLooksSheet } from './part-n';
 import type { SandboxBg, SheetName } from './sheets';
+import { WIDE_SHEETS } from './sheets';
 
 export type SandboxProps = { sheet: SheetName; bg: SandboxBg };
 
@@ -492,6 +525,24 @@ export const Sandbox = ({ sheet, bg }: SandboxProps) => {
     'sunset-look-1': <SunsetLookVideo polish={1} />,
     'sunset-look-2': <SunsetLookVideo polish={2} />,
     'sunset-look-3': <SunsetLookVideo polish={3} />,
+    'story-demo': <StoryDemo />,
+    'emotion-demo': <EmotionDemo />,
+    'rz-dive': <RZDiveDemo />,
+    'plague-open-test': <PlagueOpenTest />,
+    'plague-keyframes': <PlagueKeyFrames />,
+    'pose-test': <PoseTest />,
+    'jupiter-keyframes': <JupiterKeyFrames />,
+    'jupiter-look': <JupiterLook />,
+    'jupiter-look-sample': <JupiterLookSample />,
+    'jupiter-ship-options': <JupiterShipOptions />,
+    'jupiter-3d-test': null,
+    'jupiter-metal-options': <MetalOptionsSheet />,
+    'jupiter-cloud-options': <CloudOptionsSheet />,
+    'jupiter-cloud-full': <CloudFullSheet />,
+    'jupiter-inside-options': <InsideOptionsSheet />,
+    'jupiter-mist-options': <MistOptionsSheet />,
+    'jupiter-rocket-shot': <RocketShotSheet />,
+    'rz-mother-demo': <RZMotherDemo />,
     'catch-look-a': <CatchLookVideo look="a" />,
     'catch-look-b': <CatchLookVideo look="b" />,
     'catch-look-c': <CatchLookVideo look="c" />,
@@ -502,6 +553,31 @@ export const Sandbox = ({ sheet, bg }: SandboxProps) => {
     'dilemma-look-world': <DilemmaWorldVideo />,
     'dilemma-look-arena': <DilemmaArenaVideo />,
     'smalls-test': <SmallsTest />,
+    'alaska-test': <AlaskaTest />,
+    'dilemma-move-test': <DilemmaMoveTest />,
+    'dilemma-move-0-5': <DilemmaMoveTest atT={0.5} />,
+    'dilemma-move-0-5-was': <DilemmaMoveTest atT={0.5} finish={0} />,
+    'dilemma-move-2-5': <DilemmaMoveTest atT={2.5} />,
+    'dilemma-move-2-5-was': <DilemmaMoveTest atT={2.5} finish={0} />,
+    'dilemma-move-4-5': <DilemmaMoveTest atT={4.5} />,
+    'dilemma-move-4-5-was': <DilemmaMoveTest atT={4.5} finish={0} />,
+    'dilemma-move-6-5': <DilemmaMoveTest atT={6.5} />,
+    'dilemma-move-6-5-was': <DilemmaMoveTest atT={6.5} finish={0} />,
+    'dilemma-move-8-5': <DilemmaMoveTest atT={8.5} />,
+    'dilemma-move-8-5-was': <DilemmaMoveTest atT={8.5} finish={0} />,
+    'dilemma-move-10-0': <DilemmaMoveTest atT={10.0} />,
+    'dilemma-move-10-0-was': <DilemmaMoveTest atT={10.0} finish={0} />,
+    'cells-test': <CellsTest />,
+    'cells-look-1a': <CellsTest look={1} atT={5.9} />,
+    'cells-look-1b': <CellsTest look={1} atT={11.6} />,
+    'cells-look-2a': <CellsTest look={2} atT={5.9} />,
+    'cells-look-2b': <CellsTest look={2} atT={11.6} />,
+    'cells-look-3a': <CellsTest look={3} atT={5.9} />,
+    'cells-look-3b': <CellsTest look={3} atT={11.6} />,
+    'cells-look-4a': <CellsTest look={4} atT={5.9} />,
+    'cells-look-4b': <CellsTest look={4} atT={11.6} />,
+    'cells-look-5a': <CellsTest look={5} atT={5.9} />,
+    'cells-look-5b': <CellsTest look={5} atT={11.6} />,
     'drawing-look-1': <DrawingLookSheet look={1} />,
     'drawing-look-2': <DrawingLookSheet look={2} />,
     'drawing-look-3': <DrawingLookSheet look={3} />,
@@ -510,10 +586,89 @@ export const Sandbox = ({ sheet, bg }: SandboxProps) => {
     'memory-thumb-1': <MemoryThumb option={1} />,
     'memory-thumb-2': <MemoryThumb option={2} />,
     'memory-thumb-3': <MemoryThumb option={3} />,
+    'haiti-thumb-1': <HaitiThumb option={1} />,
+    'haiti-thumb-2': <HaitiThumb option={2} />,
+    'haiti-thumb-3': <HaitiThumb option={3} />,
+    'dilemma-cast-1': <DilemmaCastLook option={1} />,
+    'dilemma-cast-2': <DilemmaCastLook option={2} />,
+    'dilemma-cast-2-hatch': <DilemmaCastLook option={2} hatch />,
+    'dilemma-finish-0': <DilemmaCastLook option={2} finish={0} />,
+    'dilemma-finish-1': <DilemmaCastLook option={2} finish={1} />,
+    'dilemma-finish-2': <DilemmaCastLook option={2} finish={2} />,
+    'dilemma-finish-3': <DilemmaCastLook option={2} finish={3} />,
+    'dilemma-cast-3': <DilemmaCastLook option={3} />,
+    'soil-thumb-1': <SoilThumb option={1} />,
+    'soil-thumb-2': <SoilThumb option={2} />,
+    'soil-thumb-3': <SoilThumb option={3} />,
+    'bite-thumb-1': <BiteThumb words={1} />,
+    'bite-thumb-2': <BiteThumb words={2} />,
+    'bite-cover-1': <BiteCover option={1} />,
+    'bite-cover-2': <BiteCover option={2} />,
+    'bite-cover-3': <BiteCover option={3} />,
+    'mother-cover-1': <MotherCover option={1} />,
+    'mother-cover-2': <MotherCover option={2} />,
+    'mother-cover-3': <MotherCover option={3} />,
+    'mother-cover-4': <MotherCover option={4} />,
+    'moon-cover-1': <MoonCover option={1} />,
+    'moon-cover-2': <MoonCover option={2} />,
+    'moon-cover-3': <MoonCover option={3} />,
+    'plague-cover-1': <PlagueCover option={1} />,
+    'plague-cover-2': <PlagueCover option={2} />,
+    'plague-cover-3': <PlagueCover option={3} />,
+    'draw-look-a-1': <DrawLook look="a" subject={1} />,
+    'draw-look-a-2': <DrawLook look="a" subject={2} />,
+    'draw-look-a-3': <DrawLook look="a" subject={3} />,
+    'draw-look-b-1': <DrawLook look="b" subject={1} />,
+    'draw-look-b-2': <DrawLook look="b" subject={2} />,
+    'draw-look-b-3': <DrawLook look="b" subject={3} />,
+    'draw-look-c-1': <DrawLook look="c" subject={1} />,
+    'draw-look-c-2': <DrawLook look="c" subject={2} />,
+    'draw-look-c-3': <DrawLook look="c" subject={3} />,
+    'draw-look-d-1': <DrawLook look="d" subject={1} />,
+    'draw-look-d-2': <DrawLook look="d" subject={2} />,
+    'draw-look-d-3': <DrawLook look="d" subject={3} />,
+    'draw-look-a-4': <DrawLook look="a" subject={4} />,
+    'face-look-1-1': <FaceLook style={1} shot={1} />,
+    'face-look-1-2': <FaceLook style={1} shot={2} />,
+    'face-look-1-3': <FaceLook style={1} shot={3} />,
+    'face-look-2-1': <FaceLook style={2} shot={1} />,
+    'face-look-2-2': <FaceLook style={2} shot={2} />,
+    'face-look-2-3': <FaceLook style={2} shot={3} />,
+    'face-look-3-1': <FaceLook style={3} shot={1} />,
+    'face-look-3-2': <FaceLook style={3} shot={2} />,
+    'face-look-3-3': <FaceLook style={3} shot={3} />,
+    'rz-look-dusk-1': <RuleZeroLook look="dusk" subject={1} />,
+    'rz-look-dusk-2': <RuleZeroLook look="dusk" subject={2} />,
+    'rz-look-dusk-3': <RuleZeroLook look="dusk" subject={3} />,
+    'rz-look-sea-1': <RuleZeroLook look="sea" subject={1} />,
+    'rz-look-sea-2': <RuleZeroLook look="sea" subject={2} />,
+    'rz-look-sea-3': <RuleZeroLook look="sea" subject={3} />,
+    'rz-look-sun-1': <RuleZeroLook look="sun" subject={1} />,
+    'rz-look-sun-2': <RuleZeroLook look="sun" subject={2} />,
+    'rz-look-sun-3': <RuleZeroLook look="sun" subject={3} />,
+    'rz-people-views': <RZSheet sheet="views" />,
+    'rz-people-poses': <RZSheet sheet="poses" />,
+    'rz-people-faces': <RZSheet sheet="faces" />,
+    'rz-people-turn': <RZSheet sheet="turn" />,
+    'rz-people-heads': <RZSheet sheet="heads" />,
+    'moon-look-1': <MoonLook frame={1} />,
+    'moon-look-2': <MoonLook frame={2} />,
+    'moon-look-3': <MoonLook frame={3} />,
+    'moon-look-4': <MoonLook frame={4} />,
+    'brand-unwritten-profile': <ChannelBrand name="unwritten" piece="profile" />,
+    'brand-unwritten-watermark': <ChannelBrand name="unwritten" piece="watermark" />,
+    'brand-unwritten-banner': <ChannelBrand name="unwritten" piece="banner" />,
+    'brand-rule-zero-profile': <ChannelBrand name="rule-zero" piece="profile" />,
+    'brand-rule-zero-watermark': <ChannelBrand name="rule-zero" piece="watermark" />,
+    'brand-rule-zero-banner': <ChannelBrand name="rule-zero" piece="banner" />,
   };
+  // a sheet with real 3D draws its own layers (a 3D canvas cannot sit inside the svg)
+  if (sheet === 'jupiter-3d-test') return <Jupiter3DTest />;
+  const wide = WIDE_SHEETS.has(sheet);
+  const [w, h] = wide ? [H, W] : [W, H];
   return (
     <AbsoluteFill style={{ backgroundColor: c.base }}>
-      <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
+      <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`}>
         {content[sheet]}
       </svg>
     </AbsoluteFill>

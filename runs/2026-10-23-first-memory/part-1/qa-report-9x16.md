@@ -2,7 +2,7 @@
 
 **Ready for you to watch.** Every check passed, with 17 things worth a second look.
 
-Video: `first-memory-part-1-9x16-v4.mp4` (37.3 s). Checked on 2026-10-24.
+Video: `first-memory-part-1-9x16-v9.mp4` (37.3 s). Checked on 2026-10-25.
 
 ## Worth a second look
 
@@ -33,8 +33,8 @@ Video: `first-memory-part-1-9x16-v4.mp4` (37.3 s). Checked on 2026-10-24.
 | The length is right | passed | 37.3 s; a part may be up to 60 s |
 | Picture and voice are in step | passed | 9 shots end to end with no gap, each line heard while its own pictures are on screen; picture and voice end together at 37.2 s |
 | There is no dead silence | passed | the sound never drops out; the longest pause between words is 1.3 s |
-| The sound is at the right level | passed | loudness -14.0 LUFS, the level video sites play at (the target is -14, give or take 0.5); highest peak -1.2 dB (the limit is -1) |
-| Nothing drowns the words | passed | 27 sound effects, the loudest of those over words 14 dB under the voice; the music sits 17.4 dB under the voice while someone speaks |
+| The sound is at the right level | passed | loudness -14.0 LUFS, the level video sites play at (the target is -14, give or take 0.5); highest peak -1.3 dB (the limit is -1) |
+| Nothing drowns the words | passed | 26 sound effects, the loudest of those over words 23 dB under the voice; the music sits 31.2 dB under the voice while someone speaks |
 | Captions fit the screen | passed | 20 captions of up to 2 lines; the widest takes 74% of the width; the briefest stays up 0.8 s |
 | Everyone is inside the picture | passed | where every head lands on screen, on all 1117 frames of the 9 shots |
 | The things a shot shows are inside the picture | passed | no shot of this part has a thing standing or hanging in it |
@@ -47,6 +47,7 @@ Video: `first-memory-part-1-9x16-v4.mp4` (37.3 s). Checked on 2026-10-24.
 | The picture is never empty | passed | 373 frames measured, 10 a second; the longest nearly empty stretch is 0.0 s (more than 0.5 s is a problem) |
 | The picture keeps moving | passed | 373 frames measured, 10 a second; the longest stretch with the picture nearly still is 1.8 s (more than 3 s is a problem) |
 | The plan's own checks still pass | passed, with a note | every name in the library, the staging rules, the format's beats, for all 17 shots of the video |
+| The pictures are the ones that were looked at | passed | Claude looked at "first-memory-part-1-9x16-v4.mp4"; every frame of this video was compared with it (the strongest difference is 0 of 255; over 16 would be a different picture) |
 
 ## What Claude looked at
 

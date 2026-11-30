@@ -1,0 +1,828 @@
+{
+  "version": 1,
+  "title": "What If the Moon Never Formed?",
+  "request": "Biku's Rule Zero script ('make the short on that given script', 2026-11-18), checked against the guide v4.4 (script-check.md). He chose the plain first line ('Take away the Moon, and the way Earth leans could start to change': option 1, after asking what 'tilt' and 'wander' meant), kept 'simulated' and 'Picture Earth with no tilt', and the check's added links (life runs on the seasons like a clock; why the slow change matters; the crops that grow your food).",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "style": "ink-stick",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "seed": 46886,
+  "finish": {
+    "acting": "gentle",
+    "onTwos": false,
+    "shadows": true,
+    "grain": 0.25,
+    "vignette": 0.2,
+    "boil": 0.1
+  },
+  "explainerLook": "world",
+  "score": {
+    "palette": "space",
+    "style": "atmos"
+  },
+  "sources": [
+    "Laskar, Joutel and Robutel, 'Stabilization of the Earth's obliquity by the Moon', Nature 361, 615, 1993: with the Moon the tilt varies about 1.3 degrees either side of 23.3; without it the chaotic zone runs from nearly 0 to about 85 degrees.",
+    "Lissauer and others, NASA Ames abstract 'Obliquity Variations of Extrasolar Terrestrial Planets', NTRS 20040068133, 2004: a moonless Earth's tilt 'appears to be confined to the range of approximately 12 - 38 degrees' over 100 million years (tentative, so said as 'might').",
+    "Lissauer, Barnes and Chambers, 'Obliquity variations of a moonless Earth', Icarus 217, 77, 2012: moonless Earths simulated for up to 4 billion years.",
+    "Space.com, 'Earth's Moon May Not Be Critical to Life': the time scale, hundreds of thousands of years.",
+    "Barnes and others, 'Exo-Milankovitch Cycles I', arXiv 1712.10060, 2017: with the Moon about 2.5 degrees over about 40,000 years; without it about 20 degrees over about 1 million years.",
+    "Li and Batygin, 2014: a moonless Earth's tilt changes chaotically but slowly.",
+    "Kreyche and others, arXiv 2003.13864, 2020: near 90 degrees the poles get extreme seasons and the equator the least sunlight; at 85 degrees the summer pole's day gets about three times the equator's best (geometry, without air or ice).",
+    "Armstrong and others, Astrobiology, 2014: large tilt swings need not end habitability (supports 'neither answer looks like a dead planet', no more).",
+    "Simplified: the Moon steadies the tilt by speeding up the axis's own wobble, said as holding it against the planets' tugs; birds time their flights by day length and also by temperature and food."
+  ],
+  "appliedLessons": [],
+  "cast": [
+    {
+      "id": "saint",
+      "name": "The Saint",
+      "voice": "saint"
+    },
+    {
+      "id": "copycat",
+      "name": "The Copycat",
+      "voice": "copycat"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s6",
+      "chapter": 1,
+      "beat": "the-rule",
+      "mood": "hope",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l21",
+          "speaker": "narrator",
+          "text": "But the tilt still matters to *you*, because life runs on the seasons like a clock."
+        },
+        {
+          "id": "l22",
+          "speaker": "narrator",
+          "text": "Right now, *somewhere*, a bird is leaving because the days are getting shorter."
+        },
+        {
+          "id": "l23",
+          "speaker": "narrator",
+          "text": "It leaves when it left last year, because the seasons are a *rhythm* it has learned."
+        },
+        {
+          "id": "l24",
+          "speaker": "copycat",
+          "text": "Works every *time*.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "id": "l25",
+          "speaker": "narrator",
+          "text": "Picture Earth with no *tilt*: every day the same length."
+        },
+        {
+          "id": "l26",
+          "speaker": "narrator",
+          "text": "How would that *bird* know when to go?",
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "l27",
+          "speaker": "narrator",
+          "text": "Life can only learn a *rhythm* that stays the same long enough.",
+          "speed": 0.9,
+          "say": "Life can only learn... a rhythm that stays the same long enough."
+        },
+        {
+          "id": "l28",
+          "speaker": "narrator",
+          "text": "That is why the slow change *matters*."
+        },
+        {
+          "id": "l29",
+          "speaker": "narrator",
+          "text": "Even on a wild Earth, the seasons would repeat for thousands of *generations*."
+        },
+        {
+          "id": "l30",
+          "speaker": "narrator",
+          "text": "It is true for that bird, for the crops that grow your food, and for all *life*."
+        },
+        {
+          "id": "l31",
+          "speaker": "narrator",
+          "text": "Take away the *Moon*, and the tilt may change a little or a lot, and nobody knows which.",
+          "speed": 0.88,
+          "pauseAfterMs": 1200
+        }
+      ],
+      "shots": [
+        {
+          "id": "s33",
+          "line": "l21",
+          "words": "But the tilt still matters to *you*,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -11
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "at": "clock-you",
+            "fly": "start",
+            "keep": [],
+            "show": []
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 0,
+          "endMs": 1990
+        },
+        {
+          "id": "s34",
+          "line": "l21",
+          "words": "because life runs on the seasons like a clock.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "start",
+              "gainDb": -10
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "from": "clock-you",
+            "at": "clock",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "clock",
+                "on": "life"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 1990,
+          "endMs": 4225
+        },
+        {
+          "id": "s35",
+          "line": "l22",
+          "words": "Right now, *somewhere*, a bird is leaving",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -11
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "at": "branch",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "leave",
+                "on": "leaving"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 4225,
+          "endMs": 5935
+        },
+        {
+          "id": "s36",
+          "line": "l22",
+          "words": "because the days are getting shorter.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "glint",
+              "at": "start",
+              "gainDb": -12
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "from": "branch",
+            "at": "forest",
+            "fly": "start",
+            "keep": [
+              "leave"
+            ],
+            "show": [
+              {
+                "item": "shorter",
+                "on": "days"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 5935,
+          "endMs": 7802
+        },
+        {
+          "id": "s37",
+          "line": "l23",
+          "words": "It leaves when it left last year,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -10
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "at": "flight",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "ghosts",
+                "on": "last"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 7802,
+          "endMs": 9392
+        },
+        {
+          "id": "s38",
+          "line": "l23",
+          "words": "because the seasons are a *rhythm* it has learned.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "from": "flight",
+            "at": "flight-wide",
+            "fly": "start",
+            "keep": [
+              "ghosts"
+            ],
+            "show": [
+              {
+                "item": "rhythm",
+                "on": "rhythm"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 9392,
+          "endMs": 11824
+        },
+        {
+          "id": "s39",
+          "line": "l24",
+          "words": "Works every *time*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -16
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "from": "flight-wide",
+            "at": "bird-close",
+            "fly": "start",
+            "keep": [
+              "ghosts",
+              "rhythm"
+            ],
+            "talks": "copycat",
+            "show": [
+              {
+                "item": "wink",
+                "on": "time"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 11824,
+          "endMs": 13514
+        },
+        {
+          "id": "s40",
+          "line": "l25",
+          "words": "Picture Earth with no *tilt*:",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -11
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "at": "earth",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "no-tilt",
+                "on": "no"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 13514,
+          "endMs": 15364
+        },
+        {
+          "id": "s41",
+          "line": "l25",
+          "words": "every day the same length.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "at": "forest",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "same",
+                "on": "every"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 15364,
+          "endMs": 16999
+        },
+        {
+          "id": "s42",
+          "line": "l26",
+          "words": "How would that *bird* know when to go?",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "from": "forest",
+            "at": "branch",
+            "fly": "start",
+            "keep": [
+              "same"
+            ],
+            "show": [
+              {
+                "item": "wonder",
+                "on": "How"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 16999,
+          "endMs": 19122
+        },
+        {
+          "id": "s43",
+          "line": "l27",
+          "words": "Life can only learn a",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "start",
+              "gainDb": -9
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "title": {
+              "lines": [
+                "RULE 4"
+              ],
+              "now": true
+            },
+            "at": "rhythm",
+            "fly": "start",
+            "keep": [],
+            "show": []
+          },
+          "ambience": "dream",
+          "transition": "cut",
+          "startMs": 19122,
+          "endMs": 20692
+        },
+        {
+          "id": "s44",
+          "line": "l27",
+          "words": "*rhythm* that stays the same long enough.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "title": {
+              "lines": [
+                "RULE 4"
+              ],
+              "now": true
+            },
+            "from": "rhythm",
+            "at": "rhythm-close",
+            "fly": "start",
+            "keep": [],
+            "show": []
+          },
+          "ambience": "dream",
+          "transition": "cut",
+          "startMs": 20692,
+          "endMs": 22748
+        },
+        {
+          "id": "s45",
+          "line": "l28",
+          "words": "That is why the slow change *matters*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": -12
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "from": "rhythm-close",
+            "at": "rhythm",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "slow",
+                "on": "slow"
+              }
+            ]
+          },
+          "ambience": "dream",
+          "transition": "cut",
+          "startMs": 22748,
+          "endMs": 24990
+        },
+        {
+          "id": "s46",
+          "line": "l29",
+          "words": "Even on a wild Earth, the",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -11
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "from": "rhythm",
+            "at": "rhythm-far",
+            "fly": "start",
+            "keep": [
+              "slow"
+            ],
+            "show": []
+          },
+          "ambience": "dream",
+          "transition": "cut",
+          "startMs": 24990,
+          "endMs": 26500
+        },
+        {
+          "id": "s47",
+          "line": "l29",
+          "words": "seasons would repeat for thousands of *generations*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "at": "rhythm-far",
+            "fly": "start",
+            "keep": [
+              "slow"
+            ],
+            "show": [
+              {
+                "item": "gens",
+                "on": "thousands"
+              }
+            ]
+          },
+          "ambience": "dream",
+          "transition": "cut",
+          "startMs": 26500,
+          "endMs": 29277
+        },
+        {
+          "id": "s48",
+          "line": "l30",
+          "words": "It is true for that",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -11
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "at": "crops-sky",
+            "fly": "start",
+            "keep": [],
+            "show": []
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 29277,
+          "endMs": 30287
+        },
+        {
+          "id": "s49",
+          "line": "l30",
+          "words": "bird, for the crops that grow your food, and for all *life*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": -12
+            },
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -11
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "from": "crops-sky",
+            "at": "crops",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "grain",
+                "on": "crops"
+              },
+              {
+                "item": "alive",
+                "on": "food",
+                "cam": "earth-wide"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 30287,
+          "endMs": 33594
+        },
+        {
+          "id": "s50",
+          "line": "l31",
+          "words": "Take away the *Moon*, and the tilt may",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": -10
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "at": "open",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "moon-fade",
+                "on": "Moon"
+              },
+              {
+                "item": "sway",
+                "on": "tilt"
+              }
+            ]
+          },
+          "ambience": "dream",
+          "transition": "cut",
+          "startMs": 33594,
+          "endMs": 35584
+        },
+        {
+          "id": "s51",
+          "line": "l31",
+          "words": "change a little or a lot, and nobody knows which.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "graphic": {
+            "kind": "journey",
+            "world": "moon",
+            "at": "open",
+            "fly": "start",
+            "keep": [
+              "moon-fade",
+              "sway"
+            ],
+            "show": [
+              {
+                "item": "little",
+                "on": "little"
+              },
+              {
+                "item": "lot",
+                "on": "lot"
+              },
+              {
+                "item": "which",
+                "on": "nobody",
+                "cam": "open-close"
+              }
+            ]
+          },
+          "ambience": "dream",
+          "transition": "cut",
+          "startMs": 35584,
+          "endMs": 40291
+        }
+      ]
+    }
+  ]
+}

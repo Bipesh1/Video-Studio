@@ -104,8 +104,15 @@ SHOTS = [
 # The reveal: the music stops just before the catch and comes back with a hit as it lands.
 DROPS = {'l13'}
 
+# The immersive sound (2026-10-25, Biku: the background sounds were "kids like ... random
+# rhythms, with no immersion"): soft chimes for the pops, a soft glide for the whooshes, and the
+# dreamy air of the mind under every scene that has no place sound of its own.
+SOFT = {'pop': 'glint', 'blip': 'glint', 'ding': 'glint', 'whoosh': 'swish'}
+
 by_line = {}
 for i, (lid, graphic, arrives, dive, sfx, ambience) in enumerate(SHOTS, start=1):
+    sfx = [(SOFT.get(n, n), w, db) for n, w, db in sfx]
+    ambience = ambience or 'dream'
     shot = {
         'id': f's{i:02d}', 'line': lid, 'words': LINE[lid]['text'],
         'camera': {'framing': 'wide', 'move': 'none', 'strength': 0.2},
@@ -131,7 +138,7 @@ sb['scenes'] = scenes
 sb['explainerLook'] = 'world'
 sb['cover'] = {'shot': 's02', 'at': 0.7}
 # The video's own music: a mystery, since the memory turns out not to be what it seems.
-sb['score'] = {'palette': 'mystery'}
+sb['score'] = {'palette': 'mystery', 'style': 'atmos'}
 # The gauge that carries the story: the three clues.
 sb['gauges'] = [{'label': 'THE CLUES', 'kind': 'steps', 'of': 3,
                  'keys': [{'shot': 's05', 'on': 'clue', 'value': 1},

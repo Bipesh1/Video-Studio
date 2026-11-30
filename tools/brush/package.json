@@ -1,0 +1,9 @@
+{
+  "name": "studio-brush",
+  "private": true,
+  "description": "The watercolour painter of the Dilemma channel's worlds (npm run paint). Kept apart from the studio's own packages: p5 brings its own zod, which must not mix with the studio's.",
+  "dependencies": {
+    "p5": "2.3.4",
+    "p5.brush": "2.2.3"
+  }
+}

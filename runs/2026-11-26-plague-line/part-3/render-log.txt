@@ -1,0 +1,14 @@
+
+> video-studio@0.1.0 make
+> tsx cli/src/make.ts --run=2026-11-26-plague-line --part=3 --sound --video
+
+part 3 of 3, 9:16: 2 scenes, 14 shots
+sound: start
+  F:\Video Studio\runs\2026-11-26-plague-line\part-3\audio\mix.wav: 37.95 s, -14.0 LUFS, true peak -1.29 dB, 2 music moods, 23 effects, music -31.6 dB under the voice
+sound: done in 21.1 s
+video: start
+bundle: start
+bundle: done in 4.0 s
+  runs\2026-11-26-plague-line\part-3\out\plague-line-part-3-9x16-v1.mp4: 37.97 s of video, 1080x1920, in 772.9 s (20.36 s per video second)
+  runs\2026-11-26-plague-line\part-3\out\plague-line-part-3-9x16-v1.srt
+video: done in 785.1 s

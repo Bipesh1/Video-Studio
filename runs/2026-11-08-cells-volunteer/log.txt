@@ -1,0 +1,232 @@
+2026-11-08T14:30:30.340Z  part 1  part 1 of 2, 9:16: 3 scenes, 12 shots
+2026-11-08T14:30:30.343Z  part 1  voice: start
+2026-11-08T14:43:18.028Z  part 1    voice.wav: 37.97 s, 111 words, timings from estimated, -17.09 LUFS
+2026-11-08T14:43:18.066Z  part 1  voice: done in 767.7 s
+2026-11-08T14:43:18.067Z  part 1  time: start
+2026-11-08T14:43:18.180Z  part 1    12 shots over 38.0 s: shortest 1.7 s, longest 4.4 s
+2026-11-08T14:43:18.181Z  part 1    note: shot "s03" is 4.4 s long, a little over the 4 s a shot should take
+2026-11-08T14:43:18.181Z  part 1  time: done in 0.1 s
+2026-11-08T14:44:13.323Z  part 1  part 1 of 2, 9:16: 3 scenes, 12 shots
+2026-11-08T14:44:13.325Z  part 1  sound: start
+2026-11-08T14:44:45.778Z  part 1    F:\Video Studio\runs\2026-11-08-cells-volunteer\part-1\audio\mix.wav: 37.97 s, -14.0 LUFS, true peak -1.28 dB, 1 music moods, 38 effects, music -31.5 dB under the voice
+2026-11-08T14:44:45.779Z  part 1  sound: done in 32.5 s
+2026-11-08T14:44:49.945Z  part 1  part 1 of 2, 9:16: 3 scenes, 12 shots
+2026-11-08T14:44:49.947Z  part 1  stills: start
+2026-11-08T14:44:50.157Z  part 1  bundle: start
+2026-11-08T14:45:27.704Z  part 1  bundle: done in 37.5 s
+2026-11-08T14:46:52.010Z  part 1    12 stills in runs\2026-11-08-cells-volunteer\part-1\stills\9x16
+2026-11-08T14:46:53.560Z  part 1    runs\2026-11-08-cells-volunteer\part-1\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-08T14:46:55.058Z  part 1    runs\2026-11-08-cells-volunteer\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-08T14:46:55.058Z  part 1  stills: done in 125.1 s
+2026-11-08T14:51:33.884Z  part 1  part 1 of 2, 9:16: 3 scenes, 12 shots
+2026-11-08T14:51:33.886Z  part 1  stills: start
+2026-11-08T14:51:34.072Z  part 1  bundle: start
+2026-11-08T14:52:03.483Z  part 1  bundle: done in 29.4 s
+2026-11-08T14:52:35.416Z  part 1    12 stills in runs\2026-11-08-cells-volunteer\part-1\stills\9x16
+2026-11-08T14:52:36.836Z  part 1    runs\2026-11-08-cells-volunteer\part-1\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-08T14:52:38.387Z  part 1    runs\2026-11-08-cells-volunteer\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-08T14:52:38.387Z  part 1  stills: done in 64.5 s
+2026-11-08T14:52:56.088Z  part 1  part 1 of 2, 9:16: 3 scenes, 12 shots
+2026-11-08T14:52:56.089Z  part 1  preview: start
+2026-11-08T14:52:56.109Z  part 1  bundle: start
+2026-11-08T14:53:14.816Z  part 1  bundle: done in 18.7 s
+2026-11-08T14:59:17.786Z  part 1    runs\2026-11-08-cells-volunteer\part-1\preview\cells-volunteer-part-1-9x16-preview-v1.mp4: 38.00 s of video, 540x960, in 359.7 s (9.47 s per video second)
+2026-11-08T14:59:17.790Z  part 1    runs\2026-11-08-cells-volunteer\part-1\preview\cells-volunteer-part-1-9x16-preview-v1.srt
+2026-11-08T14:59:17.802Z  part 1  preview: done in 381.7 s
+2026-11-08T15:02:02.750Z  part 1  part 1 of 2, 9:16: 3 scenes, 12 shots
+2026-11-08T15:02:02.751Z  part 1  time: start
+2026-11-08T15:02:02.755Z  part 1    12 shots over 38.0 s: shortest 1.7 s, longest 4.4 s
+2026-11-08T15:02:02.755Z  part 1    note: shot "s03" is 4.4 s long, a little over the 4 s a shot should take
+2026-11-08T15:02:02.755Z  part 1  time: done in 0.0 s
+2026-11-08T15:02:02.756Z  part 1  sound: start
+2026-11-08T15:02:23.778Z  part 1    F:\Video Studio\runs\2026-11-08-cells-volunteer\part-1\audio\mix.wav: 37.97 s, -14.0 LUFS, true peak -1.28 dB, 1 music moods, 38 effects, music -31.5 dB under the voice
+2026-11-08T15:02:23.778Z  part 1  sound: done in 21.0 s
+2026-11-08T15:02:26.965Z  part 1  part 1 of 2, 9:16: 3 scenes, 12 shots
+2026-11-08T15:02:26.966Z  part 1  preview: start
+2026-11-08T15:02:26.989Z  part 1  bundle: start
+2026-11-08T15:02:46.480Z  part 1  bundle: done in 19.5 s
+2026-11-08T15:08:35.179Z  part 1    runs\2026-11-08-cells-volunteer\part-1\preview\cells-volunteer-part-1-9x16-preview-v2.mp4: 38.00 s of video, 540x960, in 340.4 s (8.96 s per video second)
+2026-11-08T15:08:35.184Z  part 1    runs\2026-11-08-cells-volunteer\part-1\preview\cells-volunteer-part-1-9x16-preview-v2.srt
+2026-11-08T15:08:35.201Z  part 1  preview: done in 368.2 s
+2026-11-08T15:09:11.526Z  part 1  part 1 of 2, 9:16: 3 scenes, 12 shots
+2026-11-08T15:09:11.528Z  part 1  video: start
+2026-11-08T15:09:11.545Z  part 1  bundle: start
+2026-11-08T15:09:30.256Z  part 1  bundle: done in 18.7 s
+2026-11-08T15:17:24.680Z  part 1    runs\2026-11-08-cells-volunteer\part-1\out\cells-volunteer-part-1-9x16-v1.mp4: 38.00 s of video, 1080x1920, in 469.0 s (12.34 s per video second)
+2026-11-08T15:17:24.685Z  part 1    runs\2026-11-08-cells-volunteer\part-1\out\cells-volunteer-part-1-9x16-v1.srt
+2026-11-08T15:17:24.703Z  part 1  video: done in 493.2 s
+2026-11-08T15:21:42.896Z  part 1  part 1 of 2, 9:16: 3 scenes, 12 shots
+2026-11-08T15:21:42.898Z  part 1  video: start
+2026-11-08T15:21:42.917Z  part 1  bundle: start
+2026-11-08T15:22:03.372Z  part 1  bundle: done in 20.5 s
+2026-11-08T15:30:19.220Z  part 1    runs\2026-11-08-cells-volunteer\part-1\out\cells-volunteer-part-1-9x16-v2.mp4: 38.00 s of video, 1080x1920, in 492.8 s (12.97 s per video second)
+2026-11-08T15:30:19.224Z  part 1    runs\2026-11-08-cells-volunteer\part-1\out\cells-volunteer-part-1-9x16-v2.srt
+2026-11-08T15:30:19.241Z  part 1  video: done in 516.3 s
+2026-11-08T15:46:29.200Z  part 2  part 2 of 2, 9:16: 2 scenes, 11 shots
+2026-11-08T15:46:29.202Z  part 2  voice: start
+2026-11-08T15:53:51.105Z  part 2    voice.wav: 31.07 s, 85 words, timings from estimated, -17.16 LUFS
+2026-11-08T15:53:51.126Z  part 2  voice: done in 441.9 s
+2026-11-08T15:53:51.127Z  part 2  time: start
+2026-11-08T15:53:51.244Z  part 2    11 shots over 31.1 s: shortest 1.8 s, longest 4.4 s
+2026-11-08T15:53:51.244Z  part 2    note: shot "s23" is 4.4 s long, a little over the 4 s a shot should take
+2026-11-08T15:53:51.244Z  part 2  time: done in 0.1 s
+2026-11-08T15:53:51.245Z  part 2  sound: start
+2026-11-08T15:54:10.152Z  part 2    F:\Video Studio\runs\2026-11-08-cells-volunteer\part-2\audio\mix.wav: 31.07 s, -14.01 LUFS, true peak -1.29 dB, 2 music moods, 31 effects, music -31.4 dB under the voice
+2026-11-08T15:54:10.152Z  part 2  sound: done in 18.9 s
+2026-11-08T15:54:30.896Z  part 2  part 2 of 2, 9:16: 2 scenes, 11 shots
+2026-11-08T15:54:30.897Z  part 2  stills: start
+2026-11-08T15:54:30.920Z  part 2  bundle: start
+2026-11-08T15:55:03.285Z  part 2  bundle: done in 32.4 s
+2026-11-08T15:55:45.489Z  part 2    11 stills in runs\2026-11-08-cells-volunteer\part-2\stills\9x16
+2026-11-08T15:55:45.878Z  part 2    runs\2026-11-08-cells-volunteer\part-2\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-08T15:55:47.333Z  part 2    runs\2026-11-08-cells-volunteer\part-2\stills\sheet-9x16-1.png (11 shots, 3 rows)
+2026-11-08T15:55:47.333Z  part 2  stills: done in 76.4 s
+2026-11-08T15:56:49.850Z  part 2  part 2 of 2, 9:16: 2 scenes, 11 shots
+2026-11-08T15:56:49.853Z  part 2  stills: start
+2026-11-08T15:56:49.872Z  part 2  bundle: start
+2026-11-08T15:56:56.813Z  part 2  bundle: done in 6.9 s
+2026-11-08T15:57:23.915Z  part 2    11 stills in runs\2026-11-08-cells-volunteer\part-2\stills\9x16
+2026-11-08T15:57:24.234Z  part 2    runs\2026-11-08-cells-volunteer\part-2\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-08T15:57:25.483Z  part 2    runs\2026-11-08-cells-volunteer\part-2\stills\sheet-9x16-1.png (11 shots, 3 rows)
+2026-11-08T15:57:25.484Z  part 2  stills: done in 35.6 s
+2026-11-08T15:57:40.772Z  part 2  part 2 of 2, 9:16: 2 scenes, 11 shots
+2026-11-08T15:57:40.774Z  part 2  video: start
+2026-11-08T15:57:40.789Z  part 2  bundle: start
+2026-11-08T15:57:45.279Z  part 2  bundle: done in 4.5 s
+2026-11-08T16:05:17.300Z  part 2    runs\2026-11-08-cells-volunteer\part-2\out\cells-volunteer-part-2-9x16-v1.mp4: 31.10 s of video, 1080x1920, in 447.6 s (14.39 s per video second)
+2026-11-08T16:05:17.305Z  part 2    runs\2026-11-08-cells-volunteer\part-2\out\cells-volunteer-part-2-9x16-v1.srt
+2026-11-08T16:05:17.321Z  part 2  video: done in 456.5 s
+2026-11-08T16:07:13.856Z  part 2  part 2 of 2, 9:16: 2 scenes, 11 shots
+2026-11-08T16:07:13.859Z  part 2  time: start
+2026-11-08T16:07:13.866Z  part 2    11 shots over 31.1 s: shortest 1.8 s, longest 4.4 s
+2026-11-08T16:07:13.867Z  part 2    note: shot "s23" is 4.4 s long, a little over the 4 s a shot should take
+2026-11-08T16:07:13.867Z  part 2  time: done in 0.0 s
+2026-11-08T16:07:13.868Z  part 2  sound: start
+2026-11-08T16:07:20.670Z  part 2    F:\Video Studio\runs\2026-11-08-cells-volunteer\part-2\audio\mix.wav: 31.07 s, -14.01 LUFS, true peak -1.28 dB, 2 music moods, 32 effects, music -31.4 dB under the voice
+2026-11-08T16:07:20.670Z  part 2  sound: done in 6.8 s
+2026-11-08T16:07:24.443Z  part 2  part 2 of 2, 9:16: 2 scenes, 11 shots
+2026-11-08T16:07:24.445Z  part 2  video: start
+2026-11-08T16:07:24.477Z  part 2  bundle: start
+2026-11-08T16:07:33.637Z  part 2  bundle: done in 9.2 s
+2026-11-08T16:15:11.736Z  part 2    runs\2026-11-08-cells-volunteer\part-2\out\cells-volunteer-part-2-9x16-v2.mp4: 31.10 s of video, 1080x1920, in 452.9 s (14.56 s per video second)
+2026-11-08T16:15:11.741Z  part 2    runs\2026-11-08-cells-volunteer\part-2\out\cells-volunteer-part-2-9x16-v2.srt
+2026-11-08T16:15:11.772Z  part 2  video: done in 467.3 s
+2026-11-08T16:15:51.707Z  part 2  part 2 of 2, 9:16: 2 scenes, 11 shots
+2026-11-08T16:15:51.709Z  part 2  time: start
+2026-11-08T16:15:51.713Z  part 2    11 shots over 31.1 s: shortest 1.8 s, longest 4.4 s
+2026-11-08T16:15:51.714Z  part 2    note: shot "s23" is 4.4 s long, a little over the 4 s a shot should take
+2026-11-08T16:15:51.714Z  part 2  time: done in 0.0 s
+2026-11-08T16:15:55.794Z  part 2  part 2 of 2, 9:16: 2 scenes, 11 shots
+2026-11-08T16:15:55.796Z  part 2  video: start
+2026-11-08T16:15:55.814Z  part 2  bundle: start
+2026-11-08T16:16:07.602Z  part 2  bundle: done in 11.8 s
+2026-11-08T16:23:38.470Z  part 2    runs\2026-11-08-cells-volunteer\part-2\out\cells-volunteer-part-2-9x16-v3.mp4: 31.10 s of video, 1080x1920, in 447.4 s (14.39 s per video second)
+2026-11-08T16:23:38.476Z  part 2    runs\2026-11-08-cells-volunteer\part-2\out\cells-volunteer-part-2-9x16-v3.srt
+2026-11-08T16:23:38.513Z  part 2  video: done in 462.7 s
+2026-11-08T16:30:11.745Z  output  9:16 full video:
+2026-11-08T16:30:33.839Z  output      F:\Video Studio\runs\2026-11-08-cells-volunteer\cuts\full\audio\mix.wav: 69.10 s, -14.0 LUFS, true peak -1.25 dB, 3 music moods, 70 effects, music -31.5 dB under the voice
+2026-11-08T16:32:51.044Z  output    runs\2026-11-08-cells-volunteer\out\cells-volunteer-9x16-v1.mp4: 69.10 s, 1080x1920
+2026-11-08T16:32:51.044Z  output      ok   The file plays: 1080x1920, 30 pictures a second, 69.1 s, picture and sound both there; played through from start to finish
+2026-11-08T16:32:51.044Z  output      ok   It is as long as its parts together: 69.1 s; its 2 pieces add up to 69.1 s
+2026-11-08T16:32:51.045Z  output      ok   Its pictures are the parts that passed: every frame against cells-volunteer-part-1-9x16-v2.mp4 and cells-volunteer-part-2-9x16-v3.mp4 (the strongest difference is 1 of 255; over 16 would be a different picture)
+2026-11-08T16:32:51.083Z  output      ok   Its sound is the mix made for the whole video: second for second (what is left over is 37 dB under it at most)
+2026-11-08T16:32:51.083Z  output      ok   There is no dead silence: the sound never drops out; the longest pause between words is 2.0 s
+2026-11-08T16:32:51.084Z  output      ok   The sound is at the right level: loudness -14.0 LUFS, the level video sites play at (the target is -14, give or take 0.5); highest peak -1.2 dB (the limit is -1)
+2026-11-08T16:32:51.090Z  output      ok   Nothing drowns the words: 70 sound effects, the loudest of those over words 22 dB under the voice; the music sits 31.5 dB under the voice while someone speaks
+2026-11-08T16:32:51.090Z  output      FIX  Every join and the cover hold up: a strip of frames across the join between parts, and the cover picture
+2026-11-08T16:32:51.090Z  output            problem: the joins and the cover have not been looked at yet
+2026-11-08T16:32:51.091Z  output      to look at: runs\2026-11-08-cells-volunteer\out\look\cells-volunteer-9x16-v1 (each join) and runs\2026-11-08-cells-volunteer\out\cells-volunteer-9x16-v1-cover-side.jpg; then write runs\2026-11-08-cells-volunteer\out\cells-volunteer-9x16-v1.look.json
+2026-11-08T16:32:51.092Z  output  runs\2026-11-08-cells-volunteer\delivery.md
+2026-11-08T16:33:12.913Z  output  9:16 full video:
+2026-11-08T16:33:13.192Z  output    runs\2026-11-08-cells-volunteer\out\cells-volunteer-9x16-v1.mp4: already made from these parts
+2026-11-08T16:33:13.307Z  output  runs\2026-11-08-cells-volunteer\delivery.md
+2026-11-08T16:33:51.299Z  output  9:16 full video:
+2026-11-08T16:33:51.639Z  output    runs\2026-11-08-cells-volunteer\out\cells-volunteer-9x16-v1.mp4: already made from these parts
+2026-11-08T16:33:51.757Z  output  runs\2026-11-08-cells-volunteer\delivery.md
+2026-11-08T16:45:08.122Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-08T16:45:08.125Z  part 1  voice: start
+2026-11-08T16:52:00.572Z  part 1    voice.wav: 38.75 s, 115 words, timings from estimated, -17.11 LUFS
+2026-11-08T16:52:00.579Z  part 1  voice: done in 412.5 s
+2026-11-08T16:52:00.579Z  part 1  time: start
+2026-11-08T16:52:01.097Z  part 1    13 shots over 38.8 s: shortest 1.1 s, longest 4.4 s
+2026-11-08T16:52:01.097Z  part 1    note: shot "s02" is only 1.1 s long
+2026-11-08T16:52:01.098Z  part 1    note: shot "s04" is 4.4 s long, a little over the 4 s a shot should take
+2026-11-08T16:52:01.098Z  part 1  time: done in 0.5 s
+2026-11-08T16:52:01.098Z  part 1  sound: start
+2026-11-08T16:52:20.501Z  part 1    F:\Video Studio\runs\2026-11-08-cells-volunteer\part-1\audio\mix.wav: 38.75 s, -14.0 LUFS, true peak -1.28 dB, 1 music moods, 38 effects, music -31.5 dB under the voice
+2026-11-08T16:52:20.501Z  part 1  sound: done in 19.4 s
+2026-11-08T16:52:50.988Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-08T16:52:50.990Z  part 1  time: start
+2026-11-08T16:52:50.994Z  part 1    13 shots over 38.8 s: shortest 1.7 s, longest 4.4 s
+2026-11-08T16:52:50.994Z  part 1    note: shot "s04" is 4.4 s long, a little over the 4 s a shot should take
+2026-11-08T16:52:50.994Z  part 1  time: done in 0.0 s
+2026-11-08T16:52:50.995Z  part 1  sound: start
+2026-11-08T16:52:59.751Z  part 1    F:\Video Studio\runs\2026-11-08-cells-volunteer\part-1\audio\mix.wav: 38.75 s, -14.0 LUFS, true peak -1.28 dB, 1 music moods, 38 effects, music -31.5 dB under the voice
+2026-11-08T16:52:59.751Z  part 1  sound: done in 8.8 s
+2026-11-08T16:53:08.824Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-08T16:53:08.826Z  part 1  clip: start
+2026-11-08T16:53:08.848Z  part 1  bundle: start
+2026-11-08T16:53:37.158Z  part 1  bundle: done in 28.3 s
+2026-11-08T16:55:36.134Z  part 1    runs\2026-11-08-cells-volunteer\part-1\clips\cells-volunteer-part-1-9x16-0-9s-v1.mp4: seconds 0 to 9, in 101.8 s
+2026-11-08T16:55:36.135Z  part 1  clip: done in 147.3 s
+2026-11-08T16:56:42.800Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-08T16:56:42.801Z  part 1  time: start
+2026-11-08T16:56:42.805Z  part 1    13 shots over 38.8 s: shortest 1.7 s, longest 4.4 s
+2026-11-08T16:56:42.805Z  part 1    note: shot "s04" is 4.4 s long, a little over the 4 s a shot should take
+2026-11-08T16:56:42.805Z  part 1  time: done in 0.0 s
+2026-11-08T16:56:45.798Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-08T16:56:45.799Z  part 1  clip: start
+2026-11-08T16:56:45.817Z  part 1  bundle: start
+2026-11-08T16:57:00.385Z  part 1  bundle: done in 14.6 s
+2026-11-08T16:58:22.469Z  part 1    runs\2026-11-08-cells-volunteer\part-1\clips\cells-volunteer-part-1-9x16-0-5s-v1.mp4: seconds 0 to 5, in 75.9 s
+2026-11-08T16:58:22.471Z  part 1  clip: done in 96.7 s
+2026-11-08T16:58:55.463Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-08T16:58:55.464Z  part 1  time: start
+2026-11-08T16:58:55.468Z  part 1    13 shots over 38.8 s: shortest 1.7 s, longest 4.4 s
+2026-11-08T16:58:55.468Z  part 1    note: shot "s04" is 4.4 s long, a little over the 4 s a shot should take
+2026-11-08T16:58:55.469Z  part 1  time: done in 0.0 s
+2026-11-08T16:59:05.872Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-08T16:59:05.873Z  part 1  sound: start
+2026-11-08T16:59:05.884Z  part 1    mix is already up to date (the plan and the voice have not changed)
+2026-11-08T16:59:05.884Z  part 1  sound: done in 0.0 s
+2026-11-08T16:59:05.885Z  part 1  video: start
+2026-11-08T16:59:05.900Z  part 1  bundle: start
+2026-11-08T16:59:24.795Z  part 1  bundle: done in 18.9 s
+2026-11-08T17:07:00.577Z  part 1    runs\2026-11-08-cells-volunteer\part-1\out\cells-volunteer-part-1-9x16-v3.mp4: 38.77 s of video, 1080x1920, in 453.2 s (11.69 s per video second)
+2026-11-08T17:07:00.580Z  part 1    runs\2026-11-08-cells-volunteer\part-1\out\cells-volunteer-part-1-9x16-v3.srt
+2026-11-08T17:07:00.624Z  part 1  video: done in 474.7 s
+2026-11-08T17:08:07.775Z  part 2  part 2 of 2, 9:16: 2 scenes, 11 shots
+2026-11-08T17:08:07.777Z  part 2  time: start
+2026-11-08T17:08:07.841Z  part 2    11 shots over 31.1 s: shortest 1.8 s, longest 4.4 s
+2026-11-08T17:08:07.841Z  part 2    note: shot "s24" is 4.4 s long, a little over the 4 s a shot should take
+2026-11-08T17:08:07.842Z  part 2  time: done in 0.1 s
+2026-11-08T17:08:30.031Z  part 2  part 2 of 2, 9:16: 2 scenes, 11 shots
+2026-11-08T17:08:30.032Z  part 2  sound: start
+2026-11-08T17:08:30.044Z  part 2    mix is already up to date (the plan and the voice have not changed)
+2026-11-08T17:08:30.045Z  part 2  sound: done in 0.0 s
+2026-11-08T17:08:30.045Z  part 2  video: start
+2026-11-08T17:08:30.060Z  part 2  bundle: start
+2026-11-08T17:08:45.042Z  part 2  bundle: done in 15.0 s
+2026-11-08T17:15:23.134Z  part 2    runs\2026-11-08-cells-volunteer\part-2\out\cells-volunteer-part-2-9x16-v4.mp4: 31.10 s of video, 1080x1920, in 395.1 s (12.71 s per video second)
+2026-11-08T17:15:23.138Z  part 2    runs\2026-11-08-cells-volunteer\part-2\out\cells-volunteer-part-2-9x16-v4.srt
+2026-11-08T17:15:23.189Z  part 2  video: done in 413.1 s
+2026-11-08T17:15:51.390Z  output  9:16 full video:
+2026-11-08T17:16:07.765Z  output      F:\Video Studio\runs\2026-11-08-cells-volunteer\cuts\full\audio\mix.wav: 69.87 s, -14.0 LUFS, true peak -1.28 dB, 3 music moods, 70 effects, music -31.5 dB under the voice
+2026-11-08T17:18:25.109Z  output    runs\2026-11-08-cells-volunteer\out\cells-volunteer-9x16-v2.mp4: 69.87 s, 1080x1920
+2026-11-08T17:18:25.111Z  output      ok   The file plays: 1080x1920, 30 pictures a second, 69.9 s, picture and sound both there; played through from start to finish
+2026-11-08T17:18:25.112Z  output      ok   It is as long as its parts together: 69.9 s; its 2 pieces add up to 69.9 s
+2026-11-08T17:18:25.112Z  output      ok   Its pictures are the parts that passed: every frame against cells-volunteer-part-1-9x16-v3.mp4 and cells-volunteer-part-2-9x16-v4.mp4 (the strongest difference is 1 of 255; over 16 would be a different picture)
+2026-11-08T17:18:25.113Z  output      ok   Its sound is the mix made for the whole video: second for second (what is left over is 37 dB under it at most)
+2026-11-08T17:18:25.113Z  output      ok   There is no dead silence: the sound never drops out; the longest pause between words is 2.0 s
+2026-11-08T17:18:25.113Z  output      ok   The sound is at the right level: loudness -14.0 LUFS, the level video sites play at (the target is -14, give or take 0.5); highest peak -1.2 dB (the limit is -1)
+2026-11-08T17:18:25.113Z  output      ok   Nothing drowns the words: 70 sound effects, the loudest of those over words 22 dB under the voice; the music sits 31.5 dB under the voice while someone speaks
+2026-11-08T17:18:25.114Z  output      FIX  Every join and the cover hold up: a strip of frames across the join between parts, and the cover picture
+2026-11-08T17:18:25.114Z  output            problem: the joins and the cover have not been looked at yet
+2026-11-08T17:18:25.115Z  output      to look at: runs\2026-11-08-cells-volunteer\out\look\cells-volunteer-9x16-v2 (each join) and runs\2026-11-08-cells-volunteer\out\cells-volunteer-9x16-v2-cover-side.jpg; then write runs\2026-11-08-cells-volunteer\out\cells-volunteer-9x16-v2.look.json
+2026-11-08T17:18:25.121Z  output  runs\2026-11-08-cells-volunteer\delivery.md
+2026-11-08T17:18:45.909Z  output  9:16 full video:
+2026-11-08T17:18:46.170Z  output    runs\2026-11-08-cells-volunteer\out\cells-volunteer-9x16-v2.mp4: already made from these parts
+2026-11-08T17:18:46.282Z  output  runs\2026-11-08-cells-volunteer\delivery.md
+2026-11-08T17:50:51.430Z  output  9:16 full video:
+2026-11-08T17:50:52.800Z  output    runs\2026-11-08-cells-volunteer\out\cells-volunteer-9x16-v2.mp4: already made from these parts
+2026-11-08T17:50:52.933Z  output  runs\2026-11-08-cells-volunteer\delivery.md

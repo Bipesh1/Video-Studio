@@ -1,0 +1,614 @@
+{
+  "version": 1,
+  "title": "Your Mother Is Still Inside You",
+  "request": "Biku's Rule Zero script (2026-11-16, 'make a short for this'), checked against the guide v4.1 and rewritten (script-check.md: the older-sibling twist rested on a result that did not hold up, the mother's side was never answered, 'family' and 'the people closest to you' said more than is true); he said 'yes go ahead' to the rewrite. Rule Zero's third Short.",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "style": "ink-stick",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "seed": 73330,
+  "finish": {
+    "acting": "gentle",
+    "onTwos": false,
+    "shadows": true,
+    "grain": 0.25,
+    "vignette": 0.2,
+    "boil": 0.1
+  },
+  "explainerLook": "world",
+  "score": {
+    "palette": "body",
+    "style": "atmos"
+  },
+  "sources": [
+    "Maloney and others, 'Microchimerism of maternal origin persists into adult life', Journal of Clinical Investigation, 1999: mothers' cells in healthy grown children.",
+    "Bianchi and others, 'Male fetal progenitor cells persist in maternal blood for as long as 27 years postpartum', PNAS, 1996: sons' cells in mothers' blood up to 27 years after birth (a small study).",
+    "Mold and others, 'Maternal alloantigens promote the development of tolerogenic fetal regulatory T cells in utero', Science, 2008: mothers' cells reach the unborn baby's lymph nodes and teach it to hold back from her, lasting at least into early adulthood.",
+    "Rowe and others, 'Pregnancy imprints regulatory memory that sustains anergy to fetal antigen', Nature, 2012: pregnancy trains the mother's defences to spare the baby's cells (in mice).",
+    "Chan and others, 'Male Microchimerism in the Human Female Brain', PLOS ONE, 2012: male DNA in the brains of 37 of 59 women (63 percent), most likely from sons.",
+    "Left out: the older-sibling route (Muller and others, Chimerism, 2016, not significant; not found in 446 Dutch women, Human Reproduction, 2021) and the Alzheimer's finding (the authors draw no link)."
+  ],
+  "appliedLessons": [],
+  "cast": [],
+  "scenes": [
+    {
+      "id": "s3",
+      "chapter": 1,
+      "beat": "the-hidden-rule",
+      "mood": "curious",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l11",
+          "speaker": "narrator",
+          "text": "So how does a body *learn* that?"
+        },
+        {
+          "id": "l12",
+          "speaker": "narrator",
+          "text": "The attack comes from *guards*: cells that check every cell they meet against a list of what's yours."
+        },
+        {
+          "id": "l13",
+          "speaker": "narrator",
+          "text": "But in the womb, your guards were still *writing* that list."
+        },
+        {
+          "id": "l14",
+          "speaker": "narrator",
+          "text": "So when your mother's cells reached them, they wrote her cells *onto* it, as if they were yours."
+        },
+        {
+          "id": "l15",
+          "speaker": "narrator",
+          "text": "And while she carried you, her body taught her own guards to *spare* your cells."
+        },
+        {
+          "id": "l16",
+          "speaker": "narrator",
+          "text": "So her cells settled into you, and yours into her, for *decades*."
+        },
+        {
+          "id": "l17",
+          "speaker": "narrator",
+          "text": "Sons' cells have been found in mothers twenty-seven years after birth, when those babies were grown *men*."
+        }
+      ],
+      "shots": [
+        {
+          "id": "s16",
+          "line": "l11",
+          "words": "So how does a body *learn* that?",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -9
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "mother",
+            "from": "wall-saint",
+            "at": "node",
+            "fly": "start",
+            "keep": [
+              "leak",
+              "cross",
+              "kill",
+              "stay"
+            ],
+            "show": []
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 0,
+          "endMs": 1853
+        },
+        {
+          "id": "s17",
+          "line": "l12",
+          "words": "The attack comes from *guards*:",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "end",
+              "gainDb": -11
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "mother",
+            "at": "node",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "guards",
+                "on": "guards"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 1853,
+          "endMs": 3643
+        },
+        {
+          "id": "s18",
+          "line": "l12",
+          "words": "cells that check every cell they meet",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -10
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "mother",
+            "at": "node",
+            "fly": "start",
+            "keep": [
+              "guards"
+            ],
+            "show": [
+              {
+                "item": "check",
+                "on": "check"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 3643,
+          "endMs": 5343
+        },
+        {
+          "id": "s19",
+          "line": "l12",
+          "words": "against a list of what's yours.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "graphic": {
+            "kind": "journey",
+            "world": "mother",
+            "from": "node",
+            "at": "list",
+            "fly": "start",
+            "keep": [
+              "guards"
+            ],
+            "show": []
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 5343,
+          "endMs": 7235
+        },
+        {
+          "id": "s20",
+          "line": "l13",
+          "words": "But in the womb, your guards were still *writing* that list.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -11
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "mother",
+            "at": "list",
+            "fly": "start",
+            "keep": [
+              "guards"
+            ],
+            "show": [
+              {
+                "item": "writing",
+                "on": "womb"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 7235,
+          "endMs": 10350
+        },
+        {
+          "id": "s21",
+          "line": "l14",
+          "words": "So when your mother's cells reached them,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -10
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "mother",
+            "from": "list",
+            "at": "node",
+            "fly": "start",
+            "keep": [
+              "guards",
+              "writing"
+            ],
+            "show": [
+              {
+                "item": "saint-in",
+                "on": "mother's"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 10350,
+          "endMs": 12820
+        },
+        {
+          "id": "s22",
+          "line": "l14",
+          "words": "they wrote her cells *onto* it, as if they were yours.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "middle",
+              "gainDb": -9
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "mother",
+            "from": "node",
+            "at": "list",
+            "fly": "start",
+            "keep": [
+              "guards",
+              "writing",
+              "saint-in"
+            ],
+            "show": [
+              {
+                "item": "write-her",
+                "on": "wrote"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 12820,
+          "endMs": 15688
+        },
+        {
+          "id": "s23",
+          "line": "l15",
+          "words": "And while she carried you,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -9
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "mother",
+            "from": "list",
+            "at": "womb",
+            "fly": "start",
+            "keep": [],
+            "show": []
+          },
+          "ambience": "dream",
+          "transition": "cut",
+          "startMs": 15688,
+          "endMs": 17008
+        },
+        {
+          "id": "s24",
+          "line": "l15",
+          "words": "her body taught her own guards to *spare* your cells.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "middle",
+              "gainDb": -11
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "mother",
+            "from": "womb",
+            "at": "wall-his",
+            "fly": "start",
+            "keep": [
+              "leak",
+              "cross",
+              "kill",
+              "stay"
+            ],
+            "show": [
+              {
+                "item": "spare",
+                "on": "guards"
+              }
+            ]
+          },
+          "ambience": "dream",
+          "transition": "cut",
+          "startMs": 17008,
+          "endMs": 19696
+        },
+        {
+          "id": "s25",
+          "line": "l16",
+          "words": "So her cells settled into you,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -9
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "mother",
+            "from": "wall-his",
+            "at": "kitchen",
+            "fly": "start",
+            "keep": [
+              "her-cells",
+              "his-cells"
+            ],
+            "show": [
+              {
+                "item": "grow",
+                "on": "So"
+              }
+            ]
+          },
+          "ambience": "home",
+          "transition": "cut",
+          "startMs": 19696,
+          "endMs": 21522
+        },
+        {
+          "id": "s26",
+          "line": "l16",
+          "words": "and yours into her, for *decades*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "graphic": {
+            "kind": "journey",
+            "world": "mother",
+            "from": "kitchen",
+            "at": "kitchen-wide",
+            "fly": "start",
+            "keep": [
+              "her-cells",
+              "his-cells",
+              "grow"
+            ],
+            "show": []
+          },
+          "ambience": "home",
+          "transition": "cut",
+          "startMs": 21522,
+          "endMs": 23462
+        },
+        {
+          "id": "s27",
+          "line": "l17",
+          "words": "Sons' cells have been found in mothers",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "glint",
+              "at": "middle",
+              "gainDb": -10
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "mother",
+            "from": "kitchen-wide",
+            "at": "mum",
+            "fly": "start",
+            "keep": [
+              "her-cells",
+              "his-cells",
+              "grow"
+            ],
+            "show": [
+              {
+                "item": "sons",
+                "on": "Sons'"
+              }
+            ]
+          },
+          "ambience": "home",
+          "transition": "cut",
+          "startMs": 23462,
+          "endMs": 25512
+        },
+        {
+          "id": "s28",
+          "line": "l17",
+          "words": "twenty-seven years after birth,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "start",
+              "gainDb": -9
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "mother",
+            "at": "mum",
+            "fly": "start",
+            "keep": [
+              "her-cells",
+              "his-cells",
+              "grow",
+              "sons"
+            ],
+            "show": [
+              {
+                "item": "years",
+                "on": "twenty-seven"
+              }
+            ]
+          },
+          "ambience": "home",
+          "transition": "cut",
+          "startMs": 25512,
+          "endMs": 27312
+        },
+        {
+          "id": "s29",
+          "line": "l17",
+          "words": "when those babies were grown *men*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "graphic": {
+            "kind": "journey",
+            "world": "mother",
+            "from": "mum",
+            "at": "kitchen",
+            "fly": "start",
+            "keep": [
+              "her-cells",
+              "his-cells",
+              "grow",
+              "years"
+            ],
+            "show": []
+          },
+          "ambience": "home",
+          "transition": "cut",
+          "startMs": 27312,
+          "endMs": 30513
+        }
+      ]
+    }
+  ]
+}

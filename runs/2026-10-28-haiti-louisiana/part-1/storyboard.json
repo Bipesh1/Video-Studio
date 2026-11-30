@@ -1,0 +1,408 @@
+{
+  "version": 1,
+  "title": "How Haiti's Revolution Doubled the Size of America",
+  "request": "Biku's What's the Catch? history script (2026-10-28): his long script checked and cut to one Short with his yes ('yes to the changes', 'it's for Shorts', 'yes'); the long one is in script-original-long.md, the check in script-check.md. The first history Short: the map is the thread, the camera goes down into the scenes.",
+  "mode": "as-is",
+  "format": "fine-print",
+  "style": "ink-stick",
+  "brand": "fine-print",
+  "voice": "catch-narrator",
+  "seed": 58679,
+  "finish": {
+    "acting": "snappy",
+    "onTwos": false,
+    "shadows": false,
+    "grain": 0.2,
+    "vignette": 0.12,
+    "boil": 0.25
+  },
+  "explainerLook": "world",
+  "score": {
+    "palette": "mystery",
+    "style": "atmos"
+  },
+  "sources": [
+    "US National Archives, Louisiana Purchase Treaty (1803): $15 million for about 828,000 square miles, under three cents an acre.",
+    "Founders Online, Robert R. Livingston to James Madison, 11 April 1803: asked what the US would give for the whole of Louisiana, a question he had not considered.",
+    "Bibliotheque nationale de France, 'The 1802 Expedition to Saint-Domingue (Haiti) and the Louisiana Purchase': Louisiana was to supply Saint-Domingue; Napoleon gave up his American plans when the expedition failed.",
+    "Laurent Dubois, Avengers of the New World (2004): the 1791 uprising, Louverture's rule by 1801, the plan to restore slavery, Leclerc's death of yellow fever in November 1802.",
+    "J. R. McNeill, Mosquito Empires (2010): most French deaths in Saint-Domingue were from yellow fever, tens of thousands in all.",
+    "Office of the Historian, US Department of State: Haiti's independence on 1 January 1804; US recognition in 1862."
+  ],
+  "appliedLessons": [],
+  "cast": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "chapter": 1,
+      "beat": "the-question",
+      "mood": "curious",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l01",
+          "speaker": "narrator",
+          "text": "In 1803, America sent two men to Paris to buy *one* city.",
+          "pauseAfterMs": 450
+        },
+        {
+          "id": "l02",
+          "speaker": "narrator",
+          "text": "France offered them all of Louisiana, about as big as their whole *country*.",
+          "pauseAfterMs": 1400
+        }
+      ],
+      "shots": [
+        {
+          "id": "s01",
+          "line": "l01",
+          "words": "In 1803, America sent two men to Paris to buy *one* city.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -8
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "title": {
+              "lines": [
+                "SENT TO BUY",
+                "ONE CITY"
+              ],
+              "stress": 1
+            },
+            "at": "paris-street",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "purse",
+                "on": "america"
+              },
+              {
+                "item": "purse-tag",
+                "on": "buy"
+              }
+            ]
+          },
+          "ambience": "cafe",
+          "transition": "cut",
+          "startMs": 0,
+          "endMs": 5342
+        },
+        {
+          "id": "s02",
+          "line": "l02",
+          "words": "France offered them all of Louisiana, about as big as their whole *country*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -6
+            },
+            {
+              "name": "bloom",
+              "at": "middle",
+              "gainDb": -8
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "from": "paris-street",
+            "at": "map-1803",
+            "fly": "start",
+            "keep": [
+              "purse"
+            ],
+            "show": [
+              {
+                "item": "louisiana",
+                "on": "louisiana"
+              },
+              {
+                "item": "state",
+                "on": "about"
+              },
+              {
+                "item": "as-big",
+                "on": "country"
+              }
+            ]
+          },
+          "ambience": "dream",
+          "transition": "cut",
+          "startMs": 5342,
+          "endMs": 11408
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "chapter": 1,
+      "beat": "the-moment",
+      "mood": "curious",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l03",
+          "speaker": "narrator",
+          "text": "So why would Napoleon sell a land that *big*?",
+          "pauseAfterMs": 500
+        },
+        {
+          "id": "l04",
+          "speaker": "narrator",
+          "text": "He wanted it to feed his richest colony, an island called *Saint-Domingue*.",
+          "pauseAfterMs": 600
+        }
+      ],
+      "shots": [
+        {
+          "id": "s03",
+          "line": "l03",
+          "words": "So why would Napoleon sell a land that *big*?",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -6
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "title": {
+              "lines": [
+                "WHY SELL",
+                "A LAND THAT BIG?"
+              ],
+              "stress": 1
+            },
+            "from": "map-1803",
+            "at": "study",
+            "fly": "start",
+            "keep": [
+              "louisiana"
+            ],
+            "show": [
+              {
+                "item": "napoleon",
+                "on": "napoleon"
+              }
+            ]
+          },
+          "ambience": "home",
+          "transition": "cut",
+          "startMs": 11408,
+          "endMs": 14534
+        },
+        {
+          "id": "s04",
+          "line": "l04",
+          "words": "He wanted it to feed his richest colony, an island called *Saint-Domingue*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -7
+            },
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -9
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "from": "study",
+            "at": "map-gulf",
+            "fly": "start",
+            "keep": [
+              "louisiana"
+            ],
+            "show": [
+              {
+                "item": "supply",
+                "on": "feed"
+              },
+              {
+                "item": "island",
+                "on": "island"
+              }
+            ]
+          },
+          "ambience": "dream",
+          "transition": "cut",
+          "startMs": 14534,
+          "endMs": 19833
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "chapter": 1,
+      "beat": "follow-the-money",
+      "mood": "unease",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l05",
+          "speaker": "narrator",
+          "text": "In 1791, the island's *enslaved* people rose up, and ten years later they ran it.",
+          "speed": 0.93,
+          "pauseAfterMs": 550
+        },
+        {
+          "id": "l06",
+          "speaker": "narrator",
+          "text": "In 1802, Napoleon sent an army to retake it and restore *slavery*.",
+          "pauseAfterMs": 1400
+        }
+      ],
+      "shots": [
+        {
+          "id": "s05",
+          "line": "l05",
+          "words": "In 1791, the island's *enslaved* people rose up, and ten years later they ran it.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -7
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "from": "map-gulf",
+            "at": "fields",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "torches",
+                "on": "rose"
+              },
+              {
+                "item": "flag-harbour",
+                "on": "ran",
+                "cam": "harbour"
+              }
+            ]
+          },
+          "ambience": "night",
+          "transition": "cut",
+          "startMs": 19833,
+          "endMs": 26550
+        },
+        {
+          "id": "s06",
+          "line": "l06",
+          "words": "In 1802, Napoleon sent an army to retake it and restore *slavery*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -7
+            },
+            {
+              "name": "rise",
+              "at": "end",
+              "gainDb": -8
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "haiti",
+            "from": "harbour",
+            "at": "map-atlantic",
+            "fly": "start",
+            "keep": [
+              "louisiana",
+              "supply",
+              "island",
+              "flag-harbour"
+            ],
+            "show": [
+              {
+                "item": "fleet",
+                "on": "army"
+              },
+              {
+                "item": "plan",
+                "on": "restore",
+                "cam": "bay"
+              }
+            ]
+          },
+          "ambience": "waves",
+          "transition": "cut",
+          "startMs": 26550,
+          "endMs": 33491
+        }
+      ]
+    }
+  ]
+}

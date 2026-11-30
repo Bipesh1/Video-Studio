@@ -1,0 +1,676 @@
+{
+  "version": 1,
+  "title": "Did a Plague Rewrite Your Immune System?",
+  "request": "The one-thread version (2026-11-26): Biku found the first version random; the story rewritten as one thread, the line of everyone you come from (script-one-thread.md in the first run), his correction on line 15 and 16 applied (the immune system named, never 'defenders').",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "style": "ink-stick",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "seed": 62661,
+  "finish": {
+    "acting": "gentle",
+    "onTwos": false,
+    "shadows": true,
+    "grain": 0.25,
+    "vignette": 0.2,
+    "boil": 0.1
+  },
+  "explainerLook": "world",
+  "score": {
+    "palette": "mystery",
+    "style": "atmos"
+  },
+  "sources": [
+    "Klunk, Vilgalys, Demeure and colleagues, 'Evolution of immune genes is associated with the Black Death', Nature 611, 312 to 319, 2022: ancient DNA from London and Denmark before, during and after the Black Death (206 extracts); rs2549794 near ERAP2 the strongest candidate, selection coefficient about 0.4 (95 percent interval 0.19 to 0.62); the Black Death killed up to 30 to 50 percent of Afro-Eurasia; ERAP2 trims protein pieces for the immune system's killer cells; the protective version overlaps a Crohn's disease risk variant. https://pmc.ncbi.nlm.nih.gov/articles/9580435",
+    "Barton and colleagues, Matters Arising in Nature, and the reply by Vilgalys, Klunk and colleagues: too small a sample and possible batch effects, against new tests that the authors say still hold. https://pmc.ncbi.nlm.nih.gov/articles/PMC11938207/ ; https://www.johnhawks.net/p/another-look-at-selection-and-the-black-death",
+    "Cross-checks: https://thepathologist.com/diagnostics/feeling-the-selective-pressure ; https://www.sciencedaily.com/releases/2022/10/221019111321.htm"
+  ],
+  "appliedLessons": [],
+  "cast": [],
+  "scenes": [
+    {
+      "id": "s5",
+      "chapter": 1,
+      "beat": "the-twist",
+      "mood": "tense",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l14",
+          "speaker": "narrator",
+          "text": "But the gift came with a *price*.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l15",
+          "speaker": "narrator",
+          "text": "The same version raises the risk of Crohn's disease, where your immune system attacks your own gut, as if it were a germ.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l16",
+          "speaker": "narrator",
+          "text": "No one knows exactly why, but an immune system that hunts germs harder may also be quicker to hit the wrong target.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l17",
+          "speaker": "narrator",
+          "text": "Not every scientist agrees. Some say two hundred people are too few to be sure; the first team says its result still holds.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "shots": [
+        {
+          "id": "s30",
+          "line": "l14",
+          "words": "But the gift came with a *price*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat-rising",
+              "at": "start",
+              "gainDb": -14
+            },
+            {
+              "name": "boom",
+              "at": "end",
+              "gainDb": -14
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "part3",
+                "on": "But"
+              },
+              {
+                "item": "price",
+                "on": "price"
+              }
+            ]
+          },
+          "ambience": "night",
+          "transition": "cut",
+          "startMs": 0,
+          "endMs": 2653
+        },
+        {
+          "id": "s31",
+          "line": "l15",
+          "words": "The same version raises the risk of",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "start",
+              "gainDb": -18
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "The"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 2653,
+          "endMs": 4423
+        },
+        {
+          "id": "s32",
+          "line": "l15",
+          "words": "Crohn's disease, where your immune system attacks",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -14
+            },
+            {
+              "name": "hit",
+              "at": "end",
+              "gainDb": -11
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "crohns",
+                "on": "Crohn's"
+              },
+              {
+                "item": "attack",
+                "on": "attacks"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 4423,
+          "endMs": 6563
+        },
+        {
+          "id": "s33",
+          "line": "l15",
+          "words": "your own gut, as if it were a germ.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "hit",
+              "at": "start",
+              "gainDb": -12
+            },
+            {
+              "name": "hit",
+              "at": "middle",
+              "gainDb": -13
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "your"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 6563,
+          "endMs": 9684
+        },
+        {
+          "id": "s34",
+          "line": "l16",
+          "words": "No one knows exactly why, but an",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "No"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 9684,
+          "endMs": 11514
+        },
+        {
+          "id": "s35",
+          "line": "l16",
+          "words": "immune system that hunts germs harder may",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "paper",
+              "at": "middle",
+              "gainDb": -14
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "immune"
+              },
+              {
+                "item": "hunt",
+                "on": "hunts"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 11514,
+          "endMs": 13614
+        },
+        {
+          "id": "s36",
+          "line": "l16",
+          "words": "also be quicker to hit the wrong target.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "hit",
+              "at": "middle",
+              "gainDb": -10
+            },
+            {
+              "name": "whoosh",
+              "at": "end",
+              "gainDb": -16
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "also"
+              },
+              {
+                "item": "wrong",
+                "on": "wrong"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 13614,
+          "endMs": 16549
+        },
+        {
+          "id": "s37",
+          "line": "l17",
+          "words": "Not every scientist agrees. Some say two",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -12
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "agree",
+                "on": "Not"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 16549,
+          "endMs": 19139
+        },
+        {
+          "id": "s38",
+          "line": "l17",
+          "words": "hundred people are too few to be",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "paper",
+              "at": "middle",
+              "gainDb": -15
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "hundred"
+              },
+              {
+                "item": "few",
+                "on": "few"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 19139,
+          "endMs": 21099
+        },
+        {
+          "id": "s39",
+          "line": "l17",
+          "words": "sure; the first team says its result still holds.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "ding",
+              "at": "end",
+              "gainDb": -16
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "sure;"
+              },
+              {
+                "item": "holds",
+                "on": "holds"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 21099,
+          "endMs": 24978
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "chapter": 1,
+      "beat": "the-rule",
+      "mood": "hope",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l18",
+          "speaker": "narrator",
+          "text": "Either way, here is the rule: everyone alive is built from survivors, and surviving leaves *marks*.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l19",
+          "speaker": "narrator",
+          "text": "Look down the line behind you. The Black Death is in it, and maybe, in *you*.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "shots": [
+        {
+          "id": "s40",
+          "line": "l18",
+          "words": "Either way, here is the rule: everyone",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": -13
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "Either"
+              },
+              {
+                "item": "rule",
+                "on": "rule"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 24978,
+          "endMs": 27128
+        },
+        {
+          "id": "s41",
+          "line": "l18",
+          "words": "alive is built from survivors, and surviving leaves *marks*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -12
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "alive"
+              },
+              {
+                "item": "marks",
+                "on": "marks"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 27128,
+          "endMs": 31817
+        },
+        {
+          "id": "s42",
+          "line": "l19",
+          "words": "Look down the line behind you. The",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -15
+            },
+            {
+              "name": "heartbeat",
+              "at": "end",
+              "gainDb": -17
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "look",
+                "on": "Look"
+              }
+            ]
+          },
+          "ambience": "night",
+          "transition": "cut",
+          "startMs": 31817,
+          "endMs": 33607
+        },
+        {
+          "id": "s43",
+          "line": "l19",
+          "words": "Black Death is in it, and maybe, in *you*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -13
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "Black"
+              },
+              {
+                "item": "close",
+                "on": "maybe"
+              }
+            ]
+          },
+          "ambience": "night",
+          "transition": "cut",
+          "startMs": 33607,
+          "endMs": 37953
+        }
+      ]
+    }
+  ]
+}

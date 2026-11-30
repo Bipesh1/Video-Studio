@@ -50,10 +50,15 @@ export function mixRun(runDir: string): string[] {
   const voice = path.join(audioDir, 'voice.wav');
   const mix = path.join(audioDir, 'mix.wav');
   const lines: string[] = [];
+  // A change to how the sound is made (the mixer, the music, the effects) remixes too
+  // (2026-10-25: a quieter background was not heard because the plan had not changed).
+  const workers = ['mix.py', 'music.py', 'sfx.py'].map((f) =>
+    modified(path.join(projectRoot, 'audio', 'src', 'studio_audio', f)),
+  );
   const fresh =
     modified(mix) > 0 &&
     modified(path.join(audioDir, 'mix.json')) > 0 &&
-    modified(mix) > Math.max(modified(plan), modified(voice));
+    modified(mix) > Math.max(modified(plan), modified(voice), ...workers);
   if (fresh) {
     lines.push('mix is already up to date (the plan and the voice have not changed)');
   } else {

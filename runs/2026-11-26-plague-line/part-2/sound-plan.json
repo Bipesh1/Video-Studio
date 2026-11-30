@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "score": {
+    "seed": 62661,
+    "shift": 1,
+    "tempo": 1.019,
+    "palette": "mystery",
+    "profile": "short",
+    "style": "atmos"
+  },
+  "music": [
+    {
+      "mood": "curious",
+      "startMs": 0
+    }
+  ],
+  "sfx": [
+    {
+      "name": "underwater",
+      "atMs": 0,
+      "durationMs": 7252,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 0
+    },
+    {
+      "name": "whoosh",
+      "atMs": 60,
+      "gainDb": -14,
+      "pan": 0,
+      "seed": 1
+    },
+    {
+      "name": "pop",
+      "atMs": 1810,
+      "gainDb": -16,
+      "pan": 0,
+      "seed": 2
+    },
+    {
+      "name": "click",
+      "atMs": 2320,
+      "gainDb": -12,
+      "pan": 0,
+      "seed": 3
+    },
+    {
+      "name": "paper",
+      "atMs": 3690,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 4
+    },
+    {
+      "name": "footsteps",
+      "atMs": 4200,
+      "durationMs": 2902,
+      "gainDb": -15,
+      "pan": 0,
+      "seed": 5
+    },
+    {
+      "name": "whoosh",
+      "atMs": 6802,
+      "gainDb": -12,
+      "pan": 0,
+      "seed": 6
+    },
+    {
+      "name": "wind",
+      "atMs": 7252,
+      "durationMs": 12648,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 7
+    },
+    {
+      "name": "bloom",
+      "atMs": 7312,
+      "gainDb": -14,
+      "pan": 0,
+      "seed": 8
+    },
+    {
+      "name": "whoosh",
+      "atMs": 9232,
+      "gainDb": -15,
+      "pan": 0,
+      "seed": 9
+    },
+    {
+      "name": "glint",
+      "atMs": 10372,
+      "gainDb": -16,
+      "pan": 0,
+      "seed": 10
+    },
+    {
+      "name": "thunder",
+      "atMs": 10882,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 11
+    },
+    {
+      "name": "ding",
+      "atMs": 13607,
+      "gainDb": -15,
+      "pan": 0,
+      "seed": 12
+    },
+    {
+      "name": "rise",
+      "atMs": 14117,
+      "gainDb": -14,
+      "pan": 0,
+      "seed": 13
+    },
+    {
+      "name": "bloom",
+      "atMs": 16677,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 14
+    },
+    {
+      "name": "whoosh",
+      "atMs": 17187,
+      "gainDb": -12,
+      "pan": 0,
+      "seed": 15
+    },
+    {
+      "name": "glint",
+      "atMs": 19450,
+      "gainDb": -15,
+      "pan": 0,
+      "seed": 16
+    },
+    {
+      "name": "hum",
+      "atMs": 19900,
+      "durationMs": 5028,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 17
+    },
+    {
+      "name": "bloom",
+      "atMs": 20335,
+      "gainDb": -12,
+      "pan": 0,
+      "seed": 18
+    },
+    {
+      "name": "heartbeat",
+      "atMs": 20830,
+      "durationMs": 3948,
+      "gainDb": -16,
+      "pan": 0,
+      "seed": 19
+    }
+  ],
+  "musicGainDb": 0,
+  "hush": []
+}

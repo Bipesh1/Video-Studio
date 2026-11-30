@@ -18,7 +18,8 @@
   },
   "explainerLook": "world",
   "score": {
-    "palette": "mystery"
+    "palette": "mystery",
+    "style": "atmos"
   },
   "sources": [
     "Akhtar, S., Justice, L. V., Morrison, C. M. and Conway, M. A., \"Fictional First Memories\", Psychological Science, 2018, 29(10): 1612-1619. A survey of 6,641 people in the UK: average age of first memory 3.2 years; 2,487 (nearly 40%) dated it to age two or younger and 893 to age one or younger; the authors judge these likely fictional. https://doi.org/10.1177/0956797618778831",
@@ -91,7 +92,7 @@
           "effects": [],
           "sfx": [
             {
-              "name": "pop",
+              "name": "glint",
               "at": "middle",
               "gainDb": -6
             }
@@ -135,7 +136,7 @@
           "effects": [],
           "sfx": [
             {
-              "name": "whoosh",
+              "name": "swish",
               "at": "start",
               "gainDb": -5
             }
@@ -239,7 +240,7 @@
           "effects": [],
           "sfx": [
             {
-              "name": "whoosh",
+              "name": "swish",
               "at": "start",
               "gainDb": -6
             },
@@ -269,6 +270,7 @@
               }
             ]
           },
+          "ambience": "dream",
           "drop": true,
           "transition": "cut",
           "startMs": 10524,
@@ -355,7 +357,7 @@
           "effects": [],
           "sfx": [
             {
-              "name": "pop",
+              "name": "glint",
               "at": "end",
               "gainDb": -6
             }
@@ -376,6 +378,7 @@
               }
             ]
           },
+          "ambience": "dream",
           "transition": "lens-out",
           "diveAt": {
             "x": 0.532,
@@ -445,6 +448,7 @@
               }
             ]
           },
+          "ambience": "dream",
           "transition": "cut",
           "startMs": 23796,
           "endMs": 29455

@@ -48,6 +48,7 @@ NYLON, STEEL, BASS, FINGER_BASS = 24, 25, 32, 33
 CELLO, TREMOLO, PIZZ, HARP, TIMPANI = 42, 44, 45, 46, 47
 STRINGS, SLOW_STRINGS, TRUMPET, TUBA, HORN, BRASS = 48, 49, 56, 58, 60, 61
 BASSOON, CLARINET, FLUTE, WARM_PAD = 70, 71, 73, 89
+CELESTA, CHOIR, BOWED_PAD, HALO_PAD = 8, 52, 92, 94
 # General MIDI drum notes.
 KICK, RIM, SNARE, CLAP, HAT, OPEN_HAT, CRASH, TAMB, SHAKER, BLOCK_HI, BLOCK_LO = 36, 37, 38, 39, 42, 46, 49, 54, 70, 76, 77
 
@@ -134,11 +135,108 @@ PALETTES: dict[str, dict[str, int]] = {
 every Short "has the same background sounds"). Drums keep their kit."""
 
 
+DARK_MOODS = {"tense", "closing-in", "unease", "sorrow", "aftermath"}
+BRIGHT_MOODS = {"hope", "triumph", "upbeat"}
+
+
+def atmos(mood: Mood) -> Mood:
+    """The same mood as an immersive bed (2026-10-25, Biku: What's the Catch?'s background
+    sounds were "kids like ... random rhythms, with no immersion; it should be there but it
+    should blend"): its key and chords kept, played as slow pads that change chord every two
+    bars, a low drone, a soft bass, and a few soft notes high above, with no beat, no plucks and
+    no bouncing tune. A dark mood on a bowed pad, strings and a low piano; a light one on a warm
+    pad, a halo and a celesta; a hopeful one with a choir in it."""
+    dark = mood.name in DARK_MOODS or mood.scale in (MINOR, PHRYGIAN)
+    bright = mood.name in BRIGHT_MOODS
+    k = mood.key
+    chords = tuple(chord for chord in mood.chords for _ in range(2))
+    if dark:
+        layers: tuple[Layer, ...] = (
+            Layer("pad", BOWED_PAD, "", 56, k),
+            Layer("pad", SLOW_STRINGS, "", 40, k - 12),
+            Layer("bass", CELLO, "whole", 44, k - 24),
+            Layer("melody", PIANO, "", 34, k + 12, 1.0, 0.7, "long"),
+        )
+        drone = Drone(-9.0, -2, "dark")
+    else:
+        layers = (
+            Layer("pad", WARM_PAD, "", 54, k),
+            Layer("pad", HALO_PAD, "", 38, k + 12),
+            Layer("bass", BASS, "whole", 40, k - 24),
+            Layer("melody", VIBES if bright else CELESTA, "", 46 if bright else 40, k + 24, 1.0, 0.45 if bright else 0.6, "long"),
+        )
+        if bright:
+            layers += (Layer("pad", CHOIR, "", 32, k + 7),)
+        drone = Drone(-15.0, -2, "soft")
+    return replace(mood, tempo=62 if dark else 66, chords=chords, layers=layers, drone=drone, reverb=0.95)
+
+
+def cinema(mood: Mood) -> Mood:
+    """The cinematic style (2026-11-28, Biku on Jupiter part 2: the music "should also be changing
+    based on events"; the immersive style played every dark mood on the same four instruments,
+    one deep bass note a bar, so a change of mood could not be heard). Each event gets its own
+    texture, key and chords kept: calm is airy pads and a few glinting notes with no bass; danger
+    a quick low pulse under trembling strings; vast emptiness only a deep held tone and a bowed
+    pad; the cold after it almost silence and a far bell; the build a pulse that presses on.
+    Moods without a texture of their own fall back to the immersive bed."""
+    k = mood.key
+    chords = tuple(chord for chord in mood.chords for _ in range(2))
+    textures: dict[str, tuple[int, tuple[Layer, ...], Drone | None]] = {
+        "reflective": (60, (
+            Layer("pad", WARM_PAD, "", 46, k),
+            Layer("pad", HALO_PAD, "", 32, k + 12),
+            Layer("melody", CELESTA, "", 38, k + 24, 1.0, 0.6, "long"),
+        ), Drone(-20.0, -1, "soft")),
+        "calm": (60, (
+            Layer("pad", WARM_PAD, "", 46, k),
+            Layer("arp", HARP, "slow8", 34, k + 12),
+            Layer("melody", FLUTE, "", 34, k + 19, 1.0, 0.5, "long"),
+        ), Drone(-20.0, 0, "soft")),
+        "hope": (66, (
+            Layer("pad", WARM_PAD, "", 50, k),
+            Layer("pad", CHOIR, "", 34, k + 7),
+            Layer("pad", SLOW_STRINGS, "", 36, k + 12),
+            Layer("melody", CELESTA, "", 40, k + 24, 1.0, 0.5, "long"),
+        ), None),
+        "tense": (92, (
+            Layer("bass", CELLO, "pulse8", 58, k - 24, 0.55),
+            Layer("pad", TREMOLO, "", 50, k - 12),
+            Layer("melody", HORN, "", 38, k - 12, 1.0, 0.6, "long"),
+        ), Drone(-12.0, -2, "dark")),
+        "unease": (50, (
+            Layer("pad", BOWED_PAD, "", 52, k),
+            Layer("pad", SLOW_STRINGS, "", 32, k - 12),
+            Layer("melody", PIANO, "", 30, k + 12, 1.0, 0.75, "long"),
+        ), Drone(-4.0, -2, "dark")),
+        "aftermath": (44, (
+            Layer("pad", HALO_PAD, "", 30, k + 12),
+            Layer("melody", GLOCK, "", 30, k + 24, 1.0, 0.65, "long"),
+        ), Drone(-6.0, -2, "dark")),
+        "closing-in": (100, (
+            Layer("bass", CELLO, "pulse8", 62, k - 24, 0.5),
+            Layer("pad", TREMOLO, "", 54, k - 12),
+            Layer("pad", SLOW_STRINGS, "", 40, k + 12),
+        ), Drone(-10.0, -2, "dark")),
+    }
+    if mood.name not in textures:
+        return atmos(mood)
+    tempo, layers, drone = textures[mood.name]
+    return replace(mood, tempo=tempo, chords=chords, layers=layers, drone=drone, reverb=0.95)
+
+
 def coloured(mood: Mood, score: dict | None) -> Mood:
-    """The mood moved to the video's own key and speed, on its palette's instruments."""
+    """The mood moved to the video's own key and speed, on its palette's instruments; in the
+    immersive style, as a slow bed on its own instruments."""
     if not score:
         return mood
-    palette = PALETTES.get(str(score.get("palette", "own")), {})
+    if score.get("style") == "cinema":
+        mood = cinema(mood)
+        palette: dict[str, int] = {}
+    elif score.get("style") == "atmos":
+        mood = atmos(mood)
+        palette: dict[str, int] = {}
+    else:
+        palette = PALETTES.get(str(score.get("palette", "own")), {})
     layers = tuple(
         replace(layer, program=palette.get(layer.role, layer.program)) if layer.role != "drums" else layer
         for layer in mood.layers

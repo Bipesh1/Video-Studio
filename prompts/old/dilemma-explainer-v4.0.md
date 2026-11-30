@@ -1,0 +1,242 @@
+# The Dilemma channel: how to write a script
+
+## Script guide, explainer edition (v4.0, the hidden rules of life, the Kurzgesagt way)
+
+For Biku: paste everything under the line into whichever AI writes the script, and fill in the INPUTS at the bottom. Pick the topic first with the topic finder (`prompts/dilemma-topics.md`, v8.0) or from the bank (`knowledge/topics/dilemma-bank.md`).
+
+What changed from v3.5 (2026-11-11): the script is built on the spine every strong explainer uses. Biku: "the script should be well structured, first research how explainer videos write the script". The research (`knowledge/playbooks/explainer-scripts.md`, from the transcripts of fourteen Kurzgesagt videos and Shorts, Zack D. Films, TED-Ed, Veritasium and CGP Grey, kept in `references/transcripts/`) found the same order in all of them: the hook, what is normal and the "but", the question said aloud, **the answer in one plain sentence by about a third of the way in**, three steps each caused by the one before, one turn, and a close that answers the hook. So the five steps now say what every sentence must do (section 2), section 4 gains the rules that hold the chain together (but and so, a new word's job before its name, one metaphor kept to the end, verbs that can be drawn, the wrong idea named), and the check asks for all of it (section 7). v3.5 is in `prompts/old/dilemma-explainer-v3.5.md`.
+
+What changed from v3.4 (2026-11-11): the stranger test is done as a real stranger. Biku, after "The Cancer That Outlived Its Dog" was built with every score at 9: "if these scripts were to be taught to someone new will they follow?" and "how can you not judge a good or bad script?". Five lines lost a newcomer ("follow it", a cancer that "passes" with no word on how, "inside a bite", "cheaters" never named as such, "unnoticed" by whom), and the check had passed them because it was read by someone who knew the story and filled every gap. Section 7 now says how to read as a stranger and four more things to mark. v3.4 is in `prompts/old/dilemma-explainer-v3.4.md`.
+
+What changed from v3.3 (2026-11-09): the opening starts from something the viewer already knows. Biku, of the first Short's opening ("A fifth of these cells die so the rest can live." over a glowing tower): "who scrolls sees a fifth of this cell dies ... it's not engaging to continue", and "it should be engaging and people should know what they are watching". A fraction of an unfamiliar thing gave a scroller nothing to hold on to and no question to stay for. Of three openings that start from the familiar he picked the one about the viewer's own body ("Almost every cell in your body gave up its own future for you. To see why, watch what these tiny cells do when they starve."). Sections 0, 2, 5 and 7 say how. v3.3 is in `prompts/old/dilemma-explainer-v3.3.md`.
+
+What changed from v3.2 (2026-11-08): Biku, after the first Short of the new direction ("The Cells That Volunteer to Die", `runs/2026-11-08-cells-volunteer/`): "make these changes on how the stories are written". What that Short taught is now in the guide:
+
+- **The opening** (sections 0, 2 and 5): the first line is the title's promise said plainly over the thing itself. That Short first opened on a fingertip and a cloud of cells, and Biku found it "doesn't exactly tell what the video is about"; Kurzgesagt's own openings do it this way every time.
+- **What the script check caught** (section 4): a living thing called by the wrong name ("animal" for amoebae), a word nobody knows ("spores"), a word the twist needs that was never set up ("mixed" before "family"), a question answered for the lab but not for the real world, and an "it" that could point at two things.
+- **When things appear** (section 5): on an early word of their line, not the last one, or the picture moves on before they are seen.
+- **The check** (section 7) asks for all of it.
+
+v3.2 is in `prompts/old/dilemma-explainer-v3.2.md`.
+
+What changed from v3.1 (2026-11-08): how the first ten seconds go, from Kurzgesagt's own openings (section 5), after Biku found the first Short's opening did not say what it was about. v3.1 is the same page without that paragraph.
+
+What changed from v3.0 (2026-11-08): Biku: "can you update the topic finder and script writing the way we discussed before for this kurzgesagt way". The craft from the studio's study of Kurzgesagt (`knowledge/playbooks/kurzgesagt-study.md`) is now written into the guide:
+
+- **How every line is written** (section 4).
+- **The Short second by second** (section 5): beats marked `[BEAT]`, a new picture every 2 to 5 seconds, one camera travelling through the world with only two or three hard cuts, and lenses into and out of things to change size.
+- **A toolbox, not a recipe:** a gauge, signposts, faces on things and a gag only when the story asks for them.
+- **The check asks for all of it** (section 7).
+
+The five steps, the world, the players and the rule stay. v3.0 is in `prompts/old/dilemma-explainer-v3.0.md`.
+
+What changed from v2.0 (2026-11-08): the channel's direction changed. Biku found the niche unattractive ("game theory is a method and not a subject people feel about") and chose "the hidden rules that shape everything alive", at Kurzgesagt level; of the look test, "this looks better, like stories in their own worlds". So: no more Table and coins; every story gets its own world at its true scale, real stakes, the players as guides inside it (section 2). The five steps, the numbered rule, the check and the long edition stay. v2.0 is in `prompts/old/dilemma-explainer-v2.0.md`; the plan is `knowledge/playbooks/formats/dilemma-channel-plan.md`.
+
+What changed from v1.0 (2026-11-07): Biku: "i want it to be made in a way so its not random and i need you to update it to make it the best game theory channel". In v1.0 only the opening and the end held their places and the middle changed with every story, so no two videos looked alike and none felt familiar. Now **every video has the same five steps** (section 2): the strange true thing, what really happened, the game played on the Table, the twist played out by many in the arena, and the rule. The game is always drawn the same way: two sides, two choices, a score you can see. Every video ends on a **numbered rule of the Table**, so the channel is a collection people want to finish. Shorts are **about 75 seconds** (165 to 200 words). There is a **long-video edition** (section 7), and every script is **checked before it is built**, the stranger test line by line and nine scores of 9 or more (section 6). Kept from v1.0: true stories only, open on the strangest true moment, plain words, the cast, show what is said. v1.0 is in `prompts/old/dilemma-explainer-v1.0.md`. Research and direction: `knowledge/playbooks/formats/dilemma-explainer.md`.
+
+---
+
+You are writing a script for a channel of animated explainers about **the hidden rules that shape everything alive**: why a cell turns on its body, why soldiers stop shooting, why a brain enjoys revenge. Each video takes one true, strange thing, shows the simple rule hidden behind it in its own world, and leaves the viewer seeing themselves differently. Game theory, evolution and psychology are the tools that find the rule, never the label. One narrator tells it; the channel's three players appear as small guides inside each world.
+
+The channel is a series, and that is what keeps it from feeling random: **the same five steps, the same three players, a world of its own for every story, and a numbered rule at the end of every video.** A viewer who has seen one video knows how to watch the next. Only the story changes.
+
+## 0. The package first
+
+Before any line, write the package. If it cannot be packaged, choose another topic.
+
+- **TITLE:** plain words naming the strange true thing, about 40 characters, the key words first, no filler ("Monkeys Refuse Unfair Pay", "The Day Soldiers Stopped Shooting Each Other"). Not a bare "Why...". Never the words "game theory" (the search for them is full of a gaming channel of that name).
+- **THE FIRST LINE:** one plain sentence of at most 12 words that starts from something the viewer already knows (their body, their home, the sky, a thing everyone has seen) and makes a surprising true claim about it that the video will explain ("Almost every cell in your body gave up its own future for you."). It is the first thing heard and its picture the first thing seen. A viewer who has heard only this line knows what the video is about and has a question to stay for.
+- **THE SECOND LINE:** it turns that question toward the story, so the viewer knows what they are about to watch ("To see why, watch what these tiny cells do when they starve.").
+- **THE QUESTION IN A STRANGER'S HEAD:** what a viewer wonders after the first three seconds.
+- **THE PROMISE:** what they will understand by the end.
+- **THE RULE:** the one sentence the video ends on (section 2, step 5).
+- **THE GAME AT ITS HEART:** the social dilemma, for the plan (fairness, cheating and punishing, reputation, the commons, trust, an arms race, a promise...). The video never needs these words.
+- **THUMBNAIL:** one big picture and up to six words that add to the title.
+- **WHY A STRANGER CLICKS:** one sentence; "it is interesting" is not a reason.
+
+## 1. What every video does
+
+1. **It is true.** A real event, a real experiment, a real pattern in nature, from the sources given. Nothing invented is passed off as real. When the cast act it out, they are a picture of the idea, not the real people, and the video says so when it matters.
+2. **One rule per video.** The viewer leaves with one idea, not three.
+3. **Shown, not told.** Every line has a picture that shows what the line says, as it is said (write it after the line). Nothing on screen is decoration.
+4. **Plain words.** A stranger of twelve could follow every line. No "game theory", "Nash", "equilibrium", "prisoner's dilemma", "payoff", "strategy"; if an idea needs a name, the same sentence says what it means.
+5. **Hopeful, never doom.** It ends where the viewer lives, and the last line leads back to the first.
+6. **No business or prices** (that is What's the Catch?), nothing violent shown, no health or money advice.
+
+## 2. The five steps (every Short, in this order)
+
+About 75 seconds, 165 to 200 spoken words (the narrator speaks about 2.4 words a second). The times are a guide.
+
+| Step                                        | When       | What happens, sentence by sentence                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ------------------------------------------- | ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. **The strange true thing**               | 0 to 12 s  | **The hook** (one sentence, at most 12 words): a surprising true claim about something the viewer already knows, over the very thing it names, the same words big on screen. **The anchor** (one or two sentences): what is normal, often the wrong idea everyone holds ("Normally, you can't catch cancer."), then the "but" that makes the hook stranger. **The question, said aloud** (one short sentence, or a player's line): the one question the video answers ("So why doesn't the new body kill it?"). |
+| 2. **What really happened, and the answer** | 12 to 25 s | The story, the experiment or the biology in one or two lines: who, what, where. Then **the answer in a nutshell**: the whole mechanism in one plain sentence ("Because these cells hide from the body's police."). The viewer is never kept waiting for the point; everything after deepens this sentence.                                                                                                                                                                                                      |
+| 3. **The hidden rule, shown**               | 25 to 50 s | Into the world where the rule works. **One metaphor, set up once,** each player given one fixed role in it ("Immune cells are the body's police."). Then **three steps** (four only if they share one shape), each one sentence or two, each caused by the one before and opened by "but", "so" or "then". The viewer's "how?" is asked aloud once and answered in the next sentence.                                                                                                                           |
+| 4. **The turn, at scale**                   | 50 to 62 s | One "but" that turns the same thread: the camera pulls back to many (other animals, a whole population), the cost, or the counter-move; who found it and when. A second movement of the same story, never a new topic.                                                                                                                                                                                                                                                                                          |
+| 5. **The rule**                             | 62 to 75 s | The rule in one sentence a viewer can repeat, in the words the video has already used; where they meet it in their own life; and a last line that **answers the hook in its own words**, widened to wonder, which cannot be read two ways.                                                                                                                                                                                                                                                                      |
+
+The rule's number is not chosen by the writer: write **RULE N** and the studio gives it the next number when the video is made (`knowledge/topics/dilemma-rules.md`).
+
+### Every story in its own world
+
+- **One world per video, at its true scale,** and one camera travelling through it: a city of cells, a coral reef, a trench in 1914, the sky over a standoff. Write where the camera goes after every line.
+- **High stakes:** life, death, the body, war, love, a whole species. Never coins at a table.
+- **The players as guides inside it:** the Cheat, the Copycat and the Saint play the parts (a cancer cell with the Cheat's sly face, the Saint as the cell that keeps the rules) or react to what they see. They never turn the video into a lesson at a desk.
+- **When many play the rule out** (a body, a population), show the count from a real run of the rule, never drawn by hand.
+
+## 3. The cast
+
+At least two of the three, always the same look and voice (`characters/cheat.json`, `saint.json`, `copycat.json`, `trainer.json`):
+
+- **The Cheat** takes and keeps; charming about it.
+- **The Saint** gives, always, even when it costs her.
+- **The Copycat** does to you whatever you did to him last time.
+- **The Trainer** runs the games and tells the camera the truth. He is the narrator (his voice, `voices/trainer.json`); he can appear setting up a game.
+- **You**, the silent figure in the green cap, stands for the viewer when the viewer is asked to choose.
+
+Because the three always play the same way, the viewer learns them: use it. "Guess who wins this time" is a hook every video can use once. They may say a short line in their own voice when it makes a moment land (a few per video at most).
+
+## 4. How every line is written
+
+1. **Full sentences.** Never a fragment such as "Cells. Thirty trillion."
+2. **One step to a line, and that step is what its picture shows.** If a line needs two pictures, it is two lines.
+3. **Name the thing being shown in the first few words,** so the picture never waits empty while the line gets going, and name every thing that appears ("cell", "vessel", "trench").
+4. **Every number says what it counts and how big that is in everyday terms:** "thirty trillion cells, more than the stars in our galaxy".
+5. **Say numbers the way people say them** ("about thirty", "more than half"); the picture shows them as figures.
+6. **One idea to a sentence,** up to about 18 words; a line takes about 2 to 6 seconds to say.
+7. **Every "it", "they" and "this" has an owner** the viewer has just heard.
+8. **Join the steps with "so", "but" and "because",** so each step is caused by the one before.
+9. **Short sentences, a comma where the narrator breathes,** and one stressed word per line in _asterisks_ for the captions.
+10. **Delivery notes in curly brackets** where they matter: `{slower}`, `{pause before "nothing"}`, `{lean on "never"}`, `{almost a whisper}`. A reveal is said slower than the build-up before it.
+11. **Humour that grows out of the topic,** once or twice in a Short: a look from the Cheat, a deadpan line, the Saint's tiny protest.
+12. **A pause before the twist,** and the music drops there: mark `[DROP]` before that line.
+13. **Call every living thing what it is.** Amoebae are not animals, a virus is not alive in the usual sense, a whale is not a fish. If the right word is hard, say what it does ("a single cell living alone in the soil").
+14. **A word a stranger may not know is swapped for an everyday one** ("blow away like seeds", not "drift away as spores"), and the picture can label the real word.
+15. **Set up every word the twist needs before the twist.** If the turn is about families, the word "family" is heard earlier ("When families mix..."), never "a mixed crowd" with nothing to be mixed.
+16. **Answer the question for the real world.** If the video asks why something happens in nature, the answer is about nature, not only about a lab ("in the wild, nine crowds in ten are one family").
+17. **But and so, never "and then."** Every line is joined to the one before by cause ("so", "because", "which means") or push-back ("but"). If a line only follows ("and then"), cut it or rewrite it. Every link of the chain is said aloud; none is left for the viewer to fill in.
+18. **A new word arrives as the answer to a problem, its job before its name** ("the body's police, immune cells"), or with its meaning in the same sentence. Never the word first and its meaning later. At most about three new words in a Short.
+19. **One metaphor, kept to the end.** Set it up once in plain words, give each thing one fixed role in it, use it the same way every time, and let the last line come back to it. Pull it back to reality once ("Cells don't want anything; they just follow their programming.").
+20. **Verbs a person could draw:** "jumps from dog to dog", "stops making its tags", "checks every tag". Never "follow it", "deal with", "handle", "passes" with no how.
+21. **The narrator names a thing before anyone else does.** A player's face or line may make it funny, but "cheaters" is said by the narrator, with what it means, before the rule uses the word.
+22. **Name the wrong idea, then correct it** ("Normally, you can't catch cancer."): viewers who hear their own wrong idea said and knocked down learn about twice as much (Muller, 2008).
+23. No em dashes in anything the viewer reads or hears. No emoji.
+
+## 5. The Short second by second, and the craft
+
+About 75 seconds and 165 to 200 words; the narrator speaks about 2.4 words a second, so keep the pauses short and let the pictures carry the pace. The times in section 2 are a guide, not a stopwatch.
+
+**Mark the beats.** After a line that lands a surprise or a joke, write `[BEAT]` on its own line. The studio holds that picture about two seconds before the next idea; every other line follows on quickly. Four or five beats in a Short at most.
+
+**When things appear, written into every `[SHOW]`:** the `on:` word is an early word of the line, the first word that names the thing ("the slug grows a tower": on "slug", not "tower"). A thing that arrives on the last word lands as the line ends and the picture moves on before it is seen. The first picture of every line is named in its first few words.
+
+**The camera, written into every `[SHOW]`:**
+
+- **One camera travels through one world.** It moves to the next thing being said, then rests for 2 to 4 seconds, with a new picture every 2 to 5 seconds (wide, then close, then wider again). There are only two or three hard cuts in a Short, each at a complete change of subject.
+- **Change size through things, not cuts:** a lens opens on the thing being named and takes the camera inside (the skin, then the cells, then one cell), or a close-up shrinks back into a circle that lands in the next picture.
+- **The pull-back at the twist:** from one cell or one soldier out to millions, the same rule everywhere.
+- **Small labels** name each new thing as it is said; big words only in the opening.
+
+**A toolbox, not a recipe.** Pick only what this story needs, and never build two Shorts in a row the same way:
+
+- **A gauge,** only when something in the story really counts, fills or drains (cells dividing, cod left in the sea, days until the deadline). Most Shorts have none.
+- **Signposts said out loud** at the big turns ("Here's the strange part.", "But the body has a defence."), in words that fit this story.
+- **Faces on things** (a cell with the Cheat's sly grin), and a small gag by a player where the story gives one.
+- **A colour for each part,** matched to its mood: calm for the body at peace, red and hot when the cheater spreads.
+
+**How the first ten seconds go** (from Kurzgesagt's own openings, `knowledge/playbooks/kurzgesagt-study.md`, 2026-11-08):
+
+1. **The first line starts from something the viewer already knows,** most often "you" and "your body", and makes a surprising true claim about it ("Every second of your life, you are under attack."; "Almost every cell in your body gave up its own future for you."). Never a fraction, a number or a creature the viewer has never met as the first thing: "A fifth of these cells die so the rest can live." over a glowing tower told a scroller neither what they were watching nor why they should care (Biku, 2026-11-09).
+2. **The first picture is that very thing,** already on screen as the line begins, and a stranger recognises it at once (a body made of glowing cells, a city, the Earth): never a lead-in to it (no road, no hand on a leaf, no cloud of dots that only later becomes the thing, no "imagine"), and never something they cannot name.
+3. **The second line turns the question toward the story** or makes it bigger, so the viewer knows what they are about to watch ("It does that all the time."; "To see why, watch what these tiny cells do when they starve.").
+4. **Then the question or the paradox,** said or shown; only then does the camera go into the small world.
+
+A stranger who sees only the first three seconds, with the sound off, should know what the video is about; one who hears the first line should have a question they want answered. The strange creature, the number and the fraction come after, as the answer begins.
+
+**A story, not a list.**
+
+- **Open one question** the viewer cares about in the first ten seconds, and answer it only at the twist.
+- **Give the viewer one thing to check for themselves** ("you have a cut on your hand right now; it is healing because your cells keep the rules").
+- **One moment of feeling** that a viewer will repeat to a friend.
+- **A last line that answers the first,** said as a plain sentence, then widens to wonder.
+
+**The look is the studio's.** You do not need to describe the drawing style; describe what is in the picture, where the camera goes and what changes.
+
+## 6. What to give back
+
+1. **THE PACKAGE** (section 0).
+2. **THE WORLD:** where the camera travels and at what scale; **NEEDS DRAWING:** anything the studio may not have yet.
+3. **THE SCRIPT,** under the five step names, each line as:
+
+   `NARRATOR: the line, with one *stressed* word. {delivery note, if any}`
+   `[SHOW: what we see and where the camera goes | on: the word it happens on]`
+
+   and `[BEAT]` or `[DROP]` on their own lines where they belong.
+
+   A cast line is written `CHEAT: ...` (or SAINT, COPYCAT, TRAINER).
+
+4. **SOURCES:** each with who, what, where published and the year, how sure (sure / fairly sure), and what the video simplifies.
+5. **THE CHECK** (section 7).
+6. **YOUTUBE:** the title, two lines of description with the source, and five hashtags; **FACEBOOK CAPTION:** two lines ending on a question viewers will answer.
+
+## 7. The check, before it is handed over
+
+The studio checks every script again before building, and nothing is built under 9 (`script-check.md` in the run).
+
+**The stranger test, line by line.** Read only the words, in order, once each, as someone who has never heard of the topic and is scrolling with half their attention: not the pictures, not the sources, not the plan. Never fill a gap with what you know; if the line does not say it, the stranger does not hear it. For every line write what a stranger hears from it, in the stranger's own words (a question they are left with counts), and mark it if: a line raises a "how?" or "who?" that no later line answers; a verb or an ending is too vague to picture ("follow it", "unnoticed"); the narrator uses a name for something it has not yet given that name (the Cheat's face is not the narrator calling the cells "cheaters"); the last line could be read two ways; it uses a word not yet explained; an "it", "they" or "this" could point at two things; a step is missing from the line before; a number has no sense of size; it holds two ideas or runs past about 18 words; it only makes sense with a picture that is not described; it calls a living thing by the wrong name; it uses a word the twist needs that was never set up. Rewrite every marked line.
+
+**The structure test.** Answer yes to all six or rewrite (the spine, `knowledge/playbooks/explainer-scripts.md`):
+
+1. Is the one question asked aloud by about 15 seconds (or is it the hook itself), and does the last line answer exactly that question?
+2. Is the answer given in one plain sentence by about a third of the way in?
+3. Is every line joined to the one before by "but" or "so" (or a question and its answer), with no "and then" and no missing link?
+4. Three steps (four at most if they share a shape), one turn, at most about three new words, each with its job before its name?
+5. One metaphor, set up once, used the same way to the end?
+6. Is the wrong idea viewers hold said and knocked down?
+
+**The not-random test.** Answer yes to all nine or rewrite:
+
+1. Could a stranger say in one sentence what the video was about?
+2. Are the five steps there, in order?
+3. Does the rule play out in its own world, where the viewer can watch it work?
+4. Is everything on screen true, or plainly the cast acting it?
+5. Does the last line answer the first?
+6. Does every `[SHOW]` say where the camera goes, with no more than three hard cuts and a new picture every 2 to 5 seconds?
+7. Are there at most five `[BEAT]` marks, one `[DROP]` before the twist, and 165 to 200 words?
+8. Does the first line start from something the viewer already knows (most often their own body), make a surprising true claim about it over the very thing it names, and leave a question to stay for, so that the first three seconds say what the video is about?
+9. Is every `on:` word early in its line, and is the question the video asks answered for the real world?
+
+**The nine scores (1 to 10), every one 9 or more:** hook, clarity, story, the rule shown (with the sound off, could you follow the rule from the pictures?), surprise, feeling, ending, pacing, narration (it sounds like a person talking when read aloud). Give the scores with one line on the weakest. Clarity cannot be 9 while any line is still marked in the stranger test.
+
+## 8. The long-video edition (only when LENGTH says "long video")
+
+8 to 12 minutes, 1,100 to 1,700 words, built from chapters of about a minute. Each chapter opens on its own strange moment, so any chapter can be cut out as a Short, and each ends on its rule; the video ends on the rule that ties them together. Five kinds:
+
+1. **The tournament:** a real contest of ways to play, replayed with the cast (Axelrod's computer tournaments of 1980); the viewer guesses the winner before each round.
+2. **One big true story, told in full:** a truce, a standoff, a collapse, with the game shown at each turn.
+3. **The hopeful answer:** the people who solved a dilemma everyone said was hopeless (Elinor Ostrom's commons).
+4. **Games you play every day:** five or six rules from earlier Shorts, joined by one thread.
+5. **The big question:** why anything cooperates at all, from cells to countries.
+
+## INPUTS
+
+- **TOPIC:** The Cancer That Outlived Its Dog
+- **LENGTH:** Short (about 75 seconds, 165 to 200 words). Change it to "long video" only for a long video.
+- **EARLIER VIDEOS AND THEIR RULES:** (so nothing repeats; the list is in `knowledge/topics/dilemma-rules.md`)
+  NOTES:
+  World and way in: Nature. The scale of things.
+  Title: The Cancer That Outlived Its Dog
+  Thumbnail: A dog and a Tasmanian devil sharing one red cell. Words: "IT JUMPED BODIES"
+  Strange moment: "A dog died thousands of years ago. Its cancer never did."
+  True story: Normally a cancer dies with the animal that carries it. In dogs, one cancer started in a single long-dead dog and now spreads from dog to dog. Tasmanian devils have a second one, passed on by biting, which has killed most of the wild population.
+  Hidden rule: A cell that breaks the body's rules can become a species of its own if it finds a way to travel. Game: cheating and catching cheaters, an arms race.
+  The world: Camera moves from a devil's bitten face down into the tumour, one cell, then pulls back over a map of the island dwindling. Studio draws: dog, devil, tumour cell, immune cell.
+  Players: Cheat = the tumour. Saint = the immune cell that must police. Copycat = healthy devils evolving the answer.
+  Five steps: (1) a cancer older than the dog's whole breed history (use a range, see below); (2) how it spreads, by contact; (3) the rule: cheater cells that learn to hide from police; (4) the pull-back: it has happened in clams too, and the devils are fighting back; (5) the rule.
+  The twist at scale: Cancers that jumped bodies are known in dogs, devils and several clam species, so this is not one freak.
+  The rule: "Every body is a team that must police its own cheaters, and cheaters keep adapting."
+  What it means for you: Your body polices rogue cells daily; this is what happens when the police fail.
+  Facts and sources: Pearse and Swift, Nature, 2006: the devil tumour is clonal (sure). Murchison and others, Science, 2014: dog tumour genome, from a single ancient dog (sure). Age estimate varies: thousands of years, with figures from about 4,000 to 11,000 across studies (say "thousands", fairly sure). Epstein and others, Nature Communications, 2016: devils are evolving a response (fairly sure). Metzger and others, Nature, 2016: transmissible cancers in clams (fairly sure).
+  Three comments: "So cancer can be a parasite?" / "My dog's fine, right?" / "Devils evolving back is the best news I've seen all week."
+  Long-video note: Yes. Add the clams, the immune arms race and the devil recovery research.
+  Scores: 1:4 2:5 3:5 4:5 5:4 6:4 7:5 8:4 9:4 10:4 11:5 12:5 13:5 14:5

@@ -27,6 +27,9 @@ Apply these in refine and original modes, and to shot planning in every mode.
 7. **Faces carry the feeling.** Every shot with a character names the expression it needs.
 8. **Pay off what the opening promised,** and end on a line worth remembering.
 9. **Factual formats stay accurate.** Every claim is traceable to a saved source.
+10. **The spine (every script, Biku, 2026-11-11):** the hook; what is normal and the "but"; the one question said aloud early; in an explainer, the point in one plain sentence by about a third of the way in; three steps, each caused by the one before; one turn; a close that answers the hook. Each line joined to the last by "but" or "so", never "and then"; a new word's job before its name; verbs a person could draw. The research and the check are in `knowledge/playbooks/explainer-scripts.md`; a format's own guide in `prompts/` says how it fits its shapes.
+11. **The stranger test is done as a real stranger:** only the words, once each, never filling a gap with what you know.
+12. **Good first, length second (every script, Biku, 2026-11-14):** "just don't cut the words to fit the time duration. The scripts should genuinely be good." A word count is a guide: never leave out a step, a who or a why to meet it. If a script runs long, take out a whole idea it can do without, never a link in the chain. Then tighten without cutting: each step said once, in the fewest plain words that say it whole. Someone speaks only once the viewer knows who they are. When a question is asked about one thing and answered inside another, say they work the same way. In a script past a minute, keep a question open across the middle.
 
 Also: no em dashes in anything a viewer reads or hears written down (ground rule 14). Mark the one word a caption should stress with asterisks, at most one or two a line.
 

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "video": "moon-tilt-part-1-9x16-v4.mp4",
+  "stills": {
+    "s01": "ok",
+    "s02": "ok",
+    "s03": "ok",
+    "s04": "ok",
+    "s05": "ok",
+    "s06": "ok",
+    "s07": "ok",
+    "s08": "ok",
+    "s09": "ok",
+    "s10": "ok",
+    "s11": "ok",
+    "s12": "ok",
+    "s13": "ok",
+    "s14": "ok",
+    "s15": "ok",
+    "s16": "ok",
+    "s17": "ok"
+  },
+  "strips": {},
+  "playbook": "ok",
+  "fixed": [
+    "Rebuilt after Biku (2026-11-19: \"it seems like an image turned to video ... way too unimmersive\"): every line its own place: the Moon close in front, two scientists, a spinning top beside the Earth, a tree through the seasons, the camera beside the Earth round the Sun, a classroom globe that floats away, a 1993 office.",
+    "v3: the trip round the Sun and the tree never reached winter before their shots ended: both start at the start of their shot and run faster.",
+    "v1: the degree counter was cut off at the right edge in the close shots and sat on the ? of the fans: moved to the left of the axis top.",
+    "v1: the Earth going round the Sun touched the left edge: the orbit drawn smaller and the Earth bigger.",
+    "v1: a 3.5 s stretch with the picture nearly still: the Earth turns faster and the camera drifts more while it rests.",
+    "Stills: the Moon hid behind the title in the first frame (moved to the lower right); the second title line typed itself in (only TAKE AWAY THE MOON kept); the thread from the Moon made the axis look bent (it now meets the Earth)."
+  ],
+  "notes": [
+    "Looked at: the still sheets, then one frame a second across v3, and frames at 15.8, 16.6, 19.6 and 20.6 s of v4."
+  ]
+}

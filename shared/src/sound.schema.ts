@@ -47,6 +47,11 @@ export const SFX_NAMES = [
   'boom',
   'hum',
   'thunder',
+  'thunder-close',
+  'alarm',
+  'rocket',
+  'fire',
+  'sand',
   'rewind',
   'river',
   'waves',
@@ -63,6 +68,11 @@ export const SFX_NAMES = [
   'paper',
   'coins',
   'bubbles',
+  'glint',
+  'swish',
+  'bloom',
+  'dream',
+  'rise',
 ] as const;
 export type SfxName = (typeof SFX_NAMES)[number];
 
@@ -85,6 +95,11 @@ export const AMBIENT_SFX: readonly SfxName[] = [
   'cafe',
   'home',
   'office',
+  'dream',
+  'rocket',
+  'fire',
+  'sand',
+  'alarm',
 ];
 
 /** Loudness every finished sound track is mastered to. Lessons can never loosen these. */
@@ -127,6 +142,15 @@ export const MUSIC_PALETTES = [
   'bright',
 ] as const;
 export type MusicPalette = (typeof MUSIC_PALETTES)[number];
+/**
+ * How a video's music is played (2026-10-25, Biku: What's the Catch?'s background sounds were
+ * "kids like ... random rhythms, with no immersion; it should be there but it should blend"):
+ * band, the moods as written, with their tunes and beats; atmos, the same moods as slow pads, a
+ * drone and a few soft notes, with no beat, and the soft sounds (glint, swish, bloom) in place
+ * of pops and cartoon hits.
+ */
+export const MUSIC_STYLES = ['band', 'atmos', 'cinema'] as const;
+export type MusicStyle = (typeof MUSIC_STYLES)[number];
 
 /**
  * How a video's sound is handled: a Short (`short`) opens on a hit, its music a little quicker
@@ -148,6 +172,7 @@ export const scoreSchema = z
     tempo: z.number().min(0.8).max(1.25).default(1),
     palette: z.enum(MUSIC_PALETTES).default('own'),
     profile: z.enum(SOUND_PROFILES).default('long'),
+    style: z.enum(MUSIC_STYLES).default('band'),
   })
   .strict();
 export type Score = z.infer<typeof scoreSchema>;

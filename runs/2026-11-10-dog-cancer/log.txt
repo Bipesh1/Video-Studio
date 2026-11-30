@@ -1,0 +1,337 @@
+2026-11-10T14:12:55.124Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T14:12:55.132Z  part 1  voice: start
+2026-11-10T14:29:08.797Z  part 1    voice.wav: 37.63 s, 101 words, timings from estimated, -17.14 LUFS
+2026-11-10T14:29:08.798Z  part 1  voice: done in 973.7 s
+2026-11-10T14:29:08.800Z  part 1  time: start
+2026-11-10T14:29:08.840Z  part 1    13 shots over 37.6 s: shortest 1.4 s, longest 4.5 s
+2026-11-10T14:29:08.841Z  part 1    note: shot "s01" is 4.4 s long, a little over the 4 s a shot should take
+2026-11-10T14:29:08.842Z  part 1    note: shot "s10" is 4.5 s long, a little over the 4 s a shot should take
+2026-11-10T14:29:08.843Z  part 1  time: done in 0.0 s
+2026-11-10T14:29:08.845Z  part 1  sound: start
+2026-11-10T14:29:52.088Z  part 1    F:\Video Studio\runs\2026-11-10-dog-cancer\part-1\audio\mix.wav: 37.63 s, -14.01 LUFS, true peak -1.26 dB, 3 music moods, 31 effects, music -31.4 dB under the voice
+2026-11-10T14:29:52.090Z  part 1  sound: done in 43.2 s
+2026-11-10T14:30:25.273Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T14:30:25.278Z  part 1  stills: start
+2026-11-10T14:30:25.375Z  part 1  bundle: start
+2026-11-10T14:31:39.755Z  part 1  bundle: done in 74.4 s
+2026-11-10T14:32:46.145Z  part 1    13 stills in runs\2026-11-10-dog-cancer\part-1\stills\9x16
+2026-11-10T14:32:46.894Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-10T14:32:49.019Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-10T14:32:49.431Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-2.png (1 shots, 1 rows)
+2026-11-10T14:32:49.432Z  part 1  stills: done in 144.2 s
+2026-11-10T14:34:56.612Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T14:34:56.616Z  part 1  stills: start
+2026-11-10T14:34:56.667Z  part 1  bundle: start
+2026-11-10T14:35:15.351Z  part 1  bundle: done in 18.7 s
+2026-11-10T14:36:15.521Z  part 1    13 stills in runs\2026-11-10-dog-cancer\part-1\stills\9x16
+2026-11-10T14:36:16.375Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-10T14:36:19.154Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-10T14:36:19.660Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-2.png (1 shots, 1 rows)
+2026-11-10T14:36:19.661Z  part 1  stills: done in 83.0 s
+2026-11-10T14:37:51.755Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T14:37:51.760Z  part 1  stills: start
+2026-11-10T14:37:51.810Z  part 1  bundle: start
+2026-11-10T14:38:09.647Z  part 1  bundle: done in 17.8 s
+2026-11-10T14:39:06.775Z  part 1    13 stills in runs\2026-11-10-dog-cancer\part-1\stills\9x16
+2026-11-10T14:39:07.679Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-10T14:39:10.634Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-10T14:39:11.134Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-2.png (1 shots, 1 rows)
+2026-11-10T14:39:11.136Z  part 1  stills: done in 79.4 s
+2026-11-10T14:40:27.300Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T14:40:27.305Z  part 1  stills: start
+2026-11-10T14:40:27.364Z  part 1  bundle: start
+2026-11-10T14:40:46.132Z  part 1  bundle: done in 18.8 s
+2026-11-10T14:41:45.212Z  part 1    13 stills in runs\2026-11-10-dog-cancer\part-1\stills\9x16
+2026-11-10T14:41:46.054Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-10T14:41:48.963Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-10T14:41:49.457Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-2.png (1 shots, 1 rows)
+2026-11-10T14:41:49.458Z  part 1  stills: done in 82.2 s
+2026-11-10T14:43:21.747Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T14:43:21.751Z  part 1  preview: start
+2026-11-10T14:43:21.804Z  part 1  bundle: start
+2026-11-10T14:43:40.601Z  part 1  bundle: done in 18.8 s
+2026-11-10T14:51:55.856Z  part 1    runs\2026-11-10-dog-cancer\part-1\preview\dog-cancer-part-1-9x16-preview-v1.mp4: 37.63 s of video, 540x960, in 489.0 s (12.99 s per video second)
+2026-11-10T14:51:55.863Z  part 1    runs\2026-11-10-dog-cancer\part-1\preview\dog-cancer-part-1-9x16-preview-v1.srt
+2026-11-10T14:51:55.880Z  part 1  preview: done in 514.1 s
+2026-11-10T14:53:32.361Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T14:53:32.363Z  part 1  video: start
+2026-11-10T14:53:32.387Z  part 1  bundle: start
+2026-11-10T14:53:48.316Z  part 1  bundle: done in 15.9 s
+2026-11-10T15:02:00.365Z  part 1    runs\2026-11-10-dog-cancer\part-1\out\dog-cancer-part-1-9x16-v1.mp4: 37.63 s of video, 1080x1920, in 488.2 s (12.97 s per video second)
+2026-11-10T15:02:00.371Z  part 1    runs\2026-11-10-dog-cancer\part-1\out\dog-cancer-part-1-9x16-v1.srt
+2026-11-10T15:02:00.388Z  part 1  video: done in 508.0 s
+2026-11-10T15:03:23.952Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T15:03:23.954Z  part 1  time: start
+2026-11-10T15:03:23.959Z  part 1    13 shots over 37.6 s: shortest 1.4 s, longest 4.5 s
+2026-11-10T15:03:23.959Z  part 1    note: shot "s01" is 4.4 s long, a little over the 4 s a shot should take
+2026-11-10T15:03:23.960Z  part 1    note: shot "s10" is 4.5 s long, a little over the 4 s a shot should take
+2026-11-10T15:03:23.960Z  part 1  time: done in 0.0 s
+2026-11-10T15:03:27.685Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T15:03:27.687Z  part 1  video: start
+2026-11-10T15:03:27.705Z  part 1  bundle: start
+2026-11-10T15:03:47.800Z  part 1  bundle: done in 20.1 s
+2026-11-10T15:10:55.822Z  part 1    runs\2026-11-10-dog-cancer\part-1\out\dog-cancer-part-1-9x16-v2.mp4: 37.63 s of video, 1080x1920, in 425.5 s (11.31 s per video second)
+2026-11-10T15:10:55.827Z  part 1    runs\2026-11-10-dog-cancer\part-1\out\dog-cancer-part-1-9x16-v2.srt
+2026-11-10T15:10:55.844Z  part 1  video: done in 448.2 s
+2026-11-10T15:12:00.433Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T15:12:00.434Z  part 1  video: start
+2026-11-10T15:12:00.454Z  part 1  bundle: start
+2026-11-10T15:12:19.363Z  part 1  bundle: done in 18.9 s
+2026-11-10T15:19:43.748Z  part 1    runs\2026-11-10-dog-cancer\part-1\out\dog-cancer-part-1-9x16-v3.mp4: 37.63 s of video, 1080x1920, in 441.2 s (11.72 s per video second)
+2026-11-10T15:19:43.752Z  part 1    runs\2026-11-10-dog-cancer\part-1\out\dog-cancer-part-1-9x16-v3.srt
+2026-11-10T15:19:43.766Z  part 1  video: done in 463.3 s
+2026-11-10T15:57:52.267Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T15:57:52.268Z  part 1  stills: start
+2026-11-10T15:57:52.284Z  part 1  bundle: start
+2026-11-10T15:58:11.356Z  part 1  bundle: done in 19.1 s
+2026-11-10T15:58:33.462Z  part 1    13 stills in runs\2026-11-10-dog-cancer\part-1\stills\9x16
+2026-11-10T15:58:33.814Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-10T15:58:35.084Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-10T15:58:35.290Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-2.png (1 shots, 1 rows)
+2026-11-10T15:58:35.290Z  part 1  stills: done in 43.0 s
+2026-11-10T15:59:50.015Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T15:59:50.016Z  part 1  stills: start
+2026-11-10T15:59:50.033Z  part 1  bundle: start
+2026-11-10T16:00:09.101Z  part 1  bundle: done in 19.1 s
+2026-11-10T16:00:32.252Z  part 1    13 stills in runs\2026-11-10-dog-cancer\part-1\stills\9x16
+2026-11-10T16:00:32.614Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-10T16:00:33.923Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-10T16:00:34.127Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-2.png (1 shots, 1 rows)
+2026-11-10T16:00:34.127Z  part 1  stills: done in 44.1 s
+2026-11-10T16:01:12.597Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T16:01:12.598Z  part 1  stills: start
+2026-11-10T16:01:12.616Z  part 1  bundle: start
+2026-11-10T16:01:31.329Z  part 1  bundle: done in 18.7 s
+2026-11-10T16:01:54.957Z  part 1    13 stills in runs\2026-11-10-dog-cancer\part-1\stills\9x16
+2026-11-10T16:01:55.317Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-10T16:01:56.612Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-10T16:01:56.820Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-2.png (1 shots, 1 rows)
+2026-11-10T16:01:56.820Z  part 1  stills: done in 44.2 s
+2026-11-10T16:02:43.747Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T16:02:43.748Z  part 1  time: start
+2026-11-10T16:02:43.752Z  part 1    13 shots over 37.6 s: shortest 1.4 s, longest 4.5 s
+2026-11-10T16:02:43.752Z  part 1    note: shot "s01" is 4.4 s long, a little over the 4 s a shot should take
+2026-11-10T16:02:43.753Z  part 1    note: shot "s10" is 4.5 s long, a little over the 4 s a shot should take
+2026-11-10T16:02:43.753Z  part 1  time: done in 0.0 s
+2026-11-10T16:02:43.753Z  part 1  sound: start
+2026-11-10T16:02:51.780Z  part 1    F:\Video Studio\runs\2026-11-10-dog-cancer\part-1\audio\mix.wav: 37.63 s, -14.01 LUFS, true peak -1.26 dB, 3 music moods, 31 effects, music -31.4 dB under the voice
+2026-11-10T16:02:51.781Z  part 1  sound: done in 8.0 s
+2026-11-10T16:02:51.781Z  part 1  video: start
+2026-11-10T16:02:51.805Z  part 1  bundle: start
+2026-11-10T16:03:13.013Z  part 1  bundle: done in 21.2 s
+2026-11-10T16:12:36.787Z  part 1    runs\2026-11-10-dog-cancer\part-1\out\dog-cancer-part-1-9x16-v4.mp4: 37.63 s of video, 1080x1920, in 560.0 s (14.88 s per video second)
+2026-11-10T16:12:36.793Z  part 1    runs\2026-11-10-dog-cancer\part-1\out\dog-cancer-part-1-9x16-v4.srt
+2026-11-10T16:12:36.810Z  part 1  video: done in 585.0 s
+2026-11-10T16:15:17.164Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T16:15:17.167Z  part 1  stills: start
+2026-11-10T16:15:17.192Z  part 1  bundle: start
+2026-11-10T16:15:38.911Z  part 1  bundle: done in 21.7 s
+2026-11-10T16:16:14.229Z  part 1    13 stills in runs\2026-11-10-dog-cancer\part-1\stills\9x16
+2026-11-10T16:16:14.786Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-10T16:16:17.078Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-10T16:16:17.382Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-2.png (1 shots, 1 rows)
+2026-11-10T16:16:17.382Z  part 1  stills: done in 60.2 s
+2026-11-10T16:16:34.497Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T16:16:34.499Z  part 1  video: start
+2026-11-10T16:16:34.516Z  part 1  bundle: start
+2026-11-10T16:16:41.411Z  part 1  bundle: done in 6.9 s
+2026-11-10T16:26:25.752Z  part 1    runs\2026-11-10-dog-cancer\part-1\out\dog-cancer-part-1-9x16-v5.mp4: 37.63 s of video, 1080x1920, in 577.5 s (15.35 s per video second)
+2026-11-10T16:26:25.757Z  part 1    runs\2026-11-10-dog-cancer\part-1\out\dog-cancer-part-1-9x16-v5.srt
+2026-11-10T16:26:25.773Z  part 1  video: done in 591.3 s
+2026-11-10T16:28:35.055Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T16:28:35.057Z  part 1  stills: start
+2026-11-10T16:28:35.085Z  part 1  bundle: start
+2026-11-10T16:28:58.354Z  part 1  bundle: done in 23.3 s
+2026-11-10T16:30:15.602Z  part 1    13 stills in runs\2026-11-10-dog-cancer\part-1\stills\9x16
+2026-11-10T16:30:16.964Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-10T16:30:21.899Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-10T16:30:22.785Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-2.png (1 shots, 1 rows)
+2026-11-10T16:30:22.786Z  part 1  stills: done in 107.7 s
+2026-11-10T16:30:44.635Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T16:30:44.639Z  part 1  video: start
+2026-11-10T16:30:44.693Z  part 1  bundle: start
+2026-11-10T16:30:56.897Z  part 1  bundle: done in 12.2 s
+2026-11-10T20:22:31.562Z  part 1  part 1 of 2, 9:16: 3 scenes, 13 shots
+2026-11-10T20:22:31.571Z  part 1  video: start
+2026-11-10T20:22:31.913Z  part 1  bundle: start
+2026-11-10T20:22:59.693Z  part 1  bundle: done in 27.8 s
+2026-11-10T20:33:20.420Z  part 1    runs\2026-11-10-dog-cancer\part-1\out\dog-cancer-part-1-9x16-v6.mp4: 37.63 s of video, 1080x1920, in 609.0 s (16.18 s per video second)
+2026-11-10T20:33:20.425Z  part 1    runs\2026-11-10-dog-cancer\part-1\out\dog-cancer-part-1-9x16-v6.srt
+2026-11-10T20:33:20.488Z  part 1  video: done in 648.9 s
+2026-11-10T20:41:47.222Z  part 2  part 2 of 2, 9:16: 3 scenes, 14 shots
+2026-11-10T20:41:47.228Z  part 2  voice: start
+2026-11-10T20:52:29.123Z  part 2    voice.wav: 36.60 s, 100 words, timings from heard, -17.2 LUFS
+2026-11-10T20:52:29.162Z  part 2  voice: done in 641.9 s
+2026-11-10T20:52:29.162Z  part 2  time: start
+2026-11-10T20:52:29.218Z  part 2    14 shots over 36.6 s: shortest 1.6 s, longest 5.1 s
+2026-11-10T20:52:29.218Z  part 2    note: shot "s27" is 5.1 s long, a little over the 4 s a shot should take
+2026-11-10T20:52:29.219Z  part 2  time: done in 0.1 s
+2026-11-10T20:52:29.219Z  part 2  sound: start
+2026-11-10T20:52:53.511Z  part 2    F:\Video Studio\runs\2026-11-10-dog-cancer\part-2\audio\mix.wav: 36.60 s, -14.02 LUFS, true peak -1.21 dB, 3 music moods, 31 effects, music -31.5 dB under the voice
+2026-11-10T20:52:53.512Z  part 2  sound: done in 24.3 s
+2026-11-10T21:00:31.273Z  part 2  part 2 of 2, 9:16: 3 scenes, 14 shots
+2026-11-10T21:00:31.274Z  part 2  stills: start
+2026-11-10T21:00:31.299Z  part 2  bundle: start
+2026-11-10T21:01:00.972Z  part 2  bundle: done in 29.7 s
+2026-11-10T21:01:31.779Z  part 2    14 stills in runs\2026-11-10-dog-cancer\part-2\stills\9x16
+2026-11-10T21:01:32.146Z  part 2    runs\2026-11-10-dog-cancer\part-2\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-10T21:01:33.424Z  part 2    runs\2026-11-10-dog-cancer\part-2\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-10T21:01:33.730Z  part 2    runs\2026-11-10-dog-cancer\part-2\stills\sheet-9x16-2.png (2 shots, 1 rows)
+2026-11-10T21:01:33.730Z  part 2  stills: done in 62.5 s
+2026-11-10T21:03:03.495Z  part 2  part 2 of 2, 9:16: 3 scenes, 14 shots
+2026-11-10T21:03:03.496Z  part 2  stills: start
+2026-11-10T21:03:03.518Z  part 2  bundle: start
+2026-11-10T21:03:23.244Z  part 2  bundle: done in 19.7 s
+2026-11-10T21:03:52.500Z  part 2    14 stills in runs\2026-11-10-dog-cancer\part-2\stills\9x16
+2026-11-10T21:03:52.882Z  part 2    runs\2026-11-10-dog-cancer\part-2\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-10T21:03:54.185Z  part 2    runs\2026-11-10-dog-cancer\part-2\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-10T21:03:54.528Z  part 2    runs\2026-11-10-dog-cancer\part-2\stills\sheet-9x16-2.png (2 shots, 1 rows)
+2026-11-10T21:03:54.529Z  part 2  stills: done in 51.0 s
+2026-11-10T21:04:14.272Z  part 2  part 2 of 2, 9:16: 3 scenes, 14 shots
+2026-11-10T21:04:14.274Z  part 2  video: start
+2026-11-10T21:04:14.291Z  part 2  bundle: start
+2026-11-10T21:04:27.525Z  part 2  bundle: done in 13.2 s
+2026-11-10T21:14:32.908Z  part 2    runs\2026-11-10-dog-cancer\part-2\out\dog-cancer-part-2-9x16-v1.mp4: 36.60 s of video, 1080x1920, in 601.6 s (16.44 s per video second)
+2026-11-10T21:14:32.912Z  part 2    runs\2026-11-10-dog-cancer\part-2\out\dog-cancer-part-2-9x16-v1.srt
+2026-11-10T21:14:32.963Z  part 2  video: done in 618.7 s
+2026-11-10T21:15:54.292Z  part 2  part 2 of 2, 9:16: 3 scenes, 14 shots
+2026-11-10T21:15:54.294Z  part 2  time: start
+2026-11-10T21:15:54.298Z  part 2    14 shots over 36.6 s: shortest 1.6 s, longest 5.1 s
+2026-11-10T21:15:54.298Z  part 2    note: shot "s27" is 5.1 s long, a little over the 4 s a shot should take
+2026-11-10T21:15:54.298Z  part 2  time: done in 0.0 s
+2026-11-10T21:15:54.298Z  part 2  sound: start
+2026-11-10T21:16:09.015Z  part 2    F:\Video Studio\runs\2026-11-10-dog-cancer\part-2\audio\mix.wav: 36.60 s, -14.02 LUFS, true peak -1.21 dB, 3 music moods, 32 effects, music -31.5 dB under the voice
+2026-11-10T21:16:09.016Z  part 2  sound: done in 14.7 s
+2026-11-10T21:16:09.016Z  part 2  video: start
+2026-11-10T21:16:09.037Z  part 2  bundle: start
+2026-11-10T21:16:29.582Z  part 2  bundle: done in 20.5 s
+2026-11-10T21:26:59.834Z  part 2    runs\2026-11-10-dog-cancer\part-2\out\dog-cancer-part-2-9x16-v2.mp4: 36.60 s of video, 1080x1920, in 627.9 s (17.15 s per video second)
+2026-11-10T21:26:59.843Z  part 2    runs\2026-11-10-dog-cancer\part-2\out\dog-cancer-part-2-9x16-v2.srt
+2026-11-10T21:26:59.896Z  part 2  video: done in 650.9 s
+2026-11-10T21:34:31.507Z  output  9:16 full video:
+2026-11-11T09:42:32.371Z  part 1  part 1 of 2, 9:16: 3 scenes, 16 shots
+2026-11-11T09:42:32.386Z  part 1  voice: start
+2026-11-11T09:54:49.627Z  part 1    voice.wav: 42.37 s, 124 words, timings from estimated, -17.13 LUFS
+2026-11-11T09:54:49.647Z  part 1  voice: done in 737.3 s
+2026-11-11T09:54:49.648Z  part 1  time: start
+2026-11-11T09:54:49.761Z  part 1    16 shots over 42.4 s: shortest 1.4 s, longest 4.0 s
+2026-11-11T09:54:49.762Z  part 1    note: shot "s14" is only 1.4 s long
+2026-11-11T09:54:49.763Z  part 1  time: done in 0.1 s
+2026-11-11T09:54:49.763Z  part 1  sound: start
+2026-11-11T09:55:25.583Z  part 1    F:\Video Studio\runs\2026-11-10-dog-cancer\part-1\audio\mix.wav: 42.37 s, -14.0 LUFS, true peak -1.27 dB, 3 music moods, 32 effects, music -31.3 dB under the voice
+2026-11-11T09:55:25.584Z  part 1  sound: done in 35.8 s
+2026-11-11T09:55:25.584Z  part 1  stills: start
+2026-11-11T09:55:25.648Z  part 1  bundle: start
+2026-11-11T09:56:21.519Z  part 1  bundle: done in 55.8 s
+2026-11-11T09:58:17.108Z  part 1    16 stills in runs\2026-11-10-dog-cancer\part-1\stills\9x16
+2026-11-11T09:58:18.697Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-11T09:58:22.401Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-11T09:58:23.022Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-2.png (4 shots, 1 rows)
+2026-11-11T09:58:23.023Z  part 1  stills: done in 177.4 s
+2026-11-11T10:00:49.761Z  part 1  part 1 of 2, 9:16: 3 scenes, 16 shots
+2026-11-11T10:00:49.764Z  part 1  time: start
+2026-11-11T10:00:49.776Z  part 1    16 shots over 42.4 s: shortest 1.4 s, longest 4.0 s
+2026-11-11T10:00:49.777Z  part 1    note: shot "s14" is only 1.4 s long
+2026-11-11T10:00:49.778Z  part 1  time: done in 0.0 s
+2026-11-11T10:00:49.778Z  part 1  stills: start
+2026-11-11T10:00:49.812Z  part 1  bundle: start
+2026-11-11T10:01:03.637Z  part 1  bundle: done in 13.8 s
+2026-11-11T10:01:53.257Z  part 1    16 stills in runs\2026-11-10-dog-cancer\part-1\stills\9x16
+2026-11-11T10:01:53.953Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-11T10:01:56.375Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-11T10:01:57.286Z  part 1    runs\2026-11-10-dog-cancer\part-1\stills\sheet-9x16-2.png (4 shots, 1 rows)
+2026-11-11T10:01:57.287Z  part 1  stills: done in 67.5 s
+2026-11-11T10:02:18.611Z  part 1  part 1 of 2, 9:16: 3 scenes, 16 shots
+2026-11-11T10:02:18.612Z  part 1  video: start
+2026-11-11T10:02:18.640Z  part 1  bundle: start
+2026-11-11T10:02:23.749Z  part 1  bundle: done in 5.1 s
+2026-11-11T10:14:14.462Z  part 1    runs\2026-11-10-dog-cancer\part-1\out\dog-cancer-part-1-9x16-v7.mp4: 42.40 s of video, 1080x1920, in 705.9 s (16.65 s per video second)
+2026-11-11T10:14:14.477Z  part 1    runs\2026-11-10-dog-cancer\part-1\out\dog-cancer-part-1-9x16-v7.srt
+2026-11-11T10:14:14.513Z  part 1  video: done in 715.9 s
+2026-11-11T10:21:30.746Z  part 1  part 1 of 2, 9:16: 3 scenes, 16 shots
+2026-11-11T10:21:30.751Z  part 1  time: start
+2026-11-11T10:21:30.770Z  part 1    16 shots over 42.4 s: shortest 1.4 s, longest 4.0 s
+2026-11-11T10:21:30.774Z  part 1    note: shot "s14" is only 1.4 s long
+2026-11-11T10:21:30.777Z  part 1  time: done in 0.0 s
+2026-11-11T10:21:30.778Z  part 1  clip: start
+2026-11-11T10:21:30.849Z  part 1  bundle: start
+2026-11-11T10:22:18.819Z  part 1  bundle: done in 48.0 s
+2026-11-11T10:26:35.207Z  part 1    runs\2026-11-10-dog-cancer\part-1\clips\dog-cancer-part-1-9x16-5-16s-v1.mp4: seconds 5 to 16, in 252.9 s
+2026-11-11T10:26:35.209Z  part 1  clip: done in 304.4 s
+2026-11-11T10:27:02.823Z  part 1  part 1 of 2, 9:16: 3 scenes, 16 shots
+2026-11-11T10:27:02.825Z  part 1  video: start
+2026-11-11T10:27:02.849Z  part 1  bundle: start
+2026-11-11T10:27:19.578Z  part 1  bundle: done in 16.7 s
+2026-11-11T10:40:07.614Z  part 1    runs\2026-11-10-dog-cancer\part-1\out\dog-cancer-part-1-9x16-v8.mp4: 42.40 s of video, 1080x1920, in 764.9 s (18.04 s per video second)
+2026-11-11T10:40:07.700Z  part 1    runs\2026-11-10-dog-cancer\part-1\out\dog-cancer-part-1-9x16-v8.srt
+2026-11-11T10:40:08.212Z  part 1  video: done in 785.4 s
+2026-11-11T11:38:18.907Z  part 2  part 2 of 2, 9:16: 3 scenes, 16 shots
+2026-11-11T11:38:18.914Z  part 2  voice: start
+2026-11-11T11:45:08.621Z  part 2    voice.wav: 30.18 s, 86 words, timings from heard, -17.1 LUFS
+2026-11-11T11:45:08.634Z  part 2  voice: done in 409.7 s
+2026-11-11T11:45:08.635Z  part 2  time: start
+2026-11-11T11:45:08.673Z  part 2    16 shots over 30.2 s: shortest 1.1 s, longest 2.6 s
+2026-11-11T11:45:08.703Z  part 2    note: shot "s17" is only 1.2 s long
+2026-11-11T11:45:08.704Z  part 2    note: shot "s30" is only 1.1 s long
+2026-11-11T11:45:08.705Z  part 2  time: done in 0.1 s
+2026-11-11T11:45:08.706Z  part 2  sound: start
+2026-11-11T11:45:47.838Z  part 2    F:\Video Studio\runs\2026-11-10-dog-cancer\part-2\audio\mix.wav: 30.18 s, -14.0 LUFS, true peak -1.29 dB, 3 music moods, 31 effects, music -31.6 dB under the voice
+2026-11-11T11:45:47.839Z  part 2  sound: done in 39.1 s
+2026-11-11T11:45:47.840Z  part 2  stills: start
+2026-11-11T11:45:47.918Z  part 2  bundle: start
+2026-11-11T11:46:50.346Z  part 2  bundle: done in 62.4 s
+2026-11-11T11:48:10.874Z  part 2    16 stills in runs\2026-11-10-dog-cancer\part-2\stills\9x16
+2026-11-11T11:48:11.381Z  part 2    runs\2026-11-10-dog-cancer\part-2\stills\colours-9x16.png (the first shot of each of 3 scenes)
+2026-11-11T11:48:12.665Z  part 2    runs\2026-11-10-dog-cancer\part-2\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-11T11:48:13.148Z  part 2    runs\2026-11-10-dog-cancer\part-2\stills\sheet-9x16-2.png (4 shots, 1 rows)
+2026-11-11T11:48:13.149Z  part 2  stills: done in 145.3 s
+2026-11-11T11:48:56.832Z  part 2  part 2 of 2, 9:16: 3 scenes, 16 shots
+2026-11-11T11:48:56.834Z  part 2  time: start
+2026-11-11T11:48:56.838Z  part 2    16 shots over 30.2 s: shortest 1.1 s, longest 2.6 s
+2026-11-11T11:48:56.839Z  part 2    note: shot "s17" is only 1.2 s long
+2026-11-11T11:48:56.839Z  part 2    note: shot "s30" is only 1.1 s long
+2026-11-11T11:48:56.840Z  part 2  time: done in 0.0 s
+2026-11-11T11:48:56.840Z  part 2  sound: start
+2026-11-11T11:49:05.320Z  part 2    F:\Video Studio\runs\2026-11-10-dog-cancer\part-2\audio\mix.wav: 30.18 s, -14.0 LUFS, true peak -1.29 dB, 3 music moods, 33 effects, music -31.6 dB under the voice
+2026-11-11T11:49:05.320Z  part 2  sound: done in 8.5 s
+2026-11-11T11:49:05.321Z  part 2  video: start
+2026-11-11T11:49:05.340Z  part 2  bundle: start
+2026-11-11T11:49:09.217Z  part 2  bundle: done in 3.9 s
+2026-11-11T11:58:45.106Z  part 2    runs\2026-11-10-dog-cancer\part-2\out\dog-cancer-part-2-9x16-v3.mp4: 30.20 s of video, 1080x1920, in 571.9 s (18.94 s per video second)
+2026-11-11T11:58:45.129Z  part 2    runs\2026-11-10-dog-cancer\part-2\out\dog-cancer-part-2-9x16-v3.srt
+2026-11-11T11:58:45.523Z  part 2  video: done in 580.2 s
+2026-11-11T12:00:19.355Z  part 2  part 2 of 2, 9:16: 3 scenes, 16 shots
+2026-11-11T12:00:19.356Z  part 2  time: start
+2026-11-11T12:00:19.362Z  part 2    16 shots over 30.2 s: shortest 1.1 s, longest 2.6 s
+2026-11-11T12:00:19.362Z  part 2    note: shot "s17" is only 1.2 s long
+2026-11-11T12:00:19.363Z  part 2    note: shot "s30" is only 1.1 s long
+2026-11-11T12:00:19.363Z  part 2  time: done in 0.0 s
+2026-11-11T12:00:19.363Z  part 2  clip: start
+2026-11-11T12:00:19.380Z  part 2  bundle: start
+2026-11-11T12:00:42.762Z  part 2  bundle: done in 23.4 s
+2026-11-11T12:03:43.295Z  part 2    runs\2026-11-10-dog-cancer\part-2\clips\dog-cancer-part-2-9x16-22-30s-v1.mp4: seconds 22 to 30, in 176.8 s
+2026-11-11T12:03:43.296Z  part 2  clip: done in 203.9 s
+2026-11-11T12:04:50.616Z  part 2  part 2 of 2, 9:16: 3 scenes, 16 shots
+2026-11-11T12:04:50.617Z  part 2  video: start
+2026-11-11T12:04:50.633Z  part 2  bundle: start
+2026-11-11T12:05:11.115Z  part 2  bundle: done in 20.5 s
+2026-11-11T12:14:09.661Z  part 2    runs\2026-11-10-dog-cancer\part-2\out\dog-cancer-part-2-9x16-v4.mp4: 30.20 s of video, 1080x1920, in 534.6 s (17.70 s per video second)
+2026-11-11T12:14:09.665Z  part 2    runs\2026-11-10-dog-cancer\part-2\out\dog-cancer-part-2-9x16-v4.srt
+2026-11-11T12:14:09.753Z  part 2  video: done in 559.1 s
+2026-11-11T12:23:51.970Z  output  9:16 full video:
+2026-11-11T12:24:19.705Z  output      F:\Video Studio\runs\2026-11-10-dog-cancer\cuts\full\audio\mix.wav: 72.60 s, -14.0 LUFS, true peak -1.27 dB, 5 music moods, 65 effects, music -31.4 dB under the voice
+2026-11-11T12:27:12.212Z  output    runs\2026-11-10-dog-cancer\out\dog-cancer-9x16-v1.mp4: 72.60 s, 1080x1920
+2026-11-11T12:27:12.213Z  output      ok   The file plays: 1080x1920, 30 pictures a second, 72.6 s, picture and sound both there; played through from start to finish
+2026-11-11T12:27:12.214Z  output      ok   It is as long as its parts together: 72.6 s; its 2 pieces add up to 72.6 s
+2026-11-11T12:27:12.214Z  output      ok   Its pictures are the parts that passed: every frame against dog-cancer-part-1-9x16-v8.mp4 and dog-cancer-part-2-9x16-v4.mp4 (the strongest difference is 1 of 255; over 16 would be a different picture)
+2026-11-11T12:27:12.309Z  output      ok   Its sound is the mix made for the whole video: second for second (what is left over is 36 dB under it at most)
+2026-11-11T12:27:12.309Z  output      ok   There is no dead silence: the sound never drops out; the longest pause between words is 1.5 s
+2026-11-11T12:27:12.309Z  output      ok   The sound is at the right level: loudness -14.0 LUFS, the level video sites play at (the target is -14, give or take 0.5); highest peak -1.2 dB (the limit is -1)
+2026-11-11T12:27:12.309Z  output      ok   Nothing drowns the words: 65 sound effects, the loudest of those over words 22 dB under the voice; the music sits 31.4 dB under the voice while someone speaks
+2026-11-11T12:27:12.310Z  output      FIX  Every join and the cover hold up: a strip of frames across the join between parts, and the cover picture
+2026-11-11T12:27:12.311Z  output            problem: the joins and the cover have not been looked at yet
+2026-11-11T12:27:12.311Z  output      to look at: runs\2026-11-10-dog-cancer\out\look\dog-cancer-9x16-v1 (each join) and runs\2026-11-10-dog-cancer\out\dog-cancer-9x16-v1-cover-side.jpg; then write runs\2026-11-10-dog-cancer\out\dog-cancer-9x16-v1.look.json
+2026-11-11T12:27:12.314Z  output  runs\2026-11-10-dog-cancer\delivery.md
+2026-11-11T12:27:36.108Z  output  9:16 full video:
+2026-11-11T12:27:36.425Z  output    runs\2026-11-10-dog-cancer\out\dog-cancer-9x16-v1.mp4: already made from these parts
+2026-11-11T12:27:36.562Z  output  runs\2026-11-10-dog-cancer\delivery.md

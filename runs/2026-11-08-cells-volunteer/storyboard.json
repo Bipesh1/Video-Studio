@@ -1,0 +1,1174 @@
+{
+  "version": 1,
+  "title": "The Cells That Volunteer to Die",
+  "request": "Biku's Rule Zero script (2026-11-08, 'make a short on this now'), checked against the guide v3.1 and rewritten to v2 where it scored below 9 (script-check.md); he said 'yes move forward' to v2. The first Short of the new direction. On 2026-11-08 he chose a new opening (option 1) after seeing the joined Short.",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "style": "ink-stick",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "seed": 60101,
+  "finish": {
+    "acting": "gentle",
+    "onTwos": false,
+    "shadows": true,
+    "grain": 0.25,
+    "vignette": 0.2,
+    "boil": 0.1
+  },
+  "sources": [
+    "Strassmann, Zhu and Queller, 'Altruism and social cheating in the social amoeba Dictyostelium discoideum', Nature, 2000: about a fifth of the cells form the dead stalk; cheater strains get more than their share of spores in mixed groups.",
+    "Kuzdzal-Fick, Fox, Strassmann and Queller, 'High relatedness is necessary and sufficient to maintain multicellularity in Dictyostelium', Science, 2011: lines kept mixed for generations evolved cheaters and lost the fruiting; family lines stayed cooperative.",
+    "Gilbert, Foster, Mehdiabadi, Strassmann and Queller, 'High relatedness maintains multicellular cooperation in a social amoeba by controlling cheater mutants', PNAS 104:8913, 2007: 69 of 75 wild fruiting bodies (92%) were one clone. https://pmc.ncbi.nlm.nih.gov/articles/PMC1885602",
+    "Sender, Fuchs and Milo, 'Revised estimates for the number of human and bacteria cells in the body', PLOS Biology, 2016: about 30 trillion human cells; the Milky Way has about 100 to 400 billion stars.",
+    "Dictyostelium aggregation by cyclic AMP pulses, the slug of up to about 100,000 cells, and the group Amoebozoa (not animals): https://milnepublishing.geneseo.edu/botany/chapter/dictyostelium/"
+  ],
+  "appliedLessons": [],
+  "cast": [
+    {
+      "id": "saint",
+      "name": "The Saint",
+      "voice": "saint"
+    },
+    {
+      "id": "cheat",
+      "name": "The Cheat",
+      "voice": "cheat"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "chapter": 1,
+      "beat": "the-strange-moment",
+      "mood": "curious",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l01",
+          "speaker": "narrator",
+          "text": "A fifth of these cells *die* so the rest can live.",
+          "speed": 0.94,
+          "pauseAfterMs": 600
+        },
+        {
+          "id": "l02",
+          "speaker": "narrator",
+          "text": "It starts when up to a hundred thousand starving cells crawl *together*.",
+          "pauseAfterMs": 1200
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s01",
+          "line": "l01",
+          "words": "A fifth of these cells *die* so the rest can live.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "start",
+              "gainDb": -9
+            },
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "crown",
+            "fly": "start",
+            "keep": [
+              "tower"
+            ],
+            "show": [
+              {
+                "item": "one-in-five",
+                "on": "fifth"
+              },
+              {
+                "item": "dies",
+                "on": "these"
+              }
+            ],
+            "title": {
+              "lines": [
+                "THESE CELLS DIE",
+                "SO THE REST CAN LIVE"
+              ],
+              "stress": 0,
+              "now": true
+            }
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s02",
+          "line": "l02",
+          "words": "It starts when up to a hundred thousand",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -7
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "field",
+            "fly": "start",
+            "keep": [
+              "tower",
+              "dies"
+            ],
+            "show": [
+              {
+                "item": "streams",
+                "on": "starts"
+              }
+            ],
+            "from": "crown"
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s03",
+          "line": "l02",
+          "words": "starving cells crawl *together*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "end",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "streams",
+            "fly": "start",
+            "keep": [
+              "streams"
+            ],
+            "show": [],
+            "from": "field"
+          },
+          "ambience": "underwater"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "chapter": 1,
+      "beat": "the-true-story",
+      "mood": "curious",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l03",
+          "speaker": "narrator",
+          "text": "Each one is an *amoeba*, a single cell living alone in the soil."
+        },
+        {
+          "id": "l04",
+          "speaker": "narrator",
+          "text": "When its food runs out, it sends out a chemical *pulse*."
+        },
+        {
+          "id": "l05",
+          "speaker": "narrator",
+          "text": "Its neighbours *follow*, and the crowd becomes one crawling slug.",
+          "pauseAfterMs": 600
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s04",
+          "line": "l03",
+          "words": "Each one is an *amoeba*, a single cell living alone in the soil.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bubbles",
+              "at": "middle",
+              "gainDb": -12
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "feed",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "amoeba",
+                "on": "amoeba"
+              },
+              {
+                "item": "bacteria",
+                "on": "soil"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s05",
+          "line": "l04",
+          "words": "When its food runs out, it sends out a chemical *pulse*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "feed",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "pulse",
+                "on": "pulse"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s06",
+          "line": "l05",
+          "words": "Its neighbours *follow*, and the crowd becomes one crawling slug.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -9
+            },
+            {
+              "name": "rise",
+              "at": "end",
+              "gainDb": -10
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "streams",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "follow",
+                "on": "follow"
+              },
+              {
+                "item": "slug",
+                "on": "crowd"
+              }
+            ],
+            "from": "feed"
+          },
+          "ambience": "underwater"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "chapter": 1,
+      "beat": "the-hidden-rule",
+      "mood": "curious",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l06",
+          "speaker": "narrator",
+          "text": "Then the slug grows a *tower*."
+        },
+        {
+          "id": "l07",
+          "speaker": "narrator",
+          "text": "One cell in five builds the stalk, and *dies*.",
+          "speed": 0.93,
+          "pauseAfterMs": 600
+        },
+        {
+          "id": "l08",
+          "speaker": "narrator",
+          "text": "The stalk lifts the rest up, to blow away like *seeds*."
+        },
+        {
+          "id": "l09",
+          "speaker": "saint",
+          "text": "Somebody has to be the *ladder*.",
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "l10",
+          "speaker": "narrator",
+          "text": "But some amoebae *cheat*, and never join the stalk."
+        },
+        {
+          "id": "l11",
+          "speaker": "narrator",
+          "text": "When families mix, cheats end up with more than their *share* of seeds."
+        },
+        {
+          "id": "l12",
+          "speaker": "cheat",
+          "text": "Thanks for the *lift*.",
+          "pauseAfterMs": 1300
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s07",
+          "line": "l06",
+          "words": "Then the slug grows a *tower*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "middle",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "tower",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "tower",
+                "on": "slug"
+              }
+            ],
+            "from": "streams"
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s08",
+          "line": "l07",
+          "words": "One cell in five builds the stalk, and *dies*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -9
+            },
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "stalk",
+            "fly": "start",
+            "keep": [
+              "tower"
+            ],
+            "show": [
+              {
+                "item": "dies",
+                "on": "dies"
+              },
+              {
+                "item": "percent",
+                "on": "five"
+              }
+            ],
+            "from": "tower"
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s09",
+          "line": "l08",
+          "words": "The stalk lifts the rest up, to blow away like *seeds*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -9
+            },
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "top",
+            "fly": "start",
+            "keep": [
+              "tower",
+              "dies"
+            ],
+            "show": [
+              {
+                "item": "seeds",
+                "on": "blow"
+              }
+            ],
+            "from": "stalk"
+          },
+          "ambience": "wind"
+        },
+        {
+          "id": "s10",
+          "line": "l09",
+          "words": "Somebody has to be the *ladder*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "stalk",
+            "fly": "start",
+            "keep": [
+              "tower",
+              "dies"
+            ],
+            "show": [
+              {
+                "item": "saint",
+                "on": "ladder"
+              }
+            ],
+            "talks": "saint",
+            "from": "top"
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s11",
+          "line": "l10",
+          "words": "But some amoebae *cheat*, and never join the stalk.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "glint",
+              "at": "middle",
+              "gainDb": -10
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "stalk",
+            "fly": "start",
+            "keep": [
+              "tower",
+              "dies"
+            ],
+            "show": [
+              {
+                "item": "cheat",
+                "on": "cheat"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s12",
+          "line": "l11",
+          "words": "When families mix, cheats end up with more than their *share* of seeds.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "mixed",
+            "fly": "start",
+            "keep": [
+              "tower",
+              "dies"
+            ],
+            "show": [
+              {
+                "item": "mixed",
+                "on": "families"
+              },
+              {
+                "item": "share",
+                "on": "share"
+              }
+            ],
+            "from": "stalk"
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s13",
+          "line": "l12",
+          "words": "Thanks for the *lift*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "ride",
+            "fly": "start",
+            "keep": [
+              "mixed",
+              "share"
+            ],
+            "show": [
+              {
+                "item": "ride",
+                "on": "thanks"
+              }
+            ],
+            "talks": "cheat",
+            "from": "mixed"
+          },
+          "ambience": "underwater"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "chapter": 2,
+      "beat": "the-twist",
+      "mood": "tense",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l13",
+          "speaker": "narrator",
+          "text": "So why don't cheats take *over*?",
+          "pauseAfterMs": 900
+        },
+        {
+          "id": "l14",
+          "speaker": "narrator",
+          "text": "In 2011, scientists mixed families for *generations*: the cheats spread, and the towers fell.",
+          "speed": 0.94
+        },
+        {
+          "id": "l15",
+          "speaker": "narrator",
+          "text": "But in the wild, nine crowds in ten are one *family*, and their towers stand.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "id": "l16",
+          "speaker": "narrator",
+          "text": "Your body is one family too: thirty trillion cells, more than the *stars* in our galaxy."
+        },
+        {
+          "id": "l17",
+          "speaker": "narrator",
+          "text": "And all but your egg or sperm cells are *stalk* cells.",
+          "pauseAfterMs": 700
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s14",
+          "line": "l13",
+          "words": "So why don't cheats take *over*?",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "mixed-top",
+            "fly": "start",
+            "keep": [
+              "mixed",
+              "share"
+            ],
+            "show": [
+              {
+                "item": "smug",
+                "on": "cheats"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "drop": true
+        },
+        {
+          "id": "s15",
+          "line": "l14",
+          "words": "In 2011, scientists mixed families for *generations*:",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "lab-near",
+            "fly": "whole",
+            "keep": [],
+            "show": [
+              {
+                "item": "dishes",
+                "on": "2011"
+              }
+            ],
+            "from": "lab"
+          },
+          "ambience": "office"
+        },
+        {
+          "id": "s16",
+          "line": "l14",
+          "words": "the cheats spread, and the towers fell.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -10
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "lab-near",
+            "fly": "start",
+            "keep": [
+              "dishes"
+            ],
+            "show": [
+              {
+                "item": "spread",
+                "on": "cheats"
+              },
+              {
+                "item": "fell",
+                "on": "towers",
+                "cam": "lab"
+              }
+            ]
+          },
+          "ambience": "office"
+        },
+        {
+          "id": "s17",
+          "line": "l15",
+          "words": "But in the wild, nine crowds in ten",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "wild",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "wild",
+                "on": "wild"
+              },
+              {
+                "item": "nine",
+                "on": "nine"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s18",
+          "line": "l15",
+          "words": "are one *family*, and their towers stand.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "wild",
+            "fly": "start",
+            "keep": [
+              "nine"
+            ],
+            "show": [
+              {
+                "item": "wild",
+                "on": "family",
+                "cam": "wild-near"
+              }
+            ]
+          },
+          "ambience": "underwater"
+        },
+        {
+          "id": "s19",
+          "line": "l16",
+          "words": "Your body is one family too:",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "body",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "body",
+                "on": "body"
+              }
+            ],
+            "from": "wild"
+          },
+          "ambience": "dream"
+        },
+        {
+          "id": "s20",
+          "line": "l16",
+          "words": "thirty trillion cells, more than the *stars* in our galaxy.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "body",
+            "fly": "start",
+            "keep": [
+              "body"
+            ],
+            "show": [
+              {
+                "item": "count",
+                "on": "thirty",
+                "cam": "body-near"
+              },
+              {
+                "item": "stars",
+                "on": "stars"
+              }
+            ]
+          },
+          "ambience": "dream"
+        },
+        {
+          "id": "s21",
+          "line": "l17",
+          "words": "And all but your egg or sperm cells are *stalk* cells.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "middle",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "body",
+            "fly": "start",
+            "keep": [
+              "body",
+              "count",
+              "stars"
+            ],
+            "show": [
+              {
+                "item": "gold-body",
+                "on": "all"
+              },
+              {
+                "item": "germ",
+                "on": "egg"
+              }
+            ]
+          },
+          "ambience": "dream"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "chapter": 2,
+      "beat": "the-rule",
+      "mood": "hope",
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l18",
+          "speaker": "narrator",
+          "text": "Rule one: a body works because almost every cell gives up its own *future*.",
+          "speed": 0.92,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "l19",
+          "speaker": "narrator",
+          "text": "You are trillions of cells, agreeing to be *one*.",
+          "speed": 0.9,
+          "pauseAfterMs": 900
+        }
+      ],
+      "quiet": false,
+      "shots": [
+        {
+          "id": "s22",
+          "line": "l18",
+          "words": "Rule one: a body works because",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "swish",
+              "at": "start",
+              "gainDb": -8
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "leaf",
+            "fly": "start",
+            "keep": [],
+            "show": [],
+            "title": {
+              "lines": [
+                "RULE 1"
+              ],
+              "now": true
+            }
+          },
+          "ambience": "birds"
+        },
+        {
+          "id": "s23",
+          "line": "l18",
+          "words": "almost every cell gives up its own *future*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bubbles",
+              "at": "middle",
+              "gainDb": -12
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "skin",
+            "fly": "start",
+            "keep": [],
+            "show": [],
+            "from": "leaf"
+          },
+          "ambience": "birds"
+        },
+        {
+          "id": "s24",
+          "line": "l19",
+          "words": "You are trillions of cells, agreeing to be *one*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "end",
+              "gainDb": -9
+            }
+          ],
+          "transition": "cut",
+          "graphic": {
+            "kind": "journey",
+            "world": "soil",
+            "at": "skin",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "wave",
+                "on": "trillions"
+              },
+              {
+                "item": "tiny",
+                "on": "agreeing",
+                "cam": "leaf"
+              }
+            ]
+          },
+          "ambience": "birds"
+        }
+      ]
+    }
+  ],
+  "explainerLook": "world",
+  "cover": {
+    "shot": "s09",
+    "at": 0.5
+  },
+  "score": {
+    "palette": "body",
+    "style": "atmos"
+  }
+}

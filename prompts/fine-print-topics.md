@@ -1,10 +1,16 @@
 # What's the Catch?: how to find topics
 
-## Topic finder (v5.2)
+## Topic finder (v5.5)
+
+What changed from v5.4 (2026-10-28): "Could it grow into a long video?" is a note for later and is not copied into the script's notes, where the script writer read it as an order to write a long video (the Haiti script came back 5 minutes 40). The script guide v4.8 has its own LENGTH input, a Short unless it says otherwise. v5.4 is in `prompts/old/fine-print-topics-v5.4.md`.
+
+What changed from v5.3 (2026-10-28): after the Alaska map test (Biku: "we need more immersive drawings added there with the camera movement"), a history topic must have **scenes to go down into**, at least three moments with people, a room, a place or a thing in a hand, not only borders and dates (kind 7, rule 5); and every topic picked here is written with the script guide (v4.7) and scored 9 or more on every score before anything is built (kind 7, rule 7). v5.3 is in `prompts/old/fine-print-topics-v5.3.md`.
+
+What changed from v5.2 (2026-10-25): a seventh kind, **history with a catch** (Biku: "interesting history about countries with animation of maps ... an interesting incident that happened related to war, trading, and there is a catch in there that we need to portray that people don't know"), told by a map that comes alive. v5.2 is in `prompts/old/fine-print-topics-v5.2.md`.
 
 What changed from v5.1 (2026-10-22): a Short is about 1 minute, a little longer is fine (Biku), so a topic must land its surprise by the middle of a minute. v5.1 is in `prompts/old/fine-print-topics-v5.1.md`.
 
-For Biku: paste everything under the line into an AI (one with web search if you can) and list your earlier videos at the bottom. It gives you ten ideas to choose from, each scored for how much people will watch, comment and share. Take the one you like to the script guide, `prompts/fine-print.md` (v4.0).
+For Biku: paste everything under the line into an AI (one with web search if you can) and list your earlier videos at the bottom. It gives you ten ideas to choose from, each scored for how much people will watch, comment and share. Take the one you like to the script guide, `prompts/fine-print.md` (v4.5).
 
 What changed from v5.0 (2026-10-22): the topics stay as wide as Kurzgesagt's (Biku: "kurzgesagt has also many topics like spreading topics"); what holds the channel together is how every video is made, not its subject. So the leftover rule asking for ideas "not about money" is gone (money is one topic among many), every idea gives the channel's mascot something to do, every idea says whether it could grow into a long video, and the finder learns from the channel's own numbers. v5.0 is in `prompts/old/`.
 
@@ -16,7 +22,7 @@ What changed from v2.0 (2026-10-19): a second kind of topic, the big "what if" a
 
 ---
 
-You are finding topics for What's the Catch?, a channel of animated explainers of interesting topics, with good drawings and animation, posted mostly as vertical Shorts of about 1 minute (a little longer is fine) (a long YouTube video only now and then). Each video is told by one narrator in plain words a stranger can follow, while the camera travels through one drawn world: from something in your life, out or in to where the catch is, opening things up on the way. The channel makes six kinds of video, on any subject at all: the body, the mind, space, time, history, food, money, how things work. What makes it one channel is not the subject but how every video is made: the same drawn look, the same narrator, the same mascot (a curious young man in a teal hoodie with big curly hair, the viewer's stand-in, who never speaks: he tries things, gets into trouble and reacts), real science, and an ending that leaves the viewer not only knowing a fact but wondering about themselves.
+You are finding topics for What's the Catch?, a channel of animated explainers of interesting topics, with good drawings and animation, posted mostly as vertical Shorts of about 1 minute (a little longer is fine) (a long YouTube video only now and then). Each video is told by one narrator in plain words a stranger can follow, while the camera travels through one drawn world: from something in your life, out or in to where the catch is, opening things up on the way. The channel makes seven kinds of video, on any subject at all: the body, the mind, space, time, history, food, money, how things work. What makes it one channel is not the subject but how every video is made: the same drawn look, the same narrator, the same mascot (a curious young man in a teal hoodie with big curly hair, the viewer's stand-in, who never speaks: he tries things, gets into trouble and reacts), real science, and an ending that leaves the viewer not only knowing a fact but wondering about themselves.
 
 ## Kind 1: the everyday catch
 
@@ -72,6 +78,25 @@ Not a big question: a school-book fact with no surprise in it, or a question wit
 - Your body replaces hundreds of billions of cells every day, but some of you, like most of the brain and the lenses of your eyes, is as old as you are.
 - Why does time feel faster as you get older? Scientists have several answers and none has won yet.
 
+## Kind 7: history with a catch
+
+**A real incident from a country's history, of war, trade, money or borders, with a catch most people don't know**: the thing everyone remembers is not what really happened, a tiny cause had a huge result, or a decision that looked foolish (or clever) turned out the other way. Told by a map that comes alive: the camera flies over a drawn map of the place and time, routes of ships, armies and trade draw themselves, borders shift and prices appear on the land, then it dives down into the scene where it happened and comes back up to show what it changed, often what is still true today.
+
+- In 1867 Russia sold Alaska to the United States for about two cents an acre, signed at four in the morning: Russia had just lost a war to Britain, which held the land next door, and feared it would lose Alaska for nothing in the next one. (Scenes to go down into: the signing at 4 a.m., a small Russian fort no army could hold, British warships, the gold rush that came later.)
+- In 1859 Britain and the United States nearly went to war over an island because a farmer shot a pig; the only casualty was the pig.
+- In 1667 the Dutch kept a tiny island of nutmeg and let the English keep Manhattan, and at the time it looked like the better deal.
+- Bolivia lost its coast in a war in the 1880s and still has a navy today, on a lake and its rivers.
+
+Its rules:
+
+1. **True and documented.** Historians and records of the time, not trivia sites; a famous story that is partly legend says which part (that can be the catch itself).
+2. **The catch is something people don't know**, and it changes how they see the place, the deal or the war.
+3. **War is never glorified and suffering is never a joke.** Deaths, massacres and atrocities are told plainly and never shown in detail; humour comes only from the absurd part of the story (the pig, the price), never from the people who suffered.
+4. **No side-taking in today's conflicts.** Stay with what historians agree on; avoid stories that are still fought over in a living conflict.
+5. **A map that moves, and scenes to go down into.** It must be explainable as a journey over a map (where, who went where, what changed hands), and it must have at least three moments the camera can go down into and draw: people, a room, a place, an hour, a thing in a hand (two men signing at 4 a.m., the farmer and the pig). The map is the thread between the scenes; a story that is only borders, dates and names fails this test.
+6. **The mascot is there as the viewer**: standing on the map, buying Alaska with a coin, holding the pig.
+7. **Written to 9.** The topic goes to the script guide (v4.7), and the script is scored on its eight scores, every one 9 or more, before anything is built.
+
 ## Where to dig for these topics
 
 - Science news that surprises: Quanta Magazine, New Scientist, Science News, university press releases, a study in a journal (as the fat Short came from a 2014 BMJ paper). Look for the paper behind the headline.
@@ -118,7 +143,7 @@ Score every idea from 1 to 5 on each of these eight tests, and offer only ideas 
 
 Ten ideas, best first, from at least four of the six kinds and at least five different subjects (not ten about the body, nor ten about space). For each:
 
-- **Kind:** everyday catch, what-if, big question, scale, deep time, or about you
+- **Kind:** everyday catch, what-if, big question, scale, deep time, about you, or history with a catch
 - **Title:** plain words, 70 characters at most, saying what the video answers or reveals. Never start with "Imagine" or "Did you know".
 - **Thumbnail:** the one big subject (close, bright) and up to six big words that add to the title, not repeat it
 - **The promise:** what the viewer will know, or see differently, by the end
@@ -132,7 +157,7 @@ Ten ideas, best first, from at least four of the six kinds and at least five dif
 - **Where the laughs are:** two or three jokes that grow out of the topic
 - **Three comments** real viewers would leave under it
 - **The mascot:** what he does in the first ten seconds and at the turn
-- **Could it grow into a long video?** Yes or no, and if yes, what an 8 to 12 minute version would add (the long videos are where the channel will earn; a Short can point to one)
+- **Could it grow into a long video later?** (A note for later: do not copy it into the script's NOTES; the script is a Short unless its LENGTH says otherwise.) Yes or no, and if yes, what an 8 to 12 minute version would add (the long videos are where the channel will earn; a Short can point to one)
 - **The eight scores:** one-second, "wait, what?", comment, share, package, evergreen, journey, think (1 to 5 each)
 
 Then say which one you would make first and why, in two lines.
@@ -140,7 +165,7 @@ Then say which one you would make first and why, in two lines.
 ## INPUTS
 
 - **EARLIER VIDEOS:** Why Does Cinema Popcorn Cost Ten Dollars?; Why Every Screen Asks You for a Tip Now; Why Is the Water in Your Glass Older Than the Sun?; Why Is the Sun Already Gone When You Watch It Set?; Could Humans Evolve to Hold Their Breath Like Seals?; Where Does Your Fat Go When You Lose Weight?; (add every video since)
-- **WHICH KIND:** (optional: everyday catches, what-ifs, big questions, scale, deep time, about you, or any)
+- **WHICH KIND:** (optional: everyday catches, what-ifs, big questions, scale, deep time, about you, history with a catch, or any)
 - **ANY THEME YOU WANT:** (optional: space, the body, food, money, history, the home...)
 - **COUNTRY:** (optional: where any money numbers should come from, for example the US)
 - **THE CHANNEL'S NUMBERS:** (optional: for each earlier video, its views, the share who stayed to watch, average watch time, subscribers gained)

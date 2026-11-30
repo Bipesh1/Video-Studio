@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "title": "The Cells That Volunteer to Die",
+  "request": "Biku's Rule Zero script (2026-11-08, 'make a short on this now'), checked against the guide v3.1 and rewritten to v2 where it scored below 9 (script-check.md); he said 'yes move forward' to v2. The first Short of the new direction. On 2026-11-08 he chose a new opening (option 1) after seeing the joined Short.",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "speakers": [
+    {
+      "id": "saint",
+      "name": "The Saint",
+      "voice": "saint"
+    },
+    {
+      "id": "cheat",
+      "name": "The Cheat",
+      "voice": "cheat"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l01",
+      "speaker": "narrator",
+      "text": "A fifth of these cells *die* so the rest can live.",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "pauseAfterMs": 600,
+      "speed": 0.94
+    },
+    {
+      "id": "l02",
+      "speaker": "narrator",
+      "text": "It starts when up to a hundred thousand starving cells crawl *together*.",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "pauseAfterMs": 1200
+    },
+    {
+      "id": "l03",
+      "speaker": "narrator",
+      "text": "Each one is an *amoeba*, a single cell living alone in the soil.",
+      "beat": "the-true-story",
+      "chapter": 1
+    },
+    {
+      "id": "l04",
+      "speaker": "narrator",
+      "text": "When its food runs out, it sends out a chemical *pulse*.",
+      "beat": "the-true-story",
+      "chapter": 1
+    },
+    {
+      "id": "l05",
+      "speaker": "narrator",
+      "text": "Its neighbours *follow*, and the crowd becomes one crawling slug.",
+      "beat": "the-true-story",
+      "chapter": 1,
+      "pauseAfterMs": 600
+    },
+    {
+      "id": "l06",
+      "speaker": "narrator",
+      "text": "Then the slug grows a *tower*.",
+      "beat": "the-hidden-rule",
+      "chapter": 1
+    },
+    {
+      "id": "l07",
+      "speaker": "narrator",
+      "text": "One cell in five builds the stalk, and *dies*.",
+      "beat": "the-hidden-rule",
+      "chapter": 1,
+      "speed": 0.93,
+      "pauseAfterMs": 600
+    },
+    {
+      "id": "l08",
+      "speaker": "narrator",
+      "text": "The stalk lifts the rest up, to blow away like *seeds*.",
+      "beat": "the-hidden-rule",
+      "chapter": 1
+    },
+    {
+      "id": "l09",
+      "speaker": "saint",
+      "text": "Somebody has to be the *ladder*.",
+      "beat": "the-hidden-rule",
+      "chapter": 1,
+      "pauseAfterMs": 700
+    },
+    {
+      "id": "l10",
+      "speaker": "narrator",
+      "text": "But some amoebae *cheat*, and never join the stalk.",
+      "beat": "the-hidden-rule",
+      "chapter": 1
+    },
+    {
+      "id": "l11",
+      "speaker": "narrator",
+      "text": "When families mix, cheats end up with more than their *share* of seeds.",
+      "beat": "the-hidden-rule",
+      "chapter": 1
+    },
+    {
+      "id": "l12",
+      "speaker": "cheat",
+      "text": "Thanks for the *lift*.",
+      "beat": "the-hidden-rule",
+      "chapter": 1,
+      "pauseAfterMs": 1300
+    },
+    {
+      "id": "l13",
+      "speaker": "narrator",
+      "text": "So why don't cheats take *over*?",
+      "beat": "the-twist",
+      "chapter": 2,
+      "pauseAfterMs": 900
+    },
+    {
+      "id": "l14",
+      "speaker": "narrator",
+      "text": "In 2011, scientists mixed families for *generations*: the cheats spread, and the towers fell.",
+      "beat": "the-twist",
+      "chapter": 2,
+      "speed": 0.94
+    },
+    {
+      "id": "l15",
+      "speaker": "narrator",
+      "text": "But in the wild, nine crowds in ten are one *family*, and their towers stand.",
+      "beat": "the-twist",
+      "chapter": 2,
+      "pauseAfterMs": 1200
+    },
+    {
+      "id": "l16",
+      "speaker": "narrator",
+      "text": "Your body is one family too: thirty trillion cells, more than the *stars* in our galaxy.",
+      "beat": "the-twist",
+      "chapter": 2
+    },
+    {
+      "id": "l17",
+      "speaker": "narrator",
+      "text": "And all but your egg or sperm cells are *stalk* cells.",
+      "beat": "the-twist",
+      "chapter": 2,
+      "pauseAfterMs": 700
+    },
+    {
+      "id": "l18",
+      "speaker": "narrator",
+      "text": "Rule one: a body works because almost every cell gives up its own *future*.",
+      "beat": "the-rule",
+      "chapter": 2,
+      "speed": 0.92,
+      "pauseAfterMs": 700
+    },
+    {
+      "id": "l19",
+      "speaker": "narrator",
+      "text": "You are trillions of cells, agreeing to be *one*.",
+      "beat": "the-rule",
+      "chapter": 2,
+      "speed": 0.9,
+      "pauseAfterMs": 900
+    }
+  ],
+  "sources": [
+    "Strassmann, Zhu and Queller, 'Altruism and social cheating in the social amoeba Dictyostelium discoideum', Nature, 2000: about a fifth of the cells form the dead stalk; cheater strains get more than their share of spores in mixed groups.",
+    "Kuzdzal-Fick, Fox, Strassmann and Queller, 'High relatedness is necessary and sufficient to maintain multicellularity in Dictyostelium', Science, 2011: lines kept mixed for generations evolved cheaters and lost the fruiting; family lines stayed cooperative.",
+    "Gilbert, Foster, Mehdiabadi, Strassmann and Queller, 'High relatedness maintains multicellular cooperation in a social amoeba by controlling cheater mutants', PNAS 104:8913, 2007: 69 of 75 wild fruiting bodies (92%) were one clone. https://pmc.ncbi.nlm.nih.gov/articles/PMC1885602",
+    "Sender, Fuchs and Milo, 'Revised estimates for the number of human and bacteria cells in the body', PLOS Biology, 2016: about 30 trillion human cells; the Milky Way has about 100 to 400 billion stars.",
+    "Dictyostelium aggregation by cyclic AMP pulses, the slug of up to about 100,000 cells, and the group Amoebozoa (not animals): https://milnepublishing.geneseo.edu/botany/chapter/dictyostelium/"
+  ],
+  "changes": [
+    "'become one animal' became 'into one creature', because these amoebae are not animals; 'up to' because the number varies.",
+    "'This amoeba lives alone in the soil, eating bacteria' became 'Each one is an amoeba, a single cell living alone in the soil', joining the cells to the word amoeba.",
+    "'the cells send out a chemical pulse' became 'it sends out a chemical pulse', and 'So they follow it into one crawling slug' became 'Its neighbours follow, and the crowd becomes one crawling slug'.",
+    "'Here's the strange part: the slug grows a tower' became 'Then the slug grows a tower'.",
+    "'drift away as spores' became 'blow away like seeds', a word a stranger knows; the picture still labels them spores.",
+    "'In a mixed crowd, cheats grab more than their share of spores' became 'When families mix, cheats end up with more than their share of seeds', so family is set up before the twist.",
+    "'So why don't cheats win?' became 'So why don't cheats take over?'.",
+    "The three lab lines became two, and a new true line answers the question for the wild: nine crowds in ten are one family (Gilbert and others, PNAS, 2007).",
+    "'Your body is a family like that' became 'Your body is one family too', and 'All of them are stalk cells, except your egg or sperm' became 'And all but your egg or sperm cells are stalk cells'.",
+    "'Every cell in your hand gave up its future for yours' was cut; its picture moves under the last line.",
+    "'RULE N' is Rule one, the first rule of the channel's list; beats cut from five to three.",
+    "The opening (Biku, 2026-11-08: it 'doesn't exactly tell what the video is about'; option 1, after a study of how Kurzgesagt opens): the first line is now the title's promise said over the tower itself, 'A fifth of these cells die so the rest can live.', and the second makes it bigger and starts the story, 'It starts when up to a hundred thousand starving cells crawl together.'; the fingertip leaves the opening and stays at the end."
+  ],
+  "masterPrompt": "prompts/dilemma-explainer.md"
+}

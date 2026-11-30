@@ -74,7 +74,22 @@ export const SCENE_ITEMS = [
  * things open up to show their inside. Each world has places the camera stops at (`STOPS`) and
  * things that arrive on the words that name them (`THINGS`).
  */
-export const JOURNEY_WORLDS = ['orbit', 'water', 'sunset', 'dive', 'body', 'memory'] as const;
+export const JOURNEY_WORLDS = [
+  'orbit',
+  'water',
+  'sunset',
+  'dive',
+  'body',
+  'memory',
+  'haiti',
+  'soil',
+  'bite',
+  'mother',
+  'moon',
+  'plague',
+  'line',
+  'jupiter',
+] as const;
 export const JOURNEY_STOPS = {
   // The Earth, its GPS satellites, and you on a street with your phone (2026-10-17, "Why Your
   // Phone's Map Needs Einstein"): the phone's screen, you in the street, the clouds over the
@@ -218,6 +233,202 @@ export const JOURNEY_STOPS = {
     'album',
     'dinner',
   ],
+  // The first history Short (2026-10-28, "How Haiti's Revolution Doubled the Size of America"):
+  // a drawn map of North America and the Atlantic in 1803 (the United States and Louisiana, the
+  // Gulf and the island, the whole ocean, the island close, the West), and the scenes the camera
+  // goes down into from it: a Paris street, Napoleon's study, the cane fields at night, the
+  // harbour of Cap-Francais, the French fleet in the bay, the army hospital, the general's empty
+  // room, a Paris office, the square at Gonaives.
+  haiti: [
+    'map-1803',
+    'map-gulf',
+    'map-atlantic',
+    'map-island',
+    'map-west',
+    'map-europe',
+    'paris-street',
+    'study',
+    'fields',
+    'harbour',
+    'bay',
+    'hospital',
+    'room',
+    'office',
+    'gonaives',
+  ],
+  // The forest floor at the size of a cell (Rule Zero, 2026-11-08, "The Cells That Volunteer to
+  // Die"): a fingertip on a wet leaf; the soil seen from above, where lone amoebae feed among
+  // bacteria (the field, one amoeba close), the crowd streaming together and the slug; and the
+  // soil seen from the side, where the slug grows its tower (the whole tower, the foot of the
+  // stalk close, the spore sack at the top) and a second tower of two families (whole, its foot).
+  // Then the Cheat on top of the tower of two families; the lab of 2011 with its dishes; the
+  // wild forest floor with its towers of one family each; your body of thirty trillion cells
+  // against the stars; and your skin close, its cells gold.
+  soil: [
+    'leaf',
+    'field',
+    'feed',
+    'streams',
+    'tower',
+    'stalk',
+    'top',
+    'mixed',
+    'ride',
+    'mixed-top',
+    'lab',
+    'wild',
+    'body',
+    'skin',
+    'lab-near',
+    'wild-near',
+    'body-near',
+    'crown',
+  ],
+  // The world of a cancer that jumps bodies (Rule Zero, 2026-11-10, "The Cancer That Outlived Its
+  // Dog"): a sunny street with one dog, the misty past where a line of ghost dogs runs back through
+  // time (the first of them far away), an old dog alone; a night island of devils (one devil's face
+  // close), the same island at dawn; the map of Tasmania and the sea round it; the inside of a
+  // scratch where cells wear name tags (the police at the cheat, close); the seabed; your hand; a
+  // city at dusk.
+  bite: [
+    'street',
+    'street-wide',
+    'island-wide',
+    'chain',
+    'old-dog',
+    'first-dog',
+    'first-dog-close',
+    'island',
+    'face',
+    'dawn',
+    'map',
+    'sea',
+    'inside',
+    'check',
+    'seabed',
+    'hand',
+    'city',
+  ],
+  // A mother and her grown son (Rule Zero, 2026-11-16, "Your Mother Is Still Inside You"): an
+  // evening kitchen where the two are drawn as bodies of glowing cells (wide, then the two, then
+  // his arm); the inside of his arm, his blue cells with her orange ones among them (the Saint's
+  // cell close); a cool hospital room with a new kidney; the mother pregnant (whole, then her
+  // belly opened on the baby and the placenta); the placenta's wall at the size of cells.
+  mother: [
+    'kitchen-wide',
+    'kitchen',
+    'arm',
+    'inside',
+    'saint',
+    'ward',
+    'womb',
+    'belly',
+    'wall',
+    'wall-close',
+    'wall-saint',
+    'node',
+    'list',
+    'wall-his',
+    'mum',
+    'head',
+    'brains',
+    'son',
+  ],
+  // The Earth without its Moon (Rule Zero, 2026-11-18, "What If the Moon Never Formed?"): the
+  // Earth turning with its axis and a degree counter (close, wider, on its globe stand), the Moon
+  // close with the Saint's face, the planets far off tugging; the Sun and the year; a 1993 screen.
+  moon: [
+    'earth',
+    'earth-wide',
+    'globe',
+    'moon',
+    'tugs',
+    'orbit',
+    'screen',
+    'screen-earth',
+    'open',
+    'open-earth',
+    'lab',
+    'lab-screens',
+    'seasons',
+    'year',
+    'classroom',
+    'office',
+    'crt',
+    'goodbye',
+    'side',
+    'two',
+    'poles',
+    'nasa',
+    'path',
+    'path-far',
+    'clock-you',
+    'clock',
+    'forest',
+    'branch',
+    'flight',
+    'flight-wide',
+    'bird-close',
+    'rhythm',
+    'rhythm-close',
+    'rhythm-far',
+    'crops-sky',
+    'crops',
+    'open-close',
+  ],
+  // "Did a Plague Rewrite Your Immune System?" (2026-11-22): the tooth under the lamp and its
+  // root; London in 1349 and the mother's door; the graves and the after band; the crowd on the
+  // road; the cell's recipe, its pages, and the skin below.
+  plague: [
+    'p-two',
+    'p-family',
+    'p-odds',
+    'p-nest',
+    'p-nest-close',
+    'p-line',
+    'p-line-you',
+    'p-gut',
+    'p-gut-close',
+    'p-gene',
+    'p-body',
+    'p-body-close',
+    'p-read',
+    'p-grave',
+    'p-three',
+    'p-half',
+    'p-you',
+    'p-cell',
+    'p-spared',
+    'p-book',
+    'p-mother',
+    'p-you-end',
+    'city',
+    'city-close',
+    'germ',
+    'lab',
+    'rat',
+    'tooth',
+    'tooth-close',
+    'root',
+    'street',
+    'tower',
+    'door',
+    'door-close',
+    'street-line',
+    'graves',
+    'after',
+    'crowd',
+    'crowd-close',
+    'recipe',
+    'pages',
+    'recipe-down',
+  ],
+  // The one-thread plague Short (2026-11-26, treatment-one-thread.md): one place, the line of
+  // everyone you come from, and one camera that never cuts (LineWorld.tsx keeps its own camera).
+  line: ['line'],
+  // Rule Zero's first long video (2026-11-28): one fall into Jupiter, wide, one camera
+  // (JupiterWorld.tsx keeps its own camera).
+  jupiter: ['jupiter'],
 } as const;
 export const JOURNEY_THINGS = {
   // The map's blue dot, the satellites, a beam a satellite would shine if it watched you (and
@@ -414,6 +625,407 @@ export const JOURNEY_THINGS = {
     'sink',
     'eyes-shut',
   ],
+  // The mascot's tiny purse and its tag (NEW ORLEANS); Louisiana lighting up gold, today's small
+  // state inside it, and the two lands the same size; Napoleon turning to his wall map; the
+  // ships of food to the island, and the island glowing; the torches in the cane, the flag over
+  // the harbour; the French fleet crossing and the plan (SLAVERY); the hills and the camps, the
+  // mosquito, the shutters closing; the supply ships fading, Britain's warships, the coin; the
+  // letter, the purse opened; three cents an acre, the border sweeping west; the new flag, the
+  // island alone with 1862; the line of light from the island into the middle of the map.
+  haiti: [
+    'purse',
+    'purse-tag',
+    'louisiana',
+    'state',
+    'as-big',
+    'napoleon',
+    'supply',
+    'island',
+    'torches',
+    'flag-harbour',
+    'fleet',
+    'plan',
+    'camps',
+    'mosquito',
+    'shutters',
+    'supply-fade',
+    'britain',
+    'cash',
+    'letter',
+    'purse-open',
+    'cents',
+    'doubled',
+    'flag-haiti',
+    '1862',
+    'light',
+  ],
+  // The amoebae streaming together; the tower rising with one cell in five turning gold; the
+  // label on the amoeba and the bacteria it eats; the hunger pulse; the crowd following it and
+  // the slug; the tower; the stalk cells dying gold and the share; the seeds blowing away; the
+  // Saint at the foot of the stalk; the Cheat slipping past; the tower of two families and the
+  // cheats' share of its seeds; the Cheat riding up.
+  soil: [
+    'streams',
+    'rise',
+    'one-in-five',
+    'amoeba',
+    'bacteria',
+    'pulse',
+    'follow',
+    'slug',
+    'tower',
+    'dies',
+    'percent',
+    'seeds',
+    'saint',
+    'cheat',
+    'mixed',
+    'share',
+    'ride',
+    'smug',
+    'dishes',
+    'spread',
+    'fell',
+    'wild',
+    'nine',
+    'body',
+    'count',
+    'stars',
+    'gold-body',
+    'germ',
+    'wave',
+    'tiny',
+  ],
+  // The red glow leaving the dog, the cells hopping between dogs, the old dog's cancer dying with it;
+  // the devils' snap and their label; the island's lights going out; the scratch and the lens into
+  // it; the name tags, the police, the tag hidden, the Cheat's cells spreading; the jump to the next
+  // devil; the sea; the shellfish glowing; lights coming back; the healthy devil; the Copycat
+  // catching the Cheat; the three together; the scrape; the first cell missed.
+  bite: [
+    'drift',
+    'hop',
+    'fade',
+    'snap',
+    'devil-label',
+    'dark',
+    'scratch',
+    'lens',
+    'tags',
+    'police',
+    'hide',
+    'spread',
+    'jump',
+    'shells',
+    'relight',
+    'healthy',
+    'catch',
+    'three',
+    'scrape',
+    'human',
+    'first-cell',
+  ],
+  // Her cells lighting up in him and his in her; the stranger cell and the guards that swarm it;
+  // the new kidney and the pills; the placenta and the food along the cord; the leaking wall, the
+  // cells crossing it, most of them killed, a few that stay.
+  mother: [
+    'her-cells',
+    'his-cells',
+    'stranger',
+    'kidney',
+    'pills',
+    'placenta',
+    'food',
+    'leak',
+    'cross',
+    'kill',
+    'stay',
+    'guards',
+    'check',
+    'writing',
+    'saint-in',
+    'write-her',
+    'spare',
+    'grow',
+    'sons',
+    'years',
+    'climb',
+    'brain',
+    'row',
+    'threads',
+    'kept',
+    'speck',
+    'fade',
+  ],
+  // The Moon there, then fading; the axis swaying; the two answers as fans; upright and the
+  // quarter turn; the Earth lying on its side; the word TILT; the year round the Sun; the
+  // classroom stand and its going; the Moon back and away; the 1993 screen; the Moon's face and
+  // thread; the planets' tugs.
+  moon: [
+    'moon',
+    'moon-fade',
+    'sway',
+    'fans',
+    'upright',
+    'ghost',
+    'tilt-label',
+    'summer',
+    'winter',
+    'stand',
+    'unstand',
+    'moon-back',
+    'year',
+    'face',
+    'tugs',
+    'best',
+    'spin-top',
+    'seasons',
+    'steady',
+    'years',
+    'moon-leave',
+    'wave',
+    'swing',
+    'side',
+    'shrink',
+    'nasa-range',
+    'eons',
+    'far-end',
+    'two',
+    'clock',
+    'leave',
+    'shorter',
+    'same',
+    'wonder',
+    'ghosts',
+    'rhythm',
+    'wink',
+    'no-tilt',
+    'slow',
+    'gens',
+    'grain',
+    'alive',
+    'little',
+    'lot',
+    'which',
+  ],
+  // The light through the tooth, the price tag, the lens on the DNA; the mother and her thread;
+  // the graves counted, sorted and read, the better version glowing; half the crowd fading, the
+  // rest glowing; the recipe's page, its two versions, the drop.
+  plague: [
+    'begin',
+    'better',
+    'hunt',
+    'both',
+    'odds',
+    'newborn',
+    'come',
+    'saved',
+    'got',
+    'twenty',
+    'you',
+    'crohns',
+    'attack',
+    'search',
+    'wrong',
+    'versions2',
+    'quiet',
+    'germ',
+    'grab',
+    'cut',
+    'posters',
+    'police',
+    'shrug',
+    'scissors',
+    'london',
+    'denmark',
+    'before',
+    'during',
+    'after',
+    'sweep',
+    'halfb',
+    'eu',
+    'asia',
+    'africa',
+    'lens',
+    'grip',
+    'prints',
+    'death',
+    'leave',
+    'gift2',
+    'tag2',
+    'ago',
+    'shut',
+    'give',
+    'hop',
+    'history',
+    'handed',
+    'pass',
+    'tide',
+    'spared',
+    'rat',
+    'dark',
+    'glow',
+    'tag',
+    'dna',
+    'mother',
+    'thread',
+    'count',
+    'bands',
+    'common',
+    'glow-a',
+    'half',
+    'lived',
+    'page',
+    'versions',
+    'drop',
+  ],
+  // You and your chest's window, the line fading up, the glide back, the hand-overs; 1348, the
+  // smoke, half fall; her, her chest's window, the gene; down into the graves and read.
+  line: [
+    'begin',
+    'prints',
+    'death',
+    'pull',
+    'line',
+    'parents',
+    'centuries',
+    'child',
+    'broke',
+    'town',
+    'smoke',
+    'killed',
+    'wide',
+    'her',
+    'lived',
+    'leave',
+    'window',
+    'gene',
+    'ground',
+    'count',
+    'london',
+    'denmark',
+    'before',
+    'during',
+    'after',
+    // part 2: back into her cell, the germ cut and posted, the police; two versions; two rows
+    // of ten; dawn, the light into her child and down the line to you
+    'part2',
+    'germ',
+    'cut',
+    'show',
+    'immune',
+    'poster',
+    'two',
+    'rows',
+    'odds',
+    'dawn',
+    'lift',
+    'run',
+    'front',
+    'chest',
+    // part 3: the price; your gut attacked; the wrong target; the scientists who disagree; up
+    // above all the lines; back to you, the far eyes closing
+    'part3',
+    'price',
+    'crohns',
+    'attack',
+    'hunt',
+    'wrong',
+    'agree',
+    'few',
+    'holds',
+    'rule',
+    'marks',
+    'look',
+    'close',
+  ],
+  // part 1: Jupiter cut open and the fall through it; out to your ship; through its window.
+  jupiter: [
+    'begin',
+    'slice',
+    'storms',
+    'metal',
+    'rain',
+    'never',
+    'fall',
+    'now',
+    'melt',
+    'inside',
+    'wall',
+    'eleven',
+    // part 2: the cloud layers, the alarm, out through the window, the drift, the engine off,
+    // the fall, faster and faster
+    'decks',
+    'more',
+    'alarm',
+    'drift',
+    'noticed',
+    'off',
+    'plunge',
+    'peace',
+    'faster',
+    // part 3: the winds, the race with a hurricane, the Great Red Spot, an Earth beside it, the
+    // years, closer, the top of the sky at 60 km/s, the fire, the cockpit glowing, the Sun mark,
+    // over
+    'winds',
+    'hurricane',
+    'spot',
+    'earth',
+    'years',
+    'closer',
+    'speed',
+    'fire',
+    'glow',
+    'sun',
+    'over',
+    // part 4: the fire gone, the pale freezing sky, ammonia clouds and the cleaning bottle, the
+    // cold gauge; heavy, the air holding you up, the pull against Earth's, the arms full of sand;
+    // sinking through white, brown and water clouds; thunder; lightning around, above, below
+    'cool',
+    'pale',
+    'ammonia',
+    'bottle',
+    'cold',
+    'heavy',
+    'held',
+    'pull',
+    'times',
+    'sand',
+    'sink',
+    'brown',
+    'water',
+    'hear',
+    'thunder',
+    'flash',
+    'above',
+    'below',
+    // parts 3 and 4 again, as a film: the brackets locking on the spot, the heat on the display
+    'mark',
+    'heat',
+    // part 5: the mushballs hitting the glass, softball, slush, the name; falling with you, into
+    // the dark; an hour later; thick, hot, pressing, twenty; the deepest signal; Galileo, its
+    // parachute, its messages, here, silent, melted, gas
+    'hit',
+    'again',
+    'hail',
+    'softball',
+    'slush',
+    'mush',
+    'with',
+    'dark',
+    'hour',
+    'thick',
+    'hot',
+    'press',
+    'twenty',
+    'deepest',
+    'galileo',
+    'chute',
+    'messages',
+    'here',
+    'silent',
+    'melt',
+    'gas',
+  ],
 } as const;
 type JourneyStopName = (typeof JOURNEY_STOPS)[keyof typeof JOURNEY_STOPS][number];
 type JourneyThingName = (typeof JOURNEY_THINGS)[keyof typeof JOURNEY_THINGS][number];
@@ -425,6 +1037,14 @@ const JOURNEY_ALL_STOPS = [
     ...JOURNEY_STOPS.dive,
     ...JOURNEY_STOPS.body,
     ...JOURNEY_STOPS.memory,
+    ...JOURNEY_STOPS.haiti,
+    ...JOURNEY_STOPS.soil,
+    ...JOURNEY_STOPS.bite,
+    ...JOURNEY_STOPS.mother,
+    ...JOURNEY_STOPS.moon,
+    ...JOURNEY_STOPS.plague,
+    ...JOURNEY_STOPS.line,
+    ...JOURNEY_STOPS.jupiter,
   ]),
 ] as unknown as readonly [JourneyStopName, ...JourneyStopName[]];
 const JOURNEY_ALL_THINGS = [
@@ -435,6 +1055,14 @@ const JOURNEY_ALL_THINGS = [
     ...JOURNEY_THINGS.dive,
     ...JOURNEY_THINGS.body,
     ...JOURNEY_THINGS.memory,
+    ...JOURNEY_THINGS.haiti,
+    ...JOURNEY_THINGS.soil,
+    ...JOURNEY_THINGS.bite,
+    ...JOURNEY_THINGS.mother,
+    ...JOURNEY_THINGS.moon,
+    ...JOURNEY_THINGS.plague,
+    ...JOURNEY_THINGS.line,
+    ...JOURNEY_THINGS.jupiter,
   ]),
 ] as unknown as readonly [JourneyThingName, ...JourneyThingName[]];
 export const JOURNEY_ANCHORS = [
@@ -621,6 +1249,12 @@ export const graphicSchema = z.discriminatedUnion('kind', [
       fly: z.enum(['start', 'whole']).default('start'),
       keep: z.array(z.enum(JOURNEY_ALL_THINGS)).default([]),
       /**
+       * A cast member who speaks the shot's line from inside the world, drawn as the world's own
+       * figure (the Saint as an amoeba in the soil world): their mouth moves while they speak, and
+       * the plan counts them as seen talking.
+       */
+      talks: z.string().min(1).optional(),
+      /**
        * `cam` moves the camera on to another stop of the world on the thing's word, so one shot
        * can go close on one thing after another (the body world only, for now).
        */
@@ -657,7 +1291,14 @@ export const graphicSchema = z.discriminatedUnion('kind', [
         g.show.every(
           (x) =>
             !x.cam ||
-            ((g.world === 'body' || g.world === 'memory') &&
+            ((g.world === 'body' ||
+              g.world === 'memory' ||
+              g.world === 'haiti' ||
+              g.world === 'soil' ||
+              g.world === 'bite' ||
+              g.world === 'mother' ||
+              g.world === 'moon' ||
+              g.world === 'plague') &&
               (JOURNEY_STOPS[g.world] as readonly string[]).includes(x.cam)),
         ),
       { message: "a journey stops only at its own world's stops and shows only its own things" },

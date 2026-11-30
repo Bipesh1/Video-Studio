@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "score": {
+    "seed": 62661,
+    "shift": 1,
+    "tempo": 1.019,
+    "palette": "mystery",
+    "profile": "short",
+    "style": "atmos"
+  },
+  "music": [
+    {
+      "mood": "tense",
+      "startMs": 0
+    },
+    {
+      "mood": "unease",
+      "startMs": 18137
+    }
+  ],
+  "sfx": [
+    {
+      "name": "underwater",
+      "atMs": 0,
+      "durationMs": 4181,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 0
+    },
+    {
+      "name": "heartbeat-rising",
+      "atMs": 60,
+      "durationMs": 1570,
+      "gainDb": -12,
+      "pan": 0,
+      "seed": 1
+    },
+    {
+      "name": "boom",
+      "atMs": 60,
+      "gainDb": -18,
+      "pan": 0,
+      "seed": 2
+    },
+    {
+      "name": "bloom",
+      "atMs": 1330,
+      "gainDb": -14,
+      "pan": 0,
+      "seed": 3
+    },
+    {
+      "name": "thud",
+      "atMs": 2981,
+      "gainDb": -11,
+      "pan": 0,
+      "seed": 4
+    },
+    {
+      "name": "whoosh",
+      "atMs": 3731,
+      "gainDb": -14,
+      "pan": 0,
+      "seed": 5
+    },
+    {
+      "name": "wind",
+      "atMs": 4181,
+      "durationMs": 4273,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 6
+    },
+    {
+      "name": "ding",
+      "atMs": 4241,
+      "gainDb": -20,
+      "pan": 0,
+      "seed": 7
+    },
+    {
+      "name": "whoosh",
+      "atMs": 4906,
+      "gainDb": -12,
+      "pan": 0,
+      "seed": 8
+    },
+    {
+      "name": "bloom",
+      "atMs": 5691,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 9
+    },
+    {
+      "name": "click",
+      "atMs": 8004,
+      "gainDb": -14,
+      "pan": 0,
+      "seed": 10
+    },
+    {
+      "name": "home",
+      "atMs": 8454,
+      "durationMs": 5114,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 11
+    },
+    {
+      "name": "tick",
+      "atMs": 8514,
+      "durationMs": 1560,
+      "gainDb": -20,
+      "pan": 0,
+      "seed": 12
+    },
+    {
+      "name": "paper",
+      "atMs": 10284,
+      "gainDb": -12,
+      "pan": 0,
+      "seed": 13
+    },
+    {
+      "name": "thud",
+      "atMs": 13118,
+      "gainDb": -9,
+      "pan": 0,
+      "seed": 14
+    },
+    {
+      "name": "night",
+      "atMs": 13568,
+      "durationMs": 4569,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 15
+    },
+    {
+      "name": "heartbeat",
+      "atMs": 13628,
+      "durationMs": 1920,
+      "gainDb": -18,
+      "pan": 0,
+      "seed": 16
+    },
+    {
+      "name": "bloom",
+      "atMs": 15248,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 17
+    },
+    {
+      "name": "rise",
+      "atMs": 15758,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 18
+    },
+    {
+      "name": "bloom",
+      "atMs": 17687,
+      "gainDb": -11,
+      "pan": 0,
+      "seed": 19
+    },
+    {
+      "name": "office",
+      "atMs": 18137,
+      "durationMs": 5196,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 20
+    },
+    {
+      "name": "blip",
+      "atMs": 19012,
+      "gainDb": -14,
+      "pan": 0,
+      "seed": 21
+    },
+    {
+      "name": "ding",
+      "atMs": 19947,
+      "gainDb": -18,
+      "pan": 0,
+      "seed": 22
+    },
+    {
+      "name": "wind",
+      "atMs": 19947,
+      "durationMs": 3236,
+      "gainDb": -16,
+      "pan": 0,
+      "seed": 23
+    },
+    {
+      "name": "night",
+      "atMs": 23333,
+      "durationMs": 4118,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 24
+    },
+    {
+      "name": "clunk",
+      "atMs": 24633,
+      "gainDb": -16,
+      "pan": 0,
+      "seed": 25
+    },
+    {
+      "name": "heartbeat",
+      "atMs": 25143,
+      "durationMs": 2158,
+      "gainDb": -16,
+      "pan": 0,
+      "seed": 26
+    },
+    {
+      "name": "clunk",
+      "atMs": 27001,
+      "gainDb": -16,
+      "pan": 0,
+      "seed": 27
+    },
+    {
+      "name": "wind",
+      "atMs": 27451,
+      "durationMs": 7076,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 28
+    },
+    {
+      "name": "crowd-murmur",
+      "atMs": 27511,
+      "durationMs": 1480,
+      "gainDb": -16,
+      "pan": 0,
+      "seed": 29
+    },
+    {
+      "name": "thunder",
+      "atMs": 28296,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 30
+    },
+    {
+      "name": "heartbeat-rising",
+      "atMs": 29201,
+      "durationMs": 1550,
+      "gainDb": -14,
+      "pan": 0,
+      "seed": 31
+    },
+    {
+      "name": "bloom",
+      "atMs": 34077,
+      "gainDb": -11,
+      "pan": 0,
+      "seed": 32
+    }
+  ],
+  "musicGainDb": 0,
+  "hush": []
+}

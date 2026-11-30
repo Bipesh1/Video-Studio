@@ -5299,6 +5299,76 @@
       "added": "2026-10-06"
     },
     {
+      "id": "sfx/glint",
+      "kind": "sfx",
+      "name": "Glint",
+      "description": "A soft high chime with a shimmer, each take its own pitch. For something appearing gently, in the immersive style (no pops).",
+      "tags": ["sound", "chime", "appear", "soft", "gentle", "shimmer", "immersive", "bell"],
+      "code": {
+        "file": "audio/src/studio_audio/sfx.py",
+        "export": "EFFECTS"
+      },
+      "use": "sound-plan.json: \"sfx\": [{ \"name\": \"glint\", \"atMs\": 1200 }]",
+      "version": 1,
+      "added": "2026-10-25"
+    },
+    {
+      "id": "sfx/swish",
+      "kind": "sfx",
+      "name": "Swish",
+      "description": "A soft airy rush, lower and slower than a whoosh. For the camera gliding to a new place, in the immersive style.",
+      "tags": ["sound", "air", "glide", "camera", "move", "soft", "immersive", "transition"],
+      "code": {
+        "file": "audio/src/studio_audio/sfx.py",
+        "export": "EFFECTS"
+      },
+      "use": "sound-plan.json: \"sfx\": [{ \"name\": \"swish\", \"atMs\": 1200 }]",
+      "version": 1,
+      "added": "2026-10-25"
+    },
+    {
+      "id": "sfx/bloom",
+      "kind": "sfx",
+      "name": "Bloom",
+      "description": "A deep soft hit that opens into a shimmer. For a reveal or the first second of a Short, in the immersive style instead of a cartoon hit.",
+      "tags": ["sound", "reveal", "impact", "deep", "soft", "shimmer", "immersive", "opening"],
+      "code": {
+        "file": "audio/src/studio_audio/sfx.py",
+        "export": "EFFECTS"
+      },
+      "use": "sound-plan.json: \"sfx\": [{ \"name\": \"bloom\", \"atMs\": 1200 }]",
+      "version": 1,
+      "added": "2026-10-25"
+    },
+    {
+      "id": "sfx/dream",
+      "kind": "sfx",
+      "name": "Dream",
+      "description": "A soft airy hum with a faint shimmer, running under a whole shot. For inside the mind, a memory, a quiet moment of wonder.",
+      "tags": ["sound", "ambient", "bed", "dream", "mind", "memory", "air", "immersive"],
+      "code": {
+        "file": "audio/src/studio_audio/sfx.py",
+        "export": "EFFECTS"
+      },
+      "use": "sound-plan.json: \"sfx\": [{ \"name\": \"dream\", \"atMs\": 1200 }]",
+      "version": 1,
+      "added": "2026-10-25"
+    },
+    {
+      "id": "sfx/rise",
+      "kind": "sfx",
+      "name": "Rise",
+      "description": "A soft swell of air and shimmer that grows and stops dead. The breath before a reveal, so a drop in the music is tension, never dead air (immersive style).",
+      "tags": ["sound", "riser", "swell", "reveal", "tension", "build", "immersive", "air"],
+      "code": {
+        "file": "audio/src/studio_audio/sfx.py",
+        "export": "EFFECTS"
+      },
+      "use": "sound-plan.json: \"sfx\": [{ \"name\": \"rise\", \"atMs\": 1200 }]",
+      "version": 1,
+      "added": "2026-10-25"
+    },
+    {
       "id": "sfx/thud",
       "kind": "sfx",
       "name": "Thud",
@@ -8561,6 +8631,86 @@
       "use": "a shot's sfx: [{ \"name\": \"thunder\", \"at\": \"start\" }]",
       "version": 1,
       "added": "2026-10-15"
+    },
+    {
+      "id": "sfx/thunder-close",
+      "kind": "sfx",
+      "name": "Thunderclap overhead",
+      "description": "A thunderclap right overhead: a tearing crack as the bolt branches, a deep boom you feel, then a long rumble that rolls in surges and drifts away. For being inside a storm.",
+      "tags": [
+        "sound",
+        "thunder",
+        "storm",
+        "lightning",
+        "weather",
+        "danger",
+        "space",
+        "jupiter",
+        "rumble"
+      ],
+      "code": {
+        "file": "audio/src/studio_audio/sfx.py",
+        "export": "EFFECTS"
+      },
+      "use": "a shot's sfx: [{ \"name\": \"thunder-close\", \"at\": \"end\" }]",
+      "version": 1,
+      "added": "2026-11-28"
+    },
+    {
+      "id": "sfx/rocket",
+      "kind": "sfx",
+      "name": "Rocket engine",
+      "description": "A rocket engine burning: a deep roar with a crackle in it that flickers like the flame. A sound that runs on under a scene.",
+      "tags": ["sound", "rocket", "engine", "space", "spaceship", "roar", "flight", "ambience"],
+      "code": {
+        "file": "audio/src/studio_audio/sfx.py",
+        "export": "EFFECTS"
+      },
+      "use": "a shot's ambience: \"rocket\"",
+      "version": 1,
+      "added": "2026-11-28"
+    },
+    {
+      "id": "sfx/fire",
+      "kind": "sfx",
+      "name": "Entry fire",
+      "description": "A ship hitting a planet's air at tremendous speed: the air in front bursting into fire, a buffeted roaring blast with a tearing hiss and crackles. A sound that runs on under a scene.",
+      "tags": ["sound", "fire", "entry", "plasma", "spaceship", "roar", "heat", "ambience"],
+      "code": {
+        "file": "audio/src/studio_audio/sfx.py",
+        "export": "EFFECTS"
+      },
+      "use": "a shot's sound \"fire\" (with forMs) or ambience",
+      "version": 1,
+      "added": "2026-11-29"
+    },
+    {
+      "id": "sfx/sand",
+      "kind": "sfx",
+      "name": "Sand pouring",
+      "description": "Sand pouring: a soft hissing trickle of thousands of tiny grains, swelling and thinning. A sound that runs on under a shot.",
+      "tags": ["sound", "sand", "pour", "grains", "heavy", "trickle", "desert", "hourglass"],
+      "code": {
+        "file": "audio/src/studio_audio/sfx.py",
+        "export": "EFFECTS"
+      },
+      "use": "a shot's sound \"sand\" (with forMs) or ambience",
+      "version": 1,
+      "added": "2026-11-29"
+    },
+    {
+      "id": "sfx/alarm",
+      "kind": "sfx",
+      "name": "Ship alarm",
+      "description": "A spaceship's warning: a two-tone electronic beep, high then low, repeating about twice a second. A sound that runs on for as long as it is given.",
+      "tags": ["sound", "alarm", "warning", "spaceship", "cockpit", "danger", "beep", "space"],
+      "code": {
+        "file": "audio/src/studio_audio/sfx.py",
+        "export": "EFFECTS"
+      },
+      "use": "a shot's sfx: { \"name\": \"alarm\", \"on\": \"alarms\", \"forMs\": 3000 }",
+      "version": 1,
+      "added": "2026-11-28"
     },
     {
       "id": "place/gorge-bridge",

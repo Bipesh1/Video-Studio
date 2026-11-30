@@ -13,6 +13,7 @@
     "doctor": "tsx cli/src/doctor.ts",
     "bench": "tsx cli/src/bench.ts",
     "sheets": "tsx cli/src/sheets.ts",
+    "paint": "tsx cli/src/paint.ts",
     "look-test": "tsx cli/src/look-test.ts",
     "short": "tsx cli/src/short.ts",
     "library": "tsx cli/src/library.ts",

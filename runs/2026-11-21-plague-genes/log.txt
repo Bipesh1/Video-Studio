@@ -1,0 +1,535 @@
+2026-11-21T20:29:43.751Z  part 1  part 1 of 3, 9:16: 2 scenes, 18 shots
+2026-11-21T20:29:43.752Z  part 1  voice: start
+2026-11-21T20:53:13.735Z  part 1    voice.wav: 43.65 s, 139 words, timings from estimated, -17.11 LUFS
+2026-11-21T20:53:13.751Z  part 1  voice: done in 1410.0 s
+2026-11-21T20:53:13.752Z  part 1  time: start
+2026-11-21T20:53:13.900Z  part 1    18 shots over 43.7 s: shortest 1.4 s, longest 3.8 s
+2026-11-21T20:53:13.902Z  part 1  time: done in 0.1 s
+2026-11-21T20:53:13.904Z  part 1  stills: start
+2026-11-21T20:53:13.908Z  part 1  bundle: start
+2026-11-21T20:54:44.444Z  part 1  bundle: done in 90.5 s
+2026-11-21T20:57:17.227Z  part 1    18 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-21T20:57:18.485Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-21T20:57:22.959Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-21T20:57:25.450Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (6 shots, 2 rows)
+2026-11-21T20:57:25.451Z  part 1  stills: done in 251.5 s
+2026-11-21T21:03:52.583Z  part 1  part 1 of 3, 9:16: 2 scenes, 18 shots
+2026-11-21T21:03:52.586Z  part 1  time: start
+2026-11-21T21:03:52.604Z  part 1    18 shots over 43.7 s: shortest 1.4 s, longest 3.8 s
+2026-11-21T21:03:52.605Z  part 1  time: done in 0.0 s
+2026-11-21T21:03:52.606Z  part 1  stills: start
+2026-11-21T21:03:52.608Z  part 1  bundle: start
+2026-11-21T21:04:27.450Z  part 1  bundle: done in 34.8 s
+2026-11-21T21:06:43.647Z  part 1    18 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-21T21:06:44.793Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-21T21:06:49.301Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-21T21:06:51.888Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (6 shots, 2 rows)
+2026-11-21T21:06:51.889Z  part 1  stills: done in 179.3 s
+2026-11-21T21:09:37.202Z  part 1  part 1 of 3, 9:16: 2 scenes, 18 shots
+2026-11-21T21:09:37.204Z  part 1  time: start
+2026-11-21T21:09:37.221Z  part 1    18 shots over 43.7 s: shortest 1.4 s, longest 3.8 s
+2026-11-21T21:09:37.223Z  part 1  time: done in 0.0 s
+2026-11-21T21:09:37.225Z  part 1  stills: start
+2026-11-21T21:09:37.227Z  part 1  bundle: start
+2026-11-21T21:10:13.237Z  part 1  bundle: done in 36.0 s
+2026-11-21T21:11:15.360Z  part 1    18 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-21T21:11:15.758Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-21T21:11:17.268Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-21T21:11:18.627Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (6 shots, 2 rows)
+2026-11-21T21:11:18.627Z  part 1  stills: done in 101.4 s
+2026-11-21T21:11:48.525Z  part 1  part 1 of 3, 9:16: 2 scenes, 18 shots
+2026-11-21T21:11:48.526Z  part 1  sound: start
+2026-11-21T21:12:21.376Z  part 1    F:\Video Studio\runs\2026-11-21-plague-genes\part-1\audio\mix.wav: 43.65 s, -14.0 LUFS, true peak -1.28 dB, 2 music moods, 44 effects, music -31.6 dB under the voice
+2026-11-21T21:12:21.377Z  part 1  sound: done in 32.9 s
+2026-11-21T21:12:21.377Z  part 1  video: start
+2026-11-21T21:12:21.419Z  part 1  bundle: start
+2026-11-21T21:12:47.253Z  part 1  bundle: done in 25.8 s
+2026-11-22T19:23:28.378Z  part 1  part 1 of 3, 9:16: 2 scenes, 18 shots
+2026-11-22T19:23:28.404Z  part 1  sound: start
+2026-11-22T19:23:28.661Z  part 1    mix is already up to date (the plan and the voice have not changed)
+2026-11-22T19:23:28.720Z  part 1  sound: done in 0.3 s
+2026-11-22T19:23:28.720Z  part 1  video: start
+2026-11-22T19:23:29.125Z  part 1  bundle: start
+2026-11-22T19:24:36.255Z  part 1  bundle: done in 67.1 s
+2026-11-22T19:54:14.188Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v1.mp4: 43.67 s of video, 1080x1920, in 1753.8 s (40.16 s per video second)
+2026-11-22T19:54:14.205Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v1.srt
+2026-11-22T19:54:14.447Z  part 1  video: done in 1845.7 s
+2026-11-22T19:58:13.628Z  part 1  part 1 of 3, 9:16: 2 scenes, 18 shots
+2026-11-22T19:58:13.630Z  part 1  time: start
+2026-11-22T19:58:13.641Z  part 1    18 shots over 43.7 s: shortest 1.4 s, longest 3.8 s
+2026-11-22T19:58:13.644Z  part 1  time: done in 0.0 s
+2026-11-22T19:58:13.645Z  part 1  stills: start
+2026-11-22T19:58:13.684Z  part 1  bundle: start
+2026-11-22T19:58:52.121Z  part 1  bundle: done in 38.4 s
+2026-11-22T19:59:56.462Z  part 1    18 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-22T19:59:57.097Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-22T19:59:59.296Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-22T20:00:00.608Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (6 shots, 2 rows)
+2026-11-22T20:00:00.609Z  part 1  stills: done in 107.0 s
+2026-11-22T20:00:24.289Z  part 1  part 1 of 3, 9:16: 2 scenes, 18 shots
+2026-11-22T20:00:24.290Z  part 1  sound: start
+2026-11-22T20:01:21.475Z  part 1    F:\Video Studio\runs\2026-11-21-plague-genes\part-1\audio\mix.wav: 43.65 s, -14.0 LUFS, true peak -1.28 dB, 2 music moods, 44 effects, music -31.6 dB under the voice
+2026-11-22T20:01:21.475Z  part 1  sound: done in 57.2 s
+2026-11-22T20:01:21.475Z  part 1  video: start
+2026-11-22T20:01:21.511Z  part 1  bundle: start
+2026-11-22T20:01:38.386Z  part 1  bundle: done in 16.9 s
+2026-11-22T20:18:31.287Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v2.mp4: 43.67 s of video, 1080x1920, in 1010.0 s (23.13 s per video second)
+2026-11-22T20:18:31.293Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v2.srt
+2026-11-22T20:18:31.856Z  part 1  video: done in 1030.4 s
+2026-11-22T20:37:49.652Z  part 1  part 1 of 3, 9:16: 2 scenes, 18 shots
+2026-11-22T20:37:49.653Z  part 1  time: start
+2026-11-22T20:37:49.688Z  part 1    18 shots over 43.7 s: shortest 1.4 s, longest 3.8 s
+2026-11-22T20:37:49.688Z  part 1  time: done in 0.0 s
+2026-11-22T20:37:49.689Z  part 1  sound: start
+2026-11-22T20:38:14.208Z  part 1    F:\Video Studio\runs\2026-11-21-plague-genes\part-1\audio\mix.wav: 43.65 s, -14.0 LUFS, true peak -1.29 dB, 2 music moods, 45 effects, music -31.6 dB under the voice
+2026-11-22T20:38:14.209Z  part 1  sound: done in 24.5 s
+2026-11-22T20:38:14.209Z  part 1  stills: start
+2026-11-22T20:38:14.233Z  part 1  bundle: start
+2026-11-22T20:39:07.753Z  part 1  bundle: done in 53.5 s
+2026-11-22T20:40:12.895Z  part 1    18 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-22T20:40:14.963Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-22T20:40:16.231Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-22T20:40:16.911Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (6 shots, 2 rows)
+2026-11-22T20:40:16.911Z  part 1  stills: done in 122.7 s
+2026-11-22T20:40:16.912Z  part 1  video: start
+2026-11-22T20:54:44.572Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v3.mp4: 43.67 s of video, 1080x1920, in 866.4 s (19.84 s per video second)
+2026-11-22T20:54:44.575Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v3.srt
+2026-11-22T20:54:44.614Z  part 1  video: done in 867.7 s
+2026-11-22T21:12:46.293Z  part 1  part 1 of 3, 9:16: 2 scenes, 18 shots
+2026-11-22T21:12:46.294Z  part 1  time: start
+2026-11-22T21:12:46.298Z  part 1    18 shots over 43.7 s: shortest 1.4 s, longest 3.8 s
+2026-11-22T21:12:46.298Z  part 1  time: done in 0.0 s
+2026-11-22T21:12:46.299Z  part 1  stills: start
+2026-11-22T21:12:46.317Z  part 1  bundle: start
+2026-11-22T21:13:19.300Z  part 1  bundle: done in 33.0 s
+2026-11-22T21:14:07.154Z  part 1    18 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-22T21:14:07.477Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-22T21:14:08.733Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-22T21:14:09.418Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (6 shots, 2 rows)
+2026-11-22T21:14:09.418Z  part 1  stills: done in 83.1 s
+2026-11-22T21:15:15.857Z  part 1  part 1 of 3, 9:16: 2 scenes, 18 shots
+2026-11-22T21:15:15.858Z  part 1  time: start
+2026-11-22T21:15:15.861Z  part 1    18 shots over 43.7 s: shortest 1.4 s, longest 3.8 s
+2026-11-22T21:15:15.862Z  part 1  time: done in 0.0 s
+2026-11-22T21:15:15.862Z  part 1  stills: start
+2026-11-22T21:15:15.880Z  part 1  bundle: start
+2026-11-22T21:15:32.711Z  part 1  bundle: done in 16.8 s
+2026-11-22T21:16:22.213Z  part 1    18 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-22T21:16:22.493Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-22T21:16:23.735Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-22T21:16:24.507Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (6 shots, 2 rows)
+2026-11-22T21:16:24.507Z  part 1  stills: done in 68.6 s
+2026-11-22T21:17:15.641Z  part 1  part 1 of 3, 9:16: 2 scenes, 18 shots
+2026-11-22T21:17:15.642Z  part 1  time: start
+2026-11-22T21:17:15.646Z  part 1    18 shots over 43.7 s: shortest 1.4 s, longest 3.8 s
+2026-11-22T21:17:15.646Z  part 1  time: done in 0.0 s
+2026-11-22T21:17:15.647Z  part 1  stills: start
+2026-11-22T21:17:15.665Z  part 1  bundle: start
+2026-11-22T21:17:37.730Z  part 1  bundle: done in 22.1 s
+2026-11-22T21:18:26.227Z  part 1    18 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-22T21:18:26.498Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-22T21:18:27.748Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-22T21:18:28.463Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (6 shots, 2 rows)
+2026-11-22T21:18:28.464Z  part 1  stills: done in 72.8 s
+2026-11-22T21:18:43.565Z  part 1  part 1 of 3, 9:16: 2 scenes, 18 shots
+2026-11-22T21:18:43.565Z  part 1  sound: start
+2026-11-22T21:19:22.142Z  part 1    F:\Video Studio\runs\2026-11-21-plague-genes\part-1\audio\mix.wav: 43.65 s, -14.0 LUFS, true peak -1.28 dB, 2 music moods, 44 effects, music -31.7 dB under the voice
+2026-11-22T21:19:22.143Z  part 1  sound: done in 38.6 s
+2026-11-22T21:19:22.143Z  part 1  video: start
+2026-11-22T21:19:22.166Z  part 1  bundle: start
+2026-11-22T21:19:39.877Z  part 1  bundle: done in 17.7 s
+2026-11-22T21:36:10.871Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v4.mp4: 43.67 s of video, 1080x1920, in 987.7 s (22.62 s per video second)
+2026-11-22T21:36:10.875Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v4.srt
+2026-11-22T21:36:10.896Z  part 1  video: done in 1008.8 s
+2026-11-22T21:37:49.385Z  part 1  part 1 of 3, 9:16: 2 scenes, 18 shots
+2026-11-22T21:37:49.386Z  part 1  stills: start
+2026-11-22T21:37:49.408Z  part 1  bundle: start
+2026-11-22T21:38:08.752Z  part 1  bundle: done in 19.3 s
+2026-11-22T21:38:55.605Z  part 1    18 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-22T21:38:55.912Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-22T21:38:57.121Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-22T21:38:57.832Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (6 shots, 2 rows)
+2026-11-22T21:38:57.833Z  part 1  stills: done in 68.4 s
+2026-11-22T21:38:57.833Z  part 1  video: start
+2026-11-22T21:55:14.424Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v5.mp4: 43.67 s of video, 1080x1920, in 975.4 s (22.34 s per video second)
+2026-11-22T21:55:14.429Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v5.srt
+2026-11-22T21:55:14.443Z  part 1  video: done in 976.6 s
+2026-11-23T10:20:09.664Z  part 1  part 1 of 3, 9:16: 2 scenes, 18 shots
+2026-11-23T10:20:09.685Z  part 1  time: start
+2026-11-23T10:20:09.739Z  part 1    18 shots over 43.7 s: shortest 1.4 s, longest 3.8 s
+2026-11-23T10:20:09.740Z  part 1  time: done in 0.1 s
+2026-11-23T10:20:09.740Z  part 1  stills: start
+2026-11-23T10:20:10.025Z  part 1  bundle: start
+2026-11-23T10:21:30.815Z  part 1  bundle: done in 80.8 s
+2026-11-23T10:23:48.151Z  part 1    18 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-23T10:23:52.711Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-23T10:23:54.791Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-23T10:23:56.001Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (6 shots, 2 rows)
+2026-11-23T10:23:56.002Z  part 1  stills: done in 226.3 s
+2026-11-23T10:26:05.031Z  part 1  part 1 of 3, 9:16: 2 scenes, 18 shots
+2026-11-23T10:26:05.033Z  part 1  sound: start
+2026-11-23T10:27:04.350Z  part 1    F:\Video Studio\runs\2026-11-21-plague-genes\part-1\audio\mix.wav: 43.65 s, -14.0 LUFS, true peak -1.28 dB, 2 music moods, 46 effects, music -31.7 dB under the voice
+2026-11-23T10:27:04.352Z  part 1  sound: done in 59.3 s
+2026-11-23T10:27:04.352Z  part 1  video: start
+2026-11-23T10:27:04.438Z  part 1  bundle: start
+2026-11-23T10:27:39.295Z  part 1  bundle: done in 34.9 s
+2026-11-23T11:18:48.871Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v6.mp4: 43.67 s of video, 1080x1920, in 3065.3 s (70.20 s per video second)
+2026-11-23T11:18:48.893Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v6.srt
+2026-11-23T11:18:49.203Z  part 1  video: done in 3104.9 s
+2026-11-23T13:59:49.898Z  part 1  part 1 of 3, 9:16: 2 scenes, 18 shots
+2026-11-23T13:59:49.900Z  part 1  voice: start
+2026-11-23T14:00:19.951Z  part 1    voice.wav: 44.79 s, 139 words, timings from estimated, -17.11 LUFS
+2026-11-23T14:00:19.952Z  part 1  voice: done in 30.1 s
+2026-11-23T14:00:19.954Z  part 1  time: start
+2026-11-23T14:00:20.002Z  part 1    18 shots over 44.8 s: shortest 1.4 s, longest 3.9 s
+2026-11-23T14:00:20.003Z  part 1  time: done in 0.1 s
+2026-11-23T14:00:20.005Z  part 1  stills: start
+2026-11-23T14:00:20.348Z  part 1  bundle: start
+2026-11-23T14:01:16.713Z  part 1  bundle: done in 56.4 s
+2026-11-23T14:03:42.720Z  part 1    18 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-23T14:03:48.124Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-23T14:03:49.756Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-23T14:03:50.690Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (6 shots, 2 rows)
+2026-11-23T14:03:50.690Z  part 1  stills: done in 210.7 s
+2026-11-23T14:06:00.097Z  part 1  part 1 of 4, 9:16: 2 scenes, 14 shots
+2026-11-23T14:06:00.099Z  part 1  voice: start
+2026-11-23T14:06:20.291Z  part 1    voice.wav: 34.53 s, 101 words, timings from heard, -17.09 LUFS
+2026-11-23T14:06:20.291Z  part 1  voice: done in 20.2 s
+2026-11-23T14:06:20.293Z  part 1  time: start
+2026-11-23T14:06:20.330Z  part 1    14 shots over 34.5 s: shortest 1.4 s, longest 5.4 s
+2026-11-23T14:06:20.332Z  part 1    PROBLEM: shot "s14" stays on screen 5.4 s; split its words into two shots
+2026-11-23T14:06:38.899Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-23T14:06:38.901Z  part 1  time: start
+2026-11-23T14:06:38.913Z  part 1    15 shots over 34.5 s: shortest 1.4 s, longest 3.6 s
+2026-11-23T14:06:38.914Z  part 1  time: done in 0.0 s
+2026-11-23T14:06:38.915Z  part 1  stills: start
+2026-11-23T14:06:39.249Z  part 1  bundle: start
+2026-11-23T14:07:13.614Z  part 1  bundle: done in 34.4 s
+2026-11-23T14:08:44.070Z  part 1    15 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-23T14:08:44.603Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-23T14:08:46.609Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-23T14:08:47.242Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-23T14:08:47.242Z  part 1  stills: done in 128.3 s
+2026-11-23T14:12:53.973Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-23T14:12:53.976Z  part 1  stills: start
+2026-11-23T14:12:54.028Z  part 1  bundle: start
+2026-11-23T14:13:32.348Z  part 1  bundle: done in 38.3 s
+2026-11-23T14:15:18.325Z  part 1    15 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-23T14:15:18.866Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-23T14:15:20.637Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-23T14:15:21.353Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-23T14:15:21.354Z  part 1  stills: done in 147.4 s
+2026-11-23T14:15:40.150Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-23T14:15:40.153Z  part 1  sound: start
+2026-11-23T14:16:49.454Z  part 1    F:\Video Studio\runs\2026-11-21-plague-genes\part-1\audio\mix.wav: 34.53 s, -14.01 LUFS, true peak -1.28 dB, 2 music moods, 32 effects, music -31.7 dB under the voice
+2026-11-23T14:16:49.455Z  part 1  sound: done in 69.3 s
+2026-11-23T14:16:49.456Z  part 1  video: start
+2026-11-23T14:16:49.528Z  part 1  bundle: start
+2026-11-23T14:17:17.188Z  part 1  bundle: done in 27.7 s
+2026-11-23T15:03:18.758Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v7.mp4: 34.53 s of video, 1080x1920, in 2757.5 s (79.85 s per video second)
+2026-11-23T15:03:18.772Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v7.srt
+2026-11-23T15:03:19.093Z  part 1  video: done in 2789.6 s
+2026-11-23T21:31:57.480Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-23T21:31:57.521Z  part 1  time: start
+2026-11-23T21:31:57.552Z  part 1    15 shots over 34.5 s: shortest 1.4 s, longest 3.6 s
+2026-11-23T21:31:57.553Z  part 1  time: done in 0.0 s
+2026-11-23T21:31:57.553Z  part 1  stills: start
+2026-11-23T21:31:57.799Z  part 1  bundle: start
+2026-11-23T21:32:39.692Z  part 1  bundle: done in 41.9 s
+2026-11-23T21:33:32.832Z  part 1    15 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-23T21:33:33.163Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-23T21:33:34.708Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-23T21:33:35.125Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-23T21:33:35.125Z  part 1  stills: done in 97.6 s
+2026-11-23T21:34:58.237Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-23T21:34:58.238Z  part 1  stills: start
+2026-11-23T21:34:58.277Z  part 1  bundle: start
+2026-11-23T21:35:20.683Z  part 1  bundle: done in 22.4 s
+2026-11-23T21:35:57.605Z  part 1    15 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-23T21:35:57.959Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-23T21:35:59.441Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-23T21:35:59.845Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-23T21:35:59.846Z  part 1  stills: done in 61.6 s
+2026-11-23T21:36:51.733Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-23T21:36:51.734Z  part 1  stills: start
+2026-11-23T21:36:51.757Z  part 1  bundle: start
+2026-11-23T21:37:13.726Z  part 1  bundle: done in 22.0 s
+2026-11-23T21:37:48.968Z  part 1    15 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-23T21:37:49.334Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-23T21:37:50.775Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-23T21:37:51.196Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-23T21:37:51.196Z  part 1  stills: done in 59.5 s
+2026-11-23T21:41:37.521Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-23T21:41:37.522Z  part 1  time: start
+2026-11-23T21:41:37.525Z  part 1    15 shots over 34.5 s: shortest 1.4 s, longest 3.6 s
+2026-11-23T21:41:37.526Z  part 1  time: done in 0.0 s
+2026-11-23T21:41:37.526Z  part 1  stills: start
+2026-11-23T21:41:37.541Z  part 1  bundle: start
+2026-11-23T21:41:59.746Z  part 1  bundle: done in 22.2 s
+2026-11-23T21:42:31.074Z  part 1    15 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-23T21:42:31.371Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-23T21:42:32.703Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-23T21:42:33.223Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-23T21:42:33.223Z  part 1  stills: done in 55.7 s
+2026-11-23T21:43:47.812Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-23T21:43:47.813Z  part 1  stills: start
+2026-11-23T21:43:47.833Z  part 1  bundle: start
+2026-11-23T21:44:11.090Z  part 1  bundle: done in 23.3 s
+2026-11-23T21:44:42.824Z  part 1    15 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-23T21:44:43.130Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-23T21:44:44.522Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-23T21:44:45.073Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-23T21:44:45.073Z  part 1  stills: done in 57.3 s
+2026-11-23T21:44:55.503Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-23T21:44:55.504Z  part 1  sound: start
+2026-11-23T21:45:18.755Z  part 1    F:\Video Studio\runs\2026-11-21-plague-genes\part-1\audio\mix.wav: 34.53 s, -14.01 LUFS, true peak -1.28 dB, 2 music moods, 41 effects, music -31.7 dB under the voice
+2026-11-23T21:45:18.755Z  part 1  sound: done in 23.3 s
+2026-11-23T21:45:18.756Z  part 1  video: start
+2026-11-23T21:45:18.778Z  part 1  bundle: start
+2026-11-23T21:45:33.555Z  part 1  bundle: done in 14.8 s
+2026-11-23T21:51:07.182Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v8.mp4: 34.53 s of video, 1080x1920, in 329.2 s (9.53 s per video second)
+2026-11-23T21:51:07.193Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v8.srt
+2026-11-23T21:51:07.244Z  part 1  video: done in 348.5 s
+2026-11-23T22:00:42.408Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-23T22:00:42.408Z  part 1  time: start
+2026-11-23T22:00:42.413Z  part 1    15 shots over 34.5 s: shortest 1.4 s, longest 3.6 s
+2026-11-23T22:00:42.413Z  part 1  time: done in 0.0 s
+2026-11-23T22:00:42.413Z  part 1  stills: start
+2026-11-23T22:00:42.429Z  part 1  bundle: start
+2026-11-23T22:01:15.625Z  part 1  bundle: done in 33.2 s
+2026-11-23T22:01:51.953Z  part 1    15 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-23T22:01:52.273Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-23T22:01:53.594Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-23T22:01:54.008Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-23T22:01:54.008Z  part 1  stills: done in 71.6 s
+2026-11-23T22:03:59.907Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-23T22:03:59.907Z  part 1  stills: start
+2026-11-23T22:03:59.931Z  part 1  bundle: start
+2026-11-23T22:04:10.252Z  part 1  bundle: done in 10.3 s
+2026-11-23T22:04:50.822Z  part 1    15 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-23T22:04:51.163Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-23T22:04:52.678Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-23T22:04:53.155Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-23T22:04:53.155Z  part 1  stills: done in 53.2 s
+2026-11-23T22:05:49.209Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-23T22:05:49.211Z  part 1  stills: start
+2026-11-23T22:05:49.232Z  part 1  bundle: start
+2026-11-23T22:06:00.721Z  part 1  bundle: done in 11.5 s
+2026-11-23T22:06:39.151Z  part 1    15 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-23T22:06:39.467Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-23T22:06:40.846Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-23T22:06:41.254Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-23T22:06:41.254Z  part 1  stills: done in 52.0 s
+2026-11-23T22:06:52.930Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-23T22:06:52.931Z  part 1  sound: start
+2026-11-23T22:07:10.030Z  part 1    F:\Video Studio\runs\2026-11-21-plague-genes\part-1\audio\mix.wav: 34.53 s, -14.01 LUFS, true peak -1.28 dB, 2 music moods, 39 effects, music -31.7 dB under the voice
+2026-11-23T22:07:10.030Z  part 1  sound: done in 17.1 s
+2026-11-23T22:07:10.031Z  part 1  video: start
+2026-11-23T22:07:10.052Z  part 1  bundle: start
+2026-11-23T22:07:15.519Z  part 1  bundle: done in 5.5 s
+2026-11-23T22:15:33.449Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v9.mp4: 34.53 s of video, 1080x1920, in 491.7 s (14.24 s per video second)
+2026-11-23T22:15:33.453Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v9.srt
+2026-11-23T22:15:33.517Z  part 1  video: done in 503.5 s
+2026-11-24T11:46:44.072Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-24T11:46:44.090Z  part 1  stills: start
+2026-11-24T11:46:44.421Z  part 1  bundle: start
+2026-11-24T11:48:09.193Z  part 1  bundle: done in 84.8 s
+2026-11-24T11:49:37.784Z  part 1    15 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-24T11:49:42.705Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-24T11:49:44.732Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-24T11:49:45.295Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-24T11:49:45.296Z  part 1  stills: done in 181.2 s
+2026-11-24T11:50:09.419Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-24T11:50:09.422Z  part 1  video: start
+2026-11-24T11:50:09.472Z  part 1  bundle: start
+2026-11-24T11:50:38.128Z  part 1  bundle: done in 28.7 s
+2026-11-24T12:04:30.595Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-24T12:04:30.596Z  part 1  time: start
+2026-11-24T12:04:30.599Z  part 1    15 shots over 34.5 s: shortest 1.4 s, longest 3.6 s
+2026-11-24T12:04:30.740Z  part 1  time: done in 0.1 s
+2026-11-24T12:04:30.740Z  part 1  stills: start
+2026-11-24T12:04:30.947Z  part 1  bundle: start
+2026-11-24T12:04:57.969Z  part 1  bundle: done in 27.0 s
+2026-11-24T12:05:32.687Z  part 1    15 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-24T12:05:33.584Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-24T12:05:34.746Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-24T12:05:35.136Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-24T12:05:35.137Z  part 1  stills: done in 64.4 s
+2026-11-24T12:06:34.902Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-24T12:06:34.903Z  part 1  stills: start
+2026-11-24T12:06:34.917Z  part 1  bundle: start
+2026-11-24T12:06:52.593Z  part 1  bundle: done in 17.7 s
+2026-11-24T12:07:26.222Z  part 1    15 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-24T12:07:26.502Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-24T12:07:27.666Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-24T12:07:28.042Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-24T12:07:28.043Z  part 1  stills: done in 53.1 s
+2026-11-24T12:07:42.601Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-24T12:07:42.602Z  part 1  sound: start
+2026-11-24T12:08:05.342Z  part 1    F:\Video Studio\runs\2026-11-21-plague-genes\part-1\audio\mix.wav: 34.53 s, -14.01 LUFS, true peak -1.26 dB, 2 music moods, 33 effects, music -31.7 dB under the voice
+2026-11-24T12:08:05.342Z  part 1  sound: done in 22.7 s
+2026-11-24T12:08:05.343Z  part 1  video: start
+2026-11-24T12:08:05.366Z  part 1  bundle: start
+2026-11-24T12:08:12.026Z  part 1  bundle: done in 6.7 s
+2026-11-24T12:17:22.857Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v10.mp4: 34.53 s of video, 1080x1920, in 544.3 s (15.76 s per video second)
+2026-11-24T12:17:22.861Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v10.srt
+2026-11-24T12:17:22.953Z  part 1  video: done in 557.6 s
+2026-11-24T12:21:25.258Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-24T12:21:25.259Z  part 1  stills: start
+2026-11-24T12:21:25.279Z  part 1  bundle: start
+2026-11-24T12:21:49.019Z  part 1  bundle: done in 23.7 s
+2026-11-24T12:22:23.555Z  part 1    15 stills in runs\2026-11-21-plague-genes\part-1\stills\9x16
+2026-11-24T12:22:23.849Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-24T12:22:25.050Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-24T12:22:25.438Z  part 1    runs\2026-11-21-plague-genes\part-1\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-24T12:22:25.439Z  part 1  stills: done in 60.2 s
+2026-11-24T12:22:43.067Z  part 1  part 1 of 4, 9:16: 2 scenes, 15 shots
+2026-11-24T12:22:43.068Z  part 1  video: start
+2026-11-24T12:22:43.082Z  part 1  bundle: start
+2026-11-24T12:22:48.173Z  part 1  bundle: done in 5.1 s
+2026-11-24T12:32:28.176Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v11.mp4: 34.53 s of video, 1080x1920, in 573.5 s (16.61 s per video second)
+2026-11-24T12:32:28.179Z  part 1    runs\2026-11-21-plague-genes\part-1\out\plague-genes-part-1-9x16-v11.srt
+2026-11-24T12:32:28.286Z  part 1  video: done in 585.2 s
+2026-11-24T13:20:16.879Z  part 2  part 2 of 4, 9:16: 2 scenes, 12 shots
+2026-11-24T13:20:16.880Z  part 2  voice: start
+2026-11-24T13:29:15.388Z  part 2    voice.wav: 33.77 s, 92 words, timings from estimated, -17.13 LUFS
+2026-11-24T13:29:15.441Z  part 2  voice: done in 538.5 s
+2026-11-24T13:29:15.547Z  part 2  time: start
+2026-11-24T13:29:15.562Z  part 2    12 shots over 33.8 s: shortest 1.5 s, longest 5.2 s
+2026-11-24T13:29:15.563Z  part 2    note: shot "s27" is 5.2 s long, a little over the 4 s a shot should take
+2026-11-24T13:29:15.563Z  part 2  time: done in 0.0 s
+2026-11-24T13:29:15.563Z  part 2  stills: start
+2026-11-24T13:29:15.564Z  part 2  bundle: start
+2026-11-24T13:29:56.613Z  part 2  bundle: done in 41.0 s
+2026-11-24T13:30:56.224Z  part 2    12 stills in runs\2026-11-21-plague-genes\part-2\stills\9x16
+2026-11-24T13:30:56.673Z  part 2    runs\2026-11-21-plague-genes\part-2\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-24T13:30:58.069Z  part 2    runs\2026-11-21-plague-genes\part-2\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-24T13:30:58.069Z  part 2  stills: done in 102.5 s
+2026-11-24T13:32:46.981Z  part 2  part 2 of 4, 9:16: 2 scenes, 12 shots
+2026-11-24T13:32:46.982Z  part 2  time: start
+2026-11-24T13:32:46.987Z  part 2    12 shots over 33.8 s: shortest 1.5 s, longest 5.2 s
+2026-11-24T13:32:46.987Z  part 2    note: shot "s27" is 5.2 s long, a little over the 4 s a shot should take
+2026-11-24T13:32:46.988Z  part 2  time: done in 0.0 s
+2026-11-24T13:32:46.988Z  part 2  stills: start
+2026-11-24T13:32:46.989Z  part 2  bundle: start
+2026-11-24T13:32:55.838Z  part 2  bundle: done in 8.8 s
+2026-11-24T13:33:33.408Z  part 2    12 stills in runs\2026-11-21-plague-genes\part-2\stills\9x16
+2026-11-24T13:33:33.703Z  part 2    runs\2026-11-21-plague-genes\part-2\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-24T13:33:34.977Z  part 2    runs\2026-11-21-plague-genes\part-2\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-24T13:33:34.977Z  part 2  stills: done in 48.0 s
+2026-11-24T13:33:54.345Z  part 2  part 2 of 4, 9:16: 2 scenes, 12 shots
+2026-11-24T13:33:54.346Z  part 2  sound: start
+2026-11-24T13:34:14.336Z  part 2    F:\Video Studio\runs\2026-11-21-plague-genes\part-2\audio\mix.wav: 33.77 s, -14.0 LUFS, true peak -1.28 dB, 2 music moods, 18 effects, music -31.4 dB under the voice
+2026-11-24T13:34:14.336Z  part 2  sound: done in 20.0 s
+2026-11-24T13:34:14.337Z  part 2  video: start
+2026-11-24T13:34:14.360Z  part 2  bundle: start
+2026-11-24T13:34:18.900Z  part 2  bundle: done in 4.5 s
+2026-11-24T13:46:13.335Z  part 2    runs\2026-11-21-plague-genes\part-2\out\plague-genes-part-2-9x16-v1.mp4: 33.80 s of video, 1080x1920, in 707.3 s (20.93 s per video second)
+2026-11-24T13:46:13.408Z  part 2    runs\2026-11-21-plague-genes\part-2\out\plague-genes-part-2-9x16-v1.srt
+2026-11-24T13:46:13.710Z  part 2  video: done in 719.4 s
+2026-11-24T20:29:50.241Z  part 3  part 3 of 4, 9:16: 2 scenes, 15 shots
+2026-11-24T20:29:50.282Z  part 3  voice: start
+2026-11-24T20:46:13.893Z  part 3    voice.wav: 36.71 s, 104 words, timings from estimated, -17.09 LUFS
+2026-11-24T20:46:13.902Z  part 3  voice: done in 983.6 s
+2026-11-24T20:46:13.985Z  part 3  time: start
+2026-11-24T20:46:14.079Z  part 3    15 shots over 36.7 s: shortest 1.2 s, longest 4.6 s
+2026-11-24T20:46:14.081Z  part 3    note: shot "s33" is 4.6 s long, a little over the 4 s a shot should take
+2026-11-24T20:46:14.082Z  part 3    note: shot "s37" is only 1.2 s long
+2026-11-24T20:46:14.083Z  part 3  time: done in 0.1 s
+2026-11-24T20:46:14.084Z  part 3  stills: start
+2026-11-24T20:46:14.088Z  part 3  bundle: start
+2026-11-24T20:47:10.081Z  part 3  bundle: done in 56.0 s
+2026-11-24T20:48:47.106Z  part 3    15 stills in runs\2026-11-21-plague-genes\part-3\stills\9x16
+2026-11-24T20:48:47.754Z  part 3    runs\2026-11-21-plague-genes\part-3\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-24T20:48:49.687Z  part 3    runs\2026-11-21-plague-genes\part-3\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-24T20:48:50.221Z  part 3    runs\2026-11-21-plague-genes\part-3\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-24T20:48:50.222Z  part 3  stills: done in 156.1 s
+2026-11-24T20:51:27.249Z  part 3  part 3 of 4, 9:16: 2 scenes, 15 shots
+2026-11-24T20:51:27.251Z  part 3  stills: start
+2026-11-24T20:51:27.257Z  part 3  bundle: start
+2026-11-24T20:51:47.592Z  part 3  bundle: done in 20.3 s
+2026-11-24T20:52:59.442Z  part 3    15 stills in runs\2026-11-21-plague-genes\part-3\stills\9x16
+2026-11-24T20:52:59.947Z  part 3    runs\2026-11-21-plague-genes\part-3\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-24T20:53:01.813Z  part 3    runs\2026-11-21-plague-genes\part-3\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-24T20:53:02.374Z  part 3    runs\2026-11-21-plague-genes\part-3\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-24T20:53:02.374Z  part 3  stills: done in 95.1 s
+2026-11-24T20:54:35.948Z  part 3  part 3 of 4, 9:16: 2 scenes, 15 shots
+2026-11-24T20:54:35.950Z  part 3  stills: start
+2026-11-24T20:54:35.956Z  part 3  bundle: start
+2026-11-24T20:54:56.624Z  part 3  bundle: done in 20.7 s
+2026-11-24T20:56:06.616Z  part 3    15 stills in runs\2026-11-21-plague-genes\part-3\stills\9x16
+2026-11-24T20:56:07.084Z  part 3    runs\2026-11-21-plague-genes\part-3\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-24T20:56:08.813Z  part 3    runs\2026-11-21-plague-genes\part-3\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-24T20:56:09.354Z  part 3    runs\2026-11-21-plague-genes\part-3\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-24T20:56:09.355Z  part 3  stills: done in 93.4 s
+2026-11-24T20:56:30.682Z  part 3  part 3 of 4, 9:16: 2 scenes, 15 shots
+2026-11-24T20:56:30.685Z  part 3  sound: start
+2026-11-24T20:57:11.657Z  part 3    F:\Video Studio\runs\2026-11-21-plague-genes\part-3\audio\mix.wav: 36.71 s, -14.0 LUFS, true peak -1.29 dB, 2 music moods, 30 effects, music -31.9 dB under the voice
+2026-11-24T20:57:11.658Z  part 3  sound: done in 41.0 s
+2026-11-24T20:57:11.658Z  part 3  video: start
+2026-11-24T20:57:11.726Z  part 3  bundle: start
+2026-11-24T20:57:25.235Z  part 3  bundle: done in 13.5 s
+2026-11-24T21:16:04.706Z  part 3    runs\2026-11-21-plague-genes\part-3\out\plague-genes-part-3-9x16-v1.mp4: 36.73 s of video, 1080x1920, in 1112.3 s (30.28 s per video second)
+2026-11-24T21:16:04.710Z  part 3    runs\2026-11-21-plague-genes\part-3\out\plague-genes-part-3-9x16-v1.srt
+2026-11-24T21:16:04.876Z  part 3  video: done in 1133.2 s
+2026-11-24T21:16:43.553Z  part 3  part 3 of 4, 9:16: 2 scenes, 15 shots
+2026-11-24T21:16:43.554Z  part 3  video: start
+2026-11-24T21:16:43.574Z  part 3  bundle: start
+2026-11-24T21:17:01.422Z  part 3  bundle: done in 17.8 s
+2026-11-24T21:39:45.585Z  part 3    runs\2026-11-21-plague-genes\part-3\out\plague-genes-part-3-9x16-v2.mp4: 36.73 s of video, 1080x1920, in 1359.9 s (37.02 s per video second)
+2026-11-24T21:39:45.590Z  part 3    runs\2026-11-21-plague-genes\part-3\out\plague-genes-part-3-9x16-v2.srt
+2026-11-24T21:39:45.711Z  part 3  video: done in 1382.2 s
+2026-11-24T21:40:20.960Z  part 3  part 3 of 4, 9:16: 2 scenes, 15 shots
+2026-11-24T21:40:20.961Z  part 3  time: start
+2026-11-24T21:40:20.969Z  part 3    15 shots over 36.7 s: shortest 1.2 s, longest 4.6 s
+2026-11-24T21:40:20.970Z  part 3    note: shot "s33" is 4.6 s long, a little over the 4 s a shot should take
+2026-11-24T21:40:20.971Z  part 3    note: shot "s37" is only 1.2 s long
+2026-11-24T21:40:20.971Z  part 3  time: done in 0.0 s
+2026-11-24T21:40:20.972Z  part 3  video: start
+2026-11-24T21:40:20.999Z  part 3  bundle: start
+2026-11-24T21:40:40.288Z  part 3  bundle: done in 19.3 s
+2026-11-25T16:49:50.910Z  part 3  part 3 of 4, 9:16: 2 scenes, 15 shots
+2026-11-25T16:49:50.921Z  part 3  time: start
+2026-11-25T16:49:51.078Z  part 3    15 shots over 36.7 s: shortest 1.2 s, longest 4.6 s
+2026-11-25T16:49:51.079Z  part 3    note: shot "s33" is 4.6 s long, a little over the 4 s a shot should take
+2026-11-25T16:49:51.080Z  part 3    note: shot "s37" is only 1.2 s long
+2026-11-25T16:49:51.080Z  part 3  time: done in 0.2 s
+2026-11-25T16:49:51.081Z  part 3  video: start
+2026-11-25T16:49:51.617Z  part 3  bundle: start
+2026-11-25T16:50:35.958Z  part 3  bundle: done in 44.2 s
+2026-11-25T19:24:19.051Z  part 3  part 3 of 4, 9:16: 2 scenes, 15 shots
+2026-11-25T19:24:19.076Z  part 3  time: start
+2026-11-25T19:24:19.149Z  part 3    15 shots over 36.7 s: shortest 1.2 s, longest 4.6 s
+2026-11-25T19:24:19.316Z  part 3    note: shot "s33" is 4.6 s long, a little over the 4 s a shot should take
+2026-11-25T19:24:19.336Z  part 3    note: shot "s37" is only 1.2 s long
+2026-11-25T19:24:19.336Z  part 3  time: done in 0.3 s
+2026-11-25T19:24:30.355Z  part 3  part 3 of 4, 9:16: 2 scenes, 15 shots
+2026-11-25T19:24:30.357Z  part 3  video: start
+2026-11-25T19:24:30.674Z  part 3  bundle: start
+2026-11-25T19:25:31.118Z  part 3  bundle: done in 60.4 s
+2026-11-25T19:38:14.520Z  part 3    runs\2026-11-21-plague-genes\part-3\out\plague-genes-part-3-9x16-v3.mp4: 36.73 s of video, 1080x1920, in 743.8 s (20.25 s per video second)
+2026-11-25T19:38:14.524Z  part 3    runs\2026-11-21-plague-genes\part-3\out\plague-genes-part-3-9x16-v3.srt
+2026-11-25T19:38:14.671Z  part 3  video: done in 824.3 s
+2026-11-25T19:47:44.790Z  part 3  part 3 of 4, 9:16: 2 scenes, 15 shots
+2026-11-25T19:47:44.791Z  part 3  stills: start
+2026-11-25T19:47:44.811Z  part 3  bundle: start
+2026-11-25T19:48:12.273Z  part 3  bundle: done in 27.5 s
+2026-11-25T19:48:55.034Z  part 3    15 stills in runs\2026-11-21-plague-genes\part-3\stills\9x16
+2026-11-25T19:48:55.374Z  part 3    runs\2026-11-21-plague-genes\part-3\stills\colours-9x16.png (the first shot of each of 2 scenes)
+2026-11-25T19:48:56.807Z  part 3    runs\2026-11-21-plague-genes\part-3\stills\sheet-9x16-1.png (12 shots, 3 rows)
+2026-11-25T19:48:57.254Z  part 3    runs\2026-11-21-plague-genes\part-3\stills\sheet-9x16-2.png (3 shots, 1 rows)
+2026-11-25T19:48:57.254Z  part 3  stills: done in 72.5 s
+2026-11-25T19:52:18.729Z  part 2  part 2 of 4, 9:16: 2 scenes, 12 shots
+2026-11-25T19:52:18.730Z  part 2  video: start
+2026-11-25T19:52:19.018Z  part 2  bundle: start
+2026-11-25T19:52:31.652Z  part 2  bundle: done in 12.6 s
+2026-11-25T20:04:20.876Z  part 2    runs\2026-11-21-plague-genes\part-2\out\plague-genes-part-2-9x16-v2.mp4: 33.80 s of video, 1080x1920, in 705.8 s (20.88 s per video second)
+2026-11-25T20:04:20.879Z  part 2    runs\2026-11-21-plague-genes\part-2\out\plague-genes-part-2-9x16-v2.srt
+2026-11-25T20:04:21.013Z  part 2  video: done in 722.3 s
+2026-11-25T20:04:24.728Z  part 3  part 3 of 4, 9:16: 2 scenes, 15 shots
+2026-11-25T20:04:24.729Z  part 3  video: start
+2026-11-25T20:04:24.744Z  part 3  bundle: start
+2026-11-25T20:04:42.561Z  part 3  bundle: done in 17.8 s
+2026-11-25T20:14:24.177Z  part 3    runs\2026-11-21-plague-genes\part-3\out\plague-genes-part-3-9x16-v4.mp4: 36.73 s of video, 1080x1920, in 577.5 s (15.72 s per video second)
+2026-11-25T20:14:24.181Z  part 3    runs\2026-11-21-plague-genes\part-3\out\plague-genes-part-3-9x16-v4.srt
+2026-11-25T20:14:24.297Z  part 3  video: done in 599.6 s

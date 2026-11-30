@@ -1,0 +1,306 @@
+{
+  "version": 1,
+  "score": {
+    "seed": 23632,
+    "shift": -3,
+    "tempo": 0.97,
+    "palette": "mystery",
+    "profile": "long",
+    "style": "cinema"
+  },
+  "music": [
+    {
+      "mood": "tense",
+      "startMs": 0
+    },
+    {
+      "mood": "unease",
+      "startMs": 11745
+    },
+    {
+      "mood": "reflective",
+      "startMs": 29291
+    },
+    {
+      "mood": "aftermath",
+      "startMs": 41661
+    }
+  ],
+  "sfx": [
+    {
+      "name": "rain",
+      "atMs": 0,
+      "durationMs": 10655,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 0
+    },
+    {
+      "name": "hit",
+      "atMs": 620,
+      "gainDb": 0,
+      "pan": 0,
+      "seed": 1
+    },
+    {
+      "name": "splash",
+      "atMs": 680,
+      "gainDb": -6,
+      "pan": 0,
+      "seed": 2
+    },
+    {
+      "name": "clunk",
+      "atMs": 1000,
+      "gainDb": -6,
+      "pan": -0.3,
+      "seed": 3
+    },
+    {
+      "name": "hit",
+      "atMs": 2080,
+      "gainDb": 2,
+      "pan": 0.4,
+      "seed": 4
+    },
+    {
+      "name": "splash",
+      "atMs": 2140,
+      "gainDb": -4,
+      "pan": 0.4,
+      "seed": 5
+    },
+    {
+      "name": "whoosh",
+      "atMs": 2900,
+      "gainDb": -4,
+      "pan": -0.4,
+      "seed": 6
+    },
+    {
+      "name": "pop",
+      "atMs": 4280,
+      "gainDb": -4,
+      "pan": 0.3,
+      "seed": 7
+    },
+    {
+      "name": "bubbles",
+      "atMs": 5400,
+      "durationMs": 1500,
+      "gainDb": -6,
+      "pan": 0,
+      "seed": 8
+    },
+    {
+      "name": "hit",
+      "atMs": 9320,
+      "gainDb": -6,
+      "pan": -0.5,
+      "seed": 9
+    },
+    {
+      "name": "wind",
+      "atMs": 10655,
+      "durationMs": 3820,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 10
+    },
+    {
+      "name": "whoosh",
+      "atMs": 10805,
+      "gainDb": 0,
+      "pan": 0,
+      "seed": 11
+    },
+    {
+      "name": "rise",
+      "atMs": 12045,
+      "gainDb": -2,
+      "pan": 0,
+      "seed": 12
+    },
+    {
+      "name": "boom",
+      "atMs": 12945,
+      "gainDb": -6,
+      "pan": 0,
+      "seed": 13
+    },
+    {
+      "name": "hum",
+      "atMs": 14475,
+      "durationMs": 15116,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 14
+    },
+    {
+      "name": "tick",
+      "atMs": 14625,
+      "durationMs": 2400,
+      "gainDb": -6,
+      "pan": 0,
+      "seed": 15
+    },
+    {
+      "name": "creak",
+      "atMs": 18797,
+      "gainDb": -2,
+      "pan": -0.4,
+      "seed": 16
+    },
+    {
+      "name": "creak",
+      "atMs": 19957,
+      "gainDb": -4,
+      "pan": 0.4,
+      "seed": 17
+    },
+    {
+      "name": "clunk",
+      "atMs": 20937,
+      "gainDb": -4,
+      "pan": 0,
+      "seed": 18
+    },
+    {
+      "name": "creak",
+      "atMs": 21837,
+      "gainDb": 0,
+      "pan": 0,
+      "seed": 19
+    },
+    {
+      "name": "thud",
+      "atMs": 21837,
+      "gainDb": -2,
+      "pan": 0,
+      "seed": 20
+    },
+    {
+      "name": "creak",
+      "atMs": 23837,
+      "gainDb": -4,
+      "pan": -0.5,
+      "seed": 21
+    },
+    {
+      "name": "blip",
+      "atMs": 25939,
+      "gainDb": -6,
+      "pan": 0.5,
+      "seed": 22
+    },
+    {
+      "name": "blip",
+      "atMs": 26979,
+      "gainDb": -6,
+      "pan": 0.5,
+      "seed": 23
+    },
+    {
+      "name": "blip",
+      "atMs": 28379,
+      "gainDb": -8,
+      "pan": 0.5,
+      "seed": 24
+    },
+    {
+      "name": "wind",
+      "atMs": 29591,
+      "durationMs": 19371,
+      "gainDb": -3,
+      "pan": 0,
+      "seed": 25
+    },
+    {
+      "name": "whoosh",
+      "atMs": 29741,
+      "gainDb": -2,
+      "pan": 0,
+      "seed": 26
+    },
+    {
+      "name": "swish",
+      "atMs": 32981,
+      "gainDb": -6,
+      "pan": 0,
+      "seed": 27
+    },
+    {
+      "name": "swish",
+      "atMs": 36141,
+      "gainDb": -4,
+      "pan": 0,
+      "seed": 28
+    },
+    {
+      "name": "blip",
+      "atMs": 37141,
+      "gainDb": -4,
+      "pan": 0,
+      "seed": 29
+    },
+    {
+      "name": "blip",
+      "atMs": 37501,
+      "gainDb": -4,
+      "pan": 0,
+      "seed": 30
+    },
+    {
+      "name": "blip",
+      "atMs": 38261,
+      "gainDb": -4,
+      "pan": 0,
+      "seed": 31
+    },
+    {
+      "name": "blip",
+      "atMs": 38681,
+      "gainDb": -4,
+      "pan": 0,
+      "seed": 32
+    },
+    {
+      "name": "blip",
+      "atMs": 40321,
+      "gainDb": -6,
+      "pan": 0,
+      "seed": 33
+    },
+    {
+      "name": "blip",
+      "atMs": 41181,
+      "gainDb": -8,
+      "pan": 0,
+      "seed": 34
+    },
+    {
+      "name": "blip",
+      "atMs": 42781,
+      "gainDb": -8,
+      "pan": 0,
+      "seed": 35
+    },
+    {
+      "name": "fire",
+      "atMs": 44901,
+      "durationMs": 2200,
+      "gainDb": -10,
+      "pan": 0,
+      "seed": 36
+    },
+    {
+      "name": "whoosh",
+      "atMs": 46481,
+      "gainDb": -8,
+      "pan": 0,
+      "seed": 37
+    }
+  ],
+  "musicGainDb": 0,
+  "hush": []
+}

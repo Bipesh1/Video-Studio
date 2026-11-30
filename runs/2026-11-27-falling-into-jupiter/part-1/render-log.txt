@@ -1,0 +1,14 @@
+
+> video-studio@0.1.0 make
+> tsx cli/src/make.ts --run=2026-11-27-falling-into-jupiter --part=1 --size=16:9 --sound --video
+
+part 1 of 12, 16:9: 1 scenes, 15 shots
+sound: start
+  F:\Video Studio\runs\2026-11-27-falling-into-jupiter\part-1\audio\mix.wav: 42.46 s, -14.04 LUFS, true peak -1.28 dB, 1 music moods, 14 effects, music -31.4 dB under the voice
+sound: done in 48.3 s
+video: start
+bundle: start
+bundle: done in 20.6 s
+  runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v1.mp4: 42.47 s of video, 1920x1080, in 620.7 s (14.62 s per video second)
+  runs\2026-11-27-falling-into-jupiter\part-1\out\falling-into-jupiter-part-1-16x9-v1.srt
+video: done in 644.9 s

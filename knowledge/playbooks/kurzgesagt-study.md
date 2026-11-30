@@ -113,3 +113,86 @@ How it moves between pictures without cutting:
 - **Moves are quick (0.3 to 1 s) and then hold** for 2 to 4 seconds with a slow drift.
 
 What changed in the studio (the memory Short rebuilt, 2026-10-24): one continuous camera through a world joined by doors (into the bubble and back out of it), the head as an x-ray instead of a separate set, a quick lens and a lens-out (`lens`, `lens-out` with `diveAt.r`), and a camera that glides to things named close together instead of cutting (`tooSoon: 'glide'` in `wordCamera`).
+
+## How their pictures are made, and what keeps ours from looking AI-made (2026-11-07)
+
+Biku, choosing to redraw the Dilemma Table's three players (they have no hair, white heads and thick outlines, the studio's first style): "those drawings and movement shouldn't look AI. make sure to research the kurzgesagt before that". What was found, and what it means for us. The sources describe their process, not secret rules; nothing here copies their designs.
+
+**How they work** (a production write-up, secondhand: [10 Studio](https://10.studio/the-incredible-amount-of-work-behind-kurzgesagts-beautiful-animated-videos/)): a 10-minute video has about 200 illustrations, icons and characters, mostly made new for it; 2 to 3 illustrators work 8 to 12 weeks and 2 to 3 animators another 8 to 10, over 1,200 hours in all; the whole video is storyboarded scene by scene before drawing; every piece is a separate layer, characters are rigged with joints, and each small motion is timed by hand in After Effects to the recorded narration. Their own page: vector illustration with flat 2D animation and some 3D ([Kurzgesagt](https://kurzgesagt.org/what-we-do?visit=videos)); the narration sets the timing. A description of the look: rounded shapes and vibrant colour, made by a team of art directors and illustrators ([University of Michigan](https://artsatmichigan.umich.edu/ink/2019/09/27/simple-bright-beautiful-the-work-of-kurzgesagt)).
+
+**What makes a picture read as AI-made** ([Creative Bloq](https://www.creativebloq.com/news/how-to-spot-an-ai-image), [Northwestern Kellogg](https://insight.kellogg.northwestern.edu/article/ai-photos-identification), [Rob Laughter](https://roblaughter.medium.com/is-that-image-ai-here-are-14-telltale-signs-to-look-for-d40e5cff2d0a), an Adobe forum expert on vector art, anecdotal: [Adobe community](https://community.adobe.com/t5/illustrator-discussions/how-to-determine-content-authenticity/m-p/14882948)): surfaces too smooth and even; the same detail everywhere instead of where the eye lands; light and shadows that disagree; shapes set side by side instead of overlapping; repeated patterns where variety is expected; things placed with no reason; small errors in hands, faces and lettering.
+
+**What makes movement read as AI-made** ([Genra](https://genra.ai/blog/why-ai-videos-look-fake-how-to-fix), [Veo3gen checklist](https://www.veo3gen.app/blog/ai-video-looks-great-but-feels-off-a-creators-checklist-to-fix-unreal-motion-wei), [MoCap Online](https://mocaponline.com/blogs/mocap-news/ai-generated-animation-future); the Dior holiday film argument: [Geo TV](https://www.geo.tv/latest/690151-did-dior-quietly-use-ai-to-make-its-hand-drawn-holiday-ad-controversy-explained)): "floaty" motion that glides with no weight; even speed with no easing, pauses or beats; no anticipation, no small weight shifts; shapes that drift or morph from frame to frame; a camera that wanders with no purpose.
+
+**The studio's checks against it** (apply to every new drawing and every moving shot before passing it):
+
+1. **One light per scene,** the same side in every shot of it; every shadow falls the same way, as a darker tone of its own colour.
+2. **Detail where the eye lands,** plain elsewhere: the face and hands of the subject sharp and finished, the background simpler and paler.
+3. **Shapes overlap and touch the ground:** a hand grips, a foot plants, a cup sits on the table with its shadow; nothing floats beside another thing.
+4. **Every character the same from shot to shot:** drawn from its card, never redrawn by eye.
+5. **Variety where life has it:** crowds of different heights, skins, hair and clothes; no repeated copy-paste rows.
+6. **Movement in beats:** hold, a small wind-up, a quick move (0.3 to 1 s) that eases out and settles with a slight overshoot, then hold again (2 to 4 s). Not everything moves at once.
+7. **Weight:** feet stay planted (the rig plants them), a landing dips, a thing set down stops dead.
+8. **A camera with a purpose:** it moves to the next thing being said, then rests; no slow drift on every shot just to look alive.
+9. **Life in a hold is small:** blinks, breath, an eye dart, a glance after a cause, never a constant sway.
+10. **Words drawn exactly:** spelled right, straight or on a deliberate curve.
+
+## Their drawing next to ours, frame by frame (2026-11-17)
+
+Biku: "can we improve more on drawings taking feedbacks from kurzgesagt ... it shouldn't be the same drawing style as kurzgesagt but I believe we need to improve in drawings". Frames of `short-3` (the man in the blue sweater, the dust mites, the fireplace) beside "Your Mother Is Still Inside You". Where ours fell short:
+
+1. **The same detail everywhere:** our bodies were one even pattern of identical cells head to toe; theirs put detail where the eye lands and keep the rest plain.
+2. **Dim, muddy colour:** mauve dusk rooms under glows and dark corners; theirs are bright, saturated fields with a strong figure against ground.
+3. **Subjects small in the frame;** theirs fill it (a mite as big as the screen, the man's face).
+4. **No faces:** featureless people give nothing to feel; theirs have simple, expressive faces, silhouettes only for an x-ray.
+5. **Flat depth:** they put huge blurred things right by the camera, a sharp subject, a simple far layer.
+6. **Our people are crude** (mannequin shapes, paddle hands, no clothes or hair); theirs are properly designed.
+
+The look test (`runs/2026-11-16-mother-cells/look-test-drawing.png`): A as made, B clean and bold (bright fields, solid shaded bodies with faces), C cinematic (cell bodies with faces, closer, a blurred leaf). He picked **B2**, the cells in three depths, and asked for "more depths in drawing"; the second round applied the three planes to the kitchen, the guards' post and the mother (`look-test-depth.png`), and he said "the depth feels good for now". It is now the bar in `formats/dilemma-explainer.md`. Then faces ("I want with real faces, try faces"): three styles, warm and round, true to life, bold planes (`look-test-faces.png`); he chose **2, true to life** ("1 and 2 looks good, I think 2 is fine"), now also in the bar. The full body, poses and side view in that style are still to build.
+
+## How their videos open (2026-11-08)
+
+Biku, after the first Rule Zero Short opened on a fingertip and a cloud of dots that did not say what the video was about: "research how kurzgesagt handles their opening first". Our recordings all start a few seconds in, so the openings were read from transcripts ([Your Body Killed Cancer 5 Minutes Ago](https://rosetta.to/u/kurzgesagt/your-body-killed-cancer-5-minutes-ago), [The Immune System Explained](https://rosetta.to/u/kurzgesagt/the-immune-system-explained-i-bacteria-infection), [Your Tattoo is INSIDE Your Immune System](https://rosetta.to/u/kurzgesagt/your-tattoo-is-inside-your-immune-system-literally), [Why Blue Whales Don't Get Cancer](https://rosetta.to/u/kurzgesagt/why-blue-whales-don-t-get-cancer-peto-s-paradox), [The Reason Why Cancer is so Hard to Beat](https://rosetta.to/u/kurzgesagt/the-reason-why-cancer-is-so-hard-to-beat)):
+
+- "Somewhere in your body, your immune system just quietly killed one of your own cells, stopping it from becoming cancer and saving your life. It does that all the time."
+- "Every second of your life, you are under attack. Billions of bacteria, viruses and fungi are trying to make you their home."
+- "Your tattoos are inside your immune system, literally ... you kick-start a drama with millions of deaths ... let's zoom in and see what happens inside your skin."
+- "Cancer is a creepy and mysterious thing ... large animals seem to be immune to cancer, which doesn't make any sense."
+
+What they do, every time:
+
+1. **The first sentence is the title's promise, said plainly**, a strange true claim, often about "you" and "your body". No scene-setting first: no road, no hand, no "imagine".
+2. **The second sentence makes it bigger** ("It does that all the time", "Billions of bacteria", "millions of deaths").
+3. **Then the question is said out loud, or the paradox** ("What is cancer and how does your body kill it all the time?", "which doesn't make any sense").
+4. **Then "let's zoom in"**: only now does the camera go into the small world.
+5. Sometimes the opening is one vivid picture told as a scene ("an undead city under siege") that turns out to be the body.
+
+For our Shorts: the first picture is the strange thing itself, the same moment the first line names, never a lead-in to it.
+
+## How each narrated phrase becomes a picture (2026-11-23)
+
+Biku, of the plague Short: "the drawings are fine but it's like it can't properly show what's being narrated. it's not as immersive. the colour palette is already good" (the palette is not to be changed). Studied: `references/kurzgesagt/short-2.mp4` (ageing, 48 s) one frame a second against its words (`short-2/words.json`), and `short-1.mp4`.
+
+What they do, phrase by phrase:
+
+| Words | Picture |
+| --- | --- |
+| "heart issues, cancer or respiratory diseases" | a heart, a tumour, a pair of lungs, each with a small face, each appearing on its own word, on a plain field |
+| "most of them can't be cured today" | the same three in jars with cobwebs on them |
+| "As soon as an organ fails, we could replace it" | a girl on a table, seen through; a tool lifts the dark lungs out and puts new ones in, step by step, 5 seconds in one steady frame |
+| "a passionate scientific debate" | two birds at a blackboard ("Possible lifespan: No limit"), one kicks the other |
+| "place this limit around 120 years" | an old lady behind a cake with 120 on it; a "subscription expired, Renew" window drops over her |
+| "loses its ability to multiply, which limits the amount of damage our bodies can repair" | a chromosome fraying under a fast-forward sign; a screen "Amount of Repairs Left: 2919" running down to 42 while the DNA snaps |
+| "slow, stop or reverse ageing" | three rows, young face to old face, a bar and a label each, each row on its word |
+| "pushing our limit to 200 years" | a winding path of years with a face ageing along it and a gravestone at 200 |
+
+The rules behind it:
+
+1. **One phrase, one thing, big, on a plain ground.** The subject fills a third to a half of the frame, centred; the background is a flat field or a very simple room. Nothing else competes. It is read in a quarter of a second, which is why 15 pictures in 48 s (one every 3.2 s) never feels fast.
+2. **Every noun and verb that matters gets its own literal object or action, on its own word.** Three diseases are three objects on three words.
+3. **An abstract idea becomes a concrete little scene or a designed prop:** debate is two characters fighting, a limit is an expired subscription, "can't be cured" is cobwebs, "how much we can repair" is a counter. Never a glow, a thread or a tint.
+4. **The action plays out inside a steady frame.** The camera mostly holds; what moves is the thing doing what the words say. Size changes go through a lens circle.
+5. **Characters with faces act the feeling** (the worried girl, the smug bird, the shrugging old lady), and they come back.
+6. **Numbers and names are designed objects** (a cake, a counter screen, a labelled bar), not plain text over the scene.
+
+Where the plague Short's part 1 differs (v7): atmospheric wide scenes (a city, a street, fog, blur, a travelling camera) with the thing the words name small inside them or absent ("your immune system" and "fingerprints" are never drawn in the first line; "the people it spared" are windows; "history" is a tint); abstract ideas shown as glows and tints; silhouettes without faces. Its pace (a place every 3.7 s in v6) was not faster than theirs: it only felt fast because each picture took too long to read. The depth, mist and poster lighting asked for earlier belong behind a big clear subject, never in place of it.

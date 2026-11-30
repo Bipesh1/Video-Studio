@@ -461,6 +461,102 @@ def _thunder(rng: np.random.Generator, seconds: float) -> np.ndarray:
     return fade(np.stack([left, right], axis=1) * _attack(n, 0.003)[:, None], 0.0, seconds * 0.35)
 
 
+def _thunder_close(rng: np.random.Generator, seconds: float) -> np.ndarray:
+    """A thunderclap right overhead (made for the Jupiter storms, 2026-11-28, after Biku found the
+    plain thunder weak): a split-second tearing crackle as the bolt branches, a deep boom you
+    feel, then a long rumble that rolls in three or four surges, drifting from one side to the
+    other and fading far away."""
+    n = _n(seconds)
+    t = np.arange(n) / SAMPLE_RATE
+    # the tearing crackle: a quick run of sharp bursts
+    tear = np.zeros(n)
+    for i in range(14):
+        at = _n(0.004 + 0.011 * i + 0.006 * rng.random())
+        m = _n(0.012 + 0.02 * rng.random())
+        burst = _band(rng, m, "highpass", 1200 + 1500 * rng.random()) * _decay(m, 0.01 + 0.01 * rng.random())
+        tear[at : at + m] += burst[: max(0, min(m, n - at))] * (1.0 - i / 18)
+    boom = _band(rng, n, "lowpass", 90) * _decay(n, 0.9) * 2.4 * np.minimum(1.0, t / 0.02)
+    # the rumble: several surges, each later and further away
+    surges = np.zeros(n)
+    for k, (at, width, height) in enumerate([(0.35, 0.9, 1.0), (1.3, 1.2, 0.8), (2.6, 1.5, 0.6), (4.1, 1.8, 0.4)]):
+        surges += height * np.exp(-((t - at) / width) ** 2)
+    rumble_low = _band(rng, n, "lowpass", 140) * 1.8 * surges
+    rumble_mid = _band(rng, n, "bandpass", (140, 600)) * 0.9 * surges * (0.6 + 0.4 * np.clip(_smooth_random(rng, n, 6.0), 0, 1))
+    rumble = rumble_low + rumble_mid
+    # it drifts from the left to the right as it rolls away
+    pan = np.clip(-0.5 + t / max(seconds, 1e-6), -0.6, 0.6)
+    left = tear * 0.9 + boom + rumble * (1 - pan) * 0.85
+    right = np.roll(tear, _n(0.008)) * 0.8 + boom * 0.95 + np.roll(rumble, _n(0.02)) * (1 + pan) * 0.85
+    out = np.stack([left, right], axis=1)
+    return fade(out * _attack(n, 0.002)[:, None], 0.0, seconds * 0.3)
+
+
+def _alarm(rng: np.random.Generator, seconds: float) -> np.ndarray:
+    """A spaceship's warning (made for the Jupiter fall, 2026-11-28): a two-tone electronic beep,
+    high then low, repeating about twice a second, slightly metallic, as from a speaker in a cabin."""
+    n = _n(seconds)
+    t = np.arange(n) / SAMPLE_RATE
+    period = 0.55
+    phase = (t % period) / period
+    freq = np.where(phase < 0.5, 880.0, 660.0)
+    on = ((phase % 0.5) < 0.38).astype(float)
+    tone = np.sign(np.sin(2 * np.pi * np.cumsum(freq) / SAMPLE_RATE)) * 0.35 + np.sin(2 * np.pi * np.cumsum(freq * 2) / SAMPLE_RATE) * 0.2
+    env = np.convolve(on, np.ones(_n(0.006)) / _n(0.006), mode="same")
+    out = _filter(tone * env, "bandpass", (400, 3500)) * 0.9
+    room = np.roll(out, _n(0.03)) * 0.25
+    return fade(np.stack([out + room, out * 0.9 + np.roll(room, _n(0.01))], axis=1), 0.01, 0.05)
+
+
+def _rocket(rng: np.random.Generator, seconds: float) -> np.ndarray:
+    """A rocket engine burning (made for the Jupiter fall, 2026-11-28): a deep roar with a
+    crackle in it that flickers like the flame, wide in the stereo field. Felt as much as heard."""
+    n = _n(seconds)
+    flicker = 0.75 + 0.25 * np.clip(_smooth_random(rng, n, 9.0), 0, 1)
+    low = _band(rng, n, "lowpass", 140) * 1.6
+    body = _band(rng, n, "bandpass", (140, 700)) * 0.8
+    crackle = _band(rng, n, "bandpass", (1500, 5000)) * 0.18 * np.clip(_smooth_random(rng, n, 25.0), 0, 1)
+    out = (low + body + crackle) * flicker
+    left = out
+    right = np.roll(out, _n(0.017)) * 0.95
+    return fade(np.stack([left, right], axis=1), min(0.6, seconds / 4), min(0.6, seconds / 4))
+
+
+def _fire(rng: np.random.Generator, seconds: float) -> np.ndarray:
+    """A ship hitting a planet's air at tremendous speed (made for the Jupiter fall, 2026-11-29):
+    the air in front bursting into fire, a wide roaring blast with a tearing hiss on top, buffeted
+    many times a second, with crackles bursting through it. Harsher and brighter than the engine."""
+    n = _n(seconds)
+    buffet = 0.65 + 0.35 * np.clip(_smooth_random(rng, n, 11.0), 0, 1)
+    low = _band(rng, n, "lowpass", 120) * 1.3
+    body = _band(rng, n, "bandpass", (120, 1400)) * 1.0
+    tear = _band(rng, n, "bandpass", (2000, 7000)) * 0.35 * (0.6 + 0.4 * np.clip(_smooth_random(rng, n, 6.0), 0, 1))
+    pops = _band(rng, n, "bandpass", (800, 4000)) * 0.4 * np.clip(_smooth_random(rng, n, 30.0) - 0.55, 0, 1) * 3
+    out = (low + body + tear + pops) * buffet
+    left = out
+    right = np.roll(out, _n(0.011)) * 0.97
+    return fade(np.stack([left, right], axis=1), min(0.08, seconds / 6), min(0.4, seconds / 4))
+
+
+def _sand(rng: np.random.Generator, seconds: float) -> np.ndarray:
+    """Sand pouring (made for "your arms feel like they're full of sand", 2026-11-29): a soft
+    hissing trickle of thousands of tiny grains, its flow swelling and thinning, a little heavier
+    underneath where the sand piles up."""
+    n = _n(seconds)
+    flow = 0.55 + 0.45 * np.clip(_smooth_random(rng, n, 2.5), 0, 1)
+    grains = np.zeros(n)
+    k = int(seconds * 2600)
+    idx = rng.integers(0, n, k)
+    grains[idx] = rng.uniform(-1, 1, k)
+
+    grains = sosfilt(butter(2, (1800, 9000), "bandpass", fs=SR, output="sos"), grains) * 2.2
+    hiss = _band(rng, n, "bandpass", (2500, 8000)) * 0.25
+    pile = _band(rng, n, "bandpass", (180, 700)) * 0.35
+    out = (grains + hiss + pile) * flow
+    left = out
+    right = np.roll(out, _n(0.007)) * 0.95
+    return fade(np.stack([left, right], axis=1), min(0.25, seconds / 5), min(0.5, seconds / 4))
+
+
 def _hum(rng: np.random.Generator, seconds: float) -> np.ndarray:
     """The hum of one bare bulb in an empty room: a low electric note with a faint fizz on top,
     never quite steady. It is what silence sounds like in a closed room."""
@@ -779,6 +875,85 @@ class Effect:
     """A bed that runs under a whole shot, not a single moment."""
 
 
+# ------------------------------------------------------------------ the soft set (2026-10-25)
+# Biku: the background sounds of What's the Catch? were "kids like ... random rhythms, with no
+# immersion; it should be there but it should blend with the videos". Sounds for the immersive
+# style (score style "atmos"): nothing that boings or pops, everything with air and a tail.
+
+
+def _glint(rng: np.random.Generator, seconds: float) -> np.ndarray:
+    """A soft high chime with a shimmer: a thing appearing, gently. Each take its own pitch."""
+    n = _n(seconds)
+    t = np.arange(n) / SR
+    base = 1318.5 * rng.choice([1.0, 1.122, 1.335, 1.498, 1.682])
+    tone = np.zeros(n)
+    for ratio, level, ring in ((1.0, 1.0, 1.0), (2.0, 0.35, 0.6), (3.01, 0.18, 0.35), (4.2, 0.08, 0.2)):
+        shimmer = 1 + 0.25 * np.sin(2 * np.pi * rng.uniform(4, 7) * t + rng.uniform(0, 6.28))
+        tone += np.sin(2 * np.pi * base * ratio * t) * level * shimmer * _decay(n, ring * seconds)
+    tone = _filter(tone, "lowpass", 7000)
+    return _pan(tone * _attack(n, 0.012), float(rng.uniform(-0.35, 0.35)))
+
+
+def _swish(rng: np.random.Generator, seconds: float) -> np.ndarray:
+    """A soft airy rush, lower and slower than a whoosh: the camera gliding to a new place."""
+    n = _n(seconds)
+    u = np.linspace(0, 1, n)
+    centre = 240 + 900 * np.sin(np.pi * u) ** 1.2
+    body = _swept_band(_noise(rng, n), centre, 1.6)
+    body *= 0.707 / (float(np.sqrt(np.mean(body**2))) + 1e-12)
+    env = np.sin(np.pi * u ** 0.9) ** 3
+    return _pan(_filter(body, "lowpass", 3200) * env, np.linspace(-0.45, 0.45, n))
+
+
+def _bloom(rng: np.random.Generator, seconds: float) -> np.ndarray:
+    """A deep soft hit that opens into a shimmer: a reveal, the first second of a Short."""
+    n = _n(seconds)
+    t = np.arange(n) / SR
+    low = _sine_sweep(62, 44, n, curve=2.0) * _decay(n, 1.1) * _attack(n, 0.004)
+    body = _band(rng, n, "bandpass", (90, 380)) * _decay(n, 0.35) * 0.35
+    swell = np.minimum(1.0, t / 0.35) * _decay(n, seconds)
+    shimmer = sum(
+        np.sin(2 * np.pi * f * t + rng.uniform(0, 6.28)) * a for f, a in ((1046.5, 0.5), (1568.0, 0.35), (2093.0, 0.2))
+    ) * swell * 0.22
+    air = _band(rng, n, "bandpass", (2500, 7000)) * swell * 0.04
+    left = low + body + shimmer + air
+    right = low + body + np.roll(shimmer, int(0.011 * SR)) + air
+    return np.stack([left, right], axis=1)
+
+
+def _rise(rng: np.random.Generator, seconds: float) -> np.ndarray:
+    """A soft swell of air and shimmer that grows and stops dead: the breath before a reveal,
+    so the music's drop is tension, never dead air."""
+    n = _n(seconds)
+    u = np.linspace(0, 1, n)
+    t = np.arange(n) / SR
+    centre = 400 + 3600 * u**2
+    air = _swept_band(_noise(rng, n), centre, 2.2)
+    air *= 0.707 / (float(np.sqrt(np.mean(air**2))) + 1e-12)
+    shimmer = sum(np.sin(2 * np.pi * f * (1 + 0.6 * u**2) * t) * a for f, a in ((660.0, 0.4), (990.0, 0.3), (1320.0, 0.2)))
+    env = u**2.2 * _attack(n, 0.05)
+    tail = np.ones(n)
+    k = int(0.02 * SR)
+    tail[-k:] = np.linspace(1, 0, k)
+    body = (_filter(air, "lowpass", 6000) * 0.8 + shimmer * 0.25) * env * tail
+    return _pan(body, np.linspace(-0.3, 0.3, n))
+
+
+def _dream(rng: np.random.Generator, seconds: float) -> np.ndarray:
+    """A soft airy hum with a faint shimmer: inside the mind, a memory, a quiet wonder."""
+    n = _n(seconds)
+    t = np.arange(n) / SR
+    sides = []
+    for side in range(2):
+        air = _band(rng, n, "bandpass", (300, 2400)) * (0.35 + 0.65 * _smooth_random(rng, n, 0.15)) * 0.5
+        hum = np.zeros(n)
+        for f, level in ((220.0, 0.5), (330.0, 0.35), (880.0, 0.12), (1320.0, 0.08)):
+            swell = 0.5 + 0.5 * np.sin(2 * np.pi * rng.uniform(0.04, 0.11) * t + rng.uniform(0, 6.28))
+            hum += np.sin(2 * np.pi * f * (1 + (side - 0.5) * 0.002) * t + rng.uniform(0, 6.28)) * level * swell
+        sides.append(_filter(air + hum * 0.6, "lowpass", 4000))
+    return np.stack(sides, axis=1)
+
+
 EFFECTS: dict[str, Effect] = {
     e.name: e
     for e in (
@@ -801,6 +976,11 @@ EFFECTS: dict[str, Effect] = {
         Effect("heartbeat-rising", "A heart that speeds up over the whole shot: the moment of deciding", _heartbeat_rising, 6.0, -15.0, ambient=True),
         Effect("clunk", "A heavy metal latch going home: a door locked, a switch thrown", _clunk, 0.6, -6.0),
         Effect("boom", "A deep blow with a long dark tail: the moment everything turns", _boom, 2.4, -5.0),
+        Effect("thunder-close", "A thunderclap right overhead: a tearing crack, a deep boom, a long rolling rumble", _thunder_close, 6.5, -4.0),
+        Effect("alarm", "A spaceship warning: a two-tone electronic beep repeating", _alarm, 3.0, -12.0, ambient=True),
+        Effect("rocket", "A rocket engine burning: a deep flickering roar", _rocket, 5.0, -14.0, ambient=True),
+        Effect("fire", "Air bursting into fire around a falling ship: a buffeted roaring blast", _fire, 4.0, -10.0, ambient=True),
+        Effect("sand", "Sand pouring: a soft hissing trickle of tiny grains", _sand, 3.0, -16.0, ambient=True),
         Effect("hum", "One bare bulb humming in an empty room: what silence sounds like indoors", _hum, 5.0, -22.0, ambient=True),
         Effect("thunder", "Thunder in a storm: a crack, then a rumble that rolls away", _thunder, 4.0, -7.0),
         Effect("rewind", "A tape rewinding fast, then a click as it stops: time running back", _rewind, 1.45, -9.0),
@@ -819,6 +999,11 @@ EFFECTS: dict[str, Effect] = {
         Effect("paper", "A page turned or a note unfolded", _paper, 0.6, -10.0),
         Effect("coins", "A handful of coins set down", _coins, 0.9, -9.0),
         Effect("bubbles", "A breath let go under water: bubbles rising", _bubbles, 1.2, -9.0),
+        Effect("glint", "A soft high chime with a shimmer: a thing appearing, gently", _glint, 1.4, -12.0),
+        Effect("swish", "A soft airy rush: the camera gliding to a new place", _swish, 0.9, -11.0),
+        Effect("bloom", "A deep soft hit that opens into a shimmer: a reveal, the first second of a Short", _bloom, 2.6, -6.0),
+        Effect("dream", "A soft airy hum with a faint shimmer: inside the mind, a memory", _dream, 6.0, -22.0, ambient=True),
+        Effect("rise", "A soft swell of air that grows and stops dead: the breath before a reveal", _rise, 0.9, -9.0),
     )
 }
 

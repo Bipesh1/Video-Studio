@@ -1,7 +1,7 @@
 import type { Clothes } from '@studio/shared';
 import type { ReactNode } from 'react';
 import { EYE_H, EYE_W, EYE_Y, eyeSlots } from '../face/layout';
-import { accent, ink, lineWeights, pick, tokens } from '../tokens';
+import { accent, ink, lineWeights, pick, tokens, white } from '../tokens';
 import {
   DRAPES,
   cloth,
@@ -245,6 +245,19 @@ export const glasses: Piece = (c) => {
           strokeWidth={frame}
         />
       ))}
+      {/* The finer finish (2): the light catches each lens. */}
+      {(c.finish ?? 0) >= 2 &&
+        lens.map((l, i) => (
+          <path
+            key={`glint-${i}`}
+            d={`M ${l.x - l.rx * 0.6} ${EYE_Y - l.ry * 0.15} Q ${l.x - l.rx * 0.5} ${EYE_Y - l.ry * 0.62} ${l.x - l.rx * 0.05} ${EYE_Y - l.ry * 0.7}`}
+            fill="none"
+            stroke={white}
+            strokeWidth={0.02}
+            strokeLinecap={tokens.line.cap}
+            opacity={0.85}
+          />
+        ))}
     </g>
   );
 };
@@ -537,8 +550,10 @@ export const beanie =
     const turn = c.back ? 0 : c.turn;
     // The ribs of the cuff bunch up on the side turned away, as on anything round.
     const rib = (u: number) => 0.4 * Math.sin((u + 0.35 * turn * (1 - u * u)) * (Math.PI / 2));
+    // Over a big afro the knit stretches: wider and a little deeper, its band still on the brow.
+    const stretch = c.bigHair ? ' translate(0 -0.4) scale(1.5 1.2) translate(0 0.4)' : '';
     return (
-      <g key="hat" transform="translate(0 -0.035) rotate(-3 0 -0.45)">
+      <g key="hat" transform={`translate(0 -0.035) rotate(-3 0 -0.45)${stretch}`}>
         <Shaded
           id={`${c.uid}-bobble`}
           d="M -0.09 -0.78 A 0.09 0.09 0 1 0 0.09 -0.78 A 0.09 0.09 0 1 0 -0.09 -0.78 Z"

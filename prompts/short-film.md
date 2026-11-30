@@ -1,6 +1,6 @@
 # Animated short films: how to write a script
 
-## Script guide, first edition (v1.0)
+## Script guide (v1.1, 2026-11-11)
 
 For Biku: paste everything under the line into whichever AI writes the script, and fill in the INPUTS at the bottom. It carries over what the game theory videos taught the studio (plain storytelling a stranger follows, feelings that change only for a reason, setting up what pays off, nothing the studio cannot draw), but none of that niche's own rules: no Trainer, no dark room, no six fixed steps. It is for the animated short films only.
 
@@ -71,7 +71,7 @@ For each scene write what is heard, simply:
 ## 7. Read it as a stranger, and check it, before you hand it over
 
 1. **Stranger test:** after each scene, could someone who knows nothing tell a friend who this is, what they want and what just happened?
-2. **Cause test:** for every change of face, is its cause on screen in the same moment?
+2. **Cause test:** for every change of face, is its cause on screen in the same moment? And between every two scenes, is the link "but" or "so" (this happens, so that; this happens, but that), never "and then"? (Trey Parker and Matt Stone's rule for any story; Biku, 2026-11-11, asked that every script be built this way, `knowledge/playbooks/explainer-scripts.md`.)
 3. **Count test:** count the actions in each scene; no more than one for every three or four seconds.
 4. **Pay-off test:** do both planted things come back at the end, changed?
 5. **Studio test:** is everything in section 5? List anything that is not under NOTES TO THE STUDIO.

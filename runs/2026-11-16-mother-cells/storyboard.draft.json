@@ -1,0 +1,796 @@
+{
+  "version": 1,
+  "title": "Your Mother Is Still Inside You",
+  "request": "Biku's Rule Zero script (2026-11-16, 'make a short for this'), checked against the guide v4.1 and rewritten (script-check.md: the older-sibling twist rested on a result that did not hold up, the mother's side was never answered, 'family' and 'the people closest to you' said more than is true); he said 'yes go ahead' to the rewrite. Rule Zero's third Short.",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "style": "ink-stick",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "seed": 73330,
+  "finish": {
+    "acting": "gentle",
+    "onTwos": false,
+    "shadows": true,
+    "grain": 0.25,
+    "vignette": 0.2,
+    "boil": 0.1
+  },
+  "sources": [
+    "Maloney and others, 'Microchimerism of maternal origin persists into adult life', Journal of Clinical Investigation, 1999: mothers' cells in healthy grown children.",
+    "Bianchi and others, 'Male fetal progenitor cells persist in maternal blood for as long as 27 years postpartum', PNAS, 1996: sons' cells in mothers' blood up to 27 years after birth (a small study).",
+    "Mold and others, 'Maternal alloantigens promote the development of tolerogenic fetal regulatory T cells in utero', Science, 2008: mothers' cells reach the unborn baby's lymph nodes and teach it to hold back from her, lasting at least into early adulthood.",
+    "Rowe and others, 'Pregnancy imprints regulatory memory that sustains anergy to fetal antigen', Nature, 2012: pregnancy trains the mother's defences to spare the baby's cells (in mice).",
+    "Chan and others, 'Male Microchimerism in the Human Female Brain', PLOS ONE, 2012: male DNA in the brains of 37 of 59 women (63 percent), most likely from sons.",
+    "Left out: the older-sibling route (Muller and others, Chimerism, 2016, not significant; not found in 446 Dutch women, Human Reproduction, 2021) and the Alzheimer's finding (the authors draw no link)."
+  ],
+  "appliedLessons": [],
+  "cast": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "chapter": 1,
+      "beat": "the-strange-moment",
+      "mood": "curious",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l01",
+          "speaker": "narrator",
+          "text": "Some of your *mother's* cells are still alive in your body."
+        },
+        {
+          "id": "l02",
+          "speaker": "narrator",
+          "text": "And some of *yours* are still alive in her.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "id": "l03",
+          "speaker": "narrator",
+          "text": "You'd think every cell in you is *yours*, because your body attacks any cell that isn't."
+        },
+        {
+          "id": "l04",
+          "speaker": "narrator",
+          "text": "That's why someone with a new *kidney* takes pills for life, to hold that attack back."
+        },
+        {
+          "id": "l05",
+          "speaker": "narrator",
+          "text": "Then why does your body leave your *mother's* cells alone?"
+        }
+      ],
+      "shots": [
+        {
+          "id": "s1a",
+          "line": "l01",
+          "words": "Some of your *mother's* cells are still alive in your body.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "overlay": {
+            "kind": "title",
+            "text": "Your Mother Is Still Inside You"
+          },
+          "transition": "cut"
+        },
+        {
+          "id": "s1b",
+          "line": "l02",
+          "words": "And some of *yours* are still alive in her.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1c",
+          "line": "l03",
+          "words": "You'd think every cell in you is *yours*,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1d",
+          "line": "l03",
+          "words": "because your body attacks any cell that isn't.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1e",
+          "line": "l04",
+          "words": "That's why someone with a new *kidney* takes pills for life,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1f",
+          "line": "l04",
+          "words": "to hold that attack back.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1g",
+          "line": "l05",
+          "words": "Then why does your body leave your *mother's* cells alone?",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "chapter": 1,
+      "beat": "the-true-story",
+      "mood": "curious",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l06",
+          "speaker": "narrator",
+          "text": "Before you were born, an organ passed food from your mother to you: the *placenta*."
+        },
+        {
+          "id": "l07",
+          "speaker": "narrator",
+          "text": "Its wall keeps her blood and yours apart, but the wall *leaks*."
+        },
+        {
+          "id": "l08",
+          "speaker": "narrator",
+          "text": "So a few cells slipped through, in *both* directions."
+        },
+        {
+          "id": "l09",
+          "speaker": "narrator",
+          "text": "Most of them were *killed*."
+        },
+        {
+          "id": "l10",
+          "speaker": "narrator",
+          "text": "But some stayed, because pregnancy teaches both bodies to leave the other's cells *alone*.",
+          "speed": 0.93,
+          "pauseAfterMs": 1200
+        }
+      ],
+      "shots": [
+        {
+          "id": "s2a",
+          "line": "l06",
+          "words": "Before you were born,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s2b",
+          "line": "l06",
+          "words": "an organ passed food from your mother to you: the *placenta*.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s2c",
+          "line": "l07",
+          "words": "Its wall keeps her blood and yours apart,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s2d",
+          "line": "l07",
+          "words": "but the wall *leaks*.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s2e",
+          "line": "l08",
+          "words": "So a few cells slipped through, in *both* directions.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s2f",
+          "line": "l09",
+          "words": "Most of them were *killed*.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s2g",
+          "line": "l10",
+          "words": "But some stayed, because pregnancy teaches both bodies to",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s2h",
+          "line": "l10",
+          "words": "leave the other's cells *alone*.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "chapter": 2,
+      "beat": "the-hidden-rule",
+      "mood": "curious",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l11",
+          "speaker": "narrator",
+          "text": "So how does a body *learn* that?"
+        },
+        {
+          "id": "l12",
+          "speaker": "narrator",
+          "text": "The attack comes from *guards*: cells that check every cell they meet against a list of what's yours."
+        },
+        {
+          "id": "l13",
+          "speaker": "narrator",
+          "text": "But in the womb, your guards were still *writing* that list."
+        },
+        {
+          "id": "l14",
+          "speaker": "narrator",
+          "text": "So when your mother's cells reached them, they wrote her cells *onto* it, as if they were yours."
+        },
+        {
+          "id": "l15",
+          "speaker": "narrator",
+          "text": "And while she carried you, her body taught her own guards to *spare* your cells."
+        },
+        {
+          "id": "l16",
+          "speaker": "narrator",
+          "text": "So her cells settled into you, and yours into her, for *decades*."
+        },
+        {
+          "id": "l17",
+          "speaker": "narrator",
+          "text": "Sons' cells have been found in mothers twenty-seven years after birth, when those babies were grown *men*."
+        }
+      ],
+      "shots": [
+        {
+          "id": "s3a",
+          "line": "l11",
+          "words": "So how does a body *learn* that?",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3b",
+          "line": "l12",
+          "words": "The attack comes from *guards*: cells that check every cell",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3c",
+          "line": "l12",
+          "words": "they meet against a list of what's yours.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3d",
+          "line": "l13",
+          "words": "But in the womb, your guards were still *writing* that list.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3e",
+          "line": "l14",
+          "words": "So when your mother's cells reached them,",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3f",
+          "line": "l14",
+          "words": "they wrote her cells *onto* it, as if they were yours.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3g",
+          "line": "l15",
+          "words": "And while she carried you,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3h",
+          "line": "l15",
+          "words": "her body taught her own guards to *spare* your cells.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3i",
+          "line": "l16",
+          "words": "So her cells settled into you,",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3j",
+          "line": "l16",
+          "words": "and yours into her, for *decades*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3k",
+          "line": "l17",
+          "words": "Sons' cells have been found in mothers twenty-seven years after birth,",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3l",
+          "line": "l17",
+          "words": "when those babies were grown *men*.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "chapter": 3,
+      "beat": "the-twist",
+      "mood": "tense",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l18",
+          "speaker": "narrator",
+          "text": "And those cells don't only stay in her *blood*.",
+          "speed": 0.93
+        },
+        {
+          "id": "l19",
+          "speaker": "narrator",
+          "text": "In one study, cells that most likely came from sons turned up in nearly two in three women's *brains*.",
+          "speed": 0.93,
+          "pauseAfterMs": 1200
+        }
+      ],
+      "shots": [
+        {
+          "id": "s4a",
+          "line": "l18",
+          "words": "And those cells don't only stay in her *blood*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s4b",
+          "line": "l19",
+          "words": "In one study, cells that most likely came from sons turned",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s4c",
+          "line": "l19",
+          "words": "up in nearly two in three women's *brains*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "chapter": 3,
+      "beat": "the-rule",
+      "mood": "hope",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l20",
+          "speaker": "narrator",
+          "text": "That's the third hidden rule of life: a mother and her children carry living pieces of each *other*.",
+          "speed": 0.92,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "l21",
+          "speaker": "narrator",
+          "text": "Your guards put your mother on your list before you were born, and *kept* her there."
+        },
+        {
+          "id": "l22",
+          "speaker": "narrator",
+          "text": "So if your mother is alive, part of her is with you right *now*.",
+          "speed": 0.93
+        },
+        {
+          "id": "l23",
+          "speaker": "narrator",
+          "text": "And if she isn't, part of her *still* is.",
+          "speed": 0.88,
+          "pauseAfterMs": 1200
+        }
+      ],
+      "shots": [
+        {
+          "id": "s5a",
+          "line": "l20",
+          "words": "That's the third hidden rule of life: a mother",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s5b",
+          "line": "l20",
+          "words": "and her children carry living pieces of each *other*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s5c",
+          "line": "l21",
+          "words": "Your guards put your mother on your list before you were born,",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s5d",
+          "line": "l21",
+          "words": "and *kept* her there.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s5e",
+          "line": "l22",
+          "words": "So if your mother is alive,",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s5f",
+          "line": "l22",
+          "words": "part of her is with you right *now*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s5g",
+          "line": "l23",
+          "words": "And if she isn't,",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s5h",
+          "line": "l23",
+          "words": "part of her *still* is.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    }
+  ]
+}

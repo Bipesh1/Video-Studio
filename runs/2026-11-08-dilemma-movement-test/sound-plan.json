@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "score": {
+    "seed": 81,
+    "shift": 0,
+    "tempo": 1.0,
+    "palette": "bright",
+    "profile": "short",
+    "style": "atmos"
+  },
+  "durationMs": 9880,
+  "music": [
+    {
+      "mood": "curious",
+      "startMs": 0
+    },
+    {
+      "mood": "tense",
+      "startMs": 5994
+    }
+  ],
+  "sfx": [
+    {
+      "name": "coins",
+      "atMs": 2300,
+      "gainDb": -12,
+      "pan": 0,
+      "seed": 1
+    },
+    {
+      "name": "paper",
+      "atMs": 3860,
+      "gainDb": -10,
+      "pan": 0.3,
+      "seed": 2
+    },
+    {
+      "name": "paper",
+      "atMs": 4840,
+      "gainDb": -10,
+      "pan": -0.3,
+      "seed": 3
+    },
+    {
+      "name": "coins",
+      "atMs": 7834,
+      "gainDb": -8,
+      "pan": -0.3,
+      "seed": 4
+    }
+  ],
+  "musicGainDb": 0
+}

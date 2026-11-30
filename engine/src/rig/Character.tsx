@@ -21,8 +21,9 @@ import { MirrorContext } from './mirror';
 import type { Vec2 } from './math';
 import { computeSkeleton } from './skeleton';
 import type { ArmJoints, Facing, HandPose, LegJoints, ResolvedPose } from './types';
-import { ink, lighten, lineWeights, tokens } from '../tokens';
-import { TONED_LIGHT, useToned } from './tone';
+import { accent, ink, lighten, lineWeights, mix, pick, tokens } from '../tokens';
+import { EYE_Y, eyeSlots } from '../face/layout';
+import { TONED_LIGHT, useFinish, useToned } from './tone';
 
 /** Where a hand is, for drawing a held prop. All in the character's local head units. */
 export type HandFrame = { center: Vec2; forearm: number; hand: HandPose };
@@ -144,6 +145,8 @@ export const Character = ({
   back = false,
 }: CharacterProps) => {
   const toned = useToned();
+  const finishLevel = useFinish();
+  const finish = toned ? finishLevel : 0;
   const uid = `c${useId().replace(/[^A-Za-z0-9_-]/g, '')}`;
   const sign = facing === 'left' ? -1 : 1;
   const t = clamp(turn, 0, 1);
@@ -153,9 +156,10 @@ export const Character = ({
   const posed = stoop
     ? { ...pose, torsoLean: pose.torsoLean + stoop, headTilt: pose.headTilt - stoop * 0.7 }
     : pose;
+  // The fullest finish (3) gives the body a little more breadth at the shoulders and hips.
   const j = computeSkeleton(posed, {
-    shoulderSpread: outfit?.shoulderSpread ?? 0,
-    hipSpread: outfit?.hipSpread ?? 0,
+    shoulderSpread: (outfit?.shoulderSpread ?? 0) + (finish >= 3 ? 0.035 : 0),
+    hipSpread: (outfit?.hipSpread ?? 0) + (finish >= 3 ? 0.015 : 0),
     turn: t,
   });
   // A child: everything below the head shrinks toward the ground point, and the head follows
@@ -173,6 +177,8 @@ export const Character = ({
 
   const skinSet = identity ? skinColors(identity.skinTone) : DEFAULT_SKIN;
   const skin = skinSet.skin;
+  /** A bare arm or leg in the fullest finish: a limb of skin with its own light and shade. */
+  const bareLimb = (width: number) => ({ fill: skin, shadow: skinSet.shadow, width });
   const hands: HandStyle = handStyle ?? (outfit?.gloves ? 'glove' : identity ? 'skin' : 'bare');
   const ctx: PieceContext = {
     j,
@@ -183,6 +189,8 @@ export const Character = ({
     skin,
     sway: sway.body,
     back,
+    ...(identity?.hair === 'afro' ? { bigHair: true } : {}),
+    ...(finish ? { finish } : {}),
   };
   const hairCtx: HairCtx | null = identity
     ? {
@@ -194,6 +202,7 @@ export const Character = ({
         wrap: identity.wrap ?? 'crimson',
         sway: sway.body,
         back,
+        ...(outfit?.headwear ? { underHat: true } : {}),
       }
     : null;
 
@@ -217,6 +226,12 @@ export const Character = ({
       <g>
         {sleeves && !short ? (
           <Tube pts={[a.shoulder, a.elbow, a.wrist]} spec={sleeves} shadowSide={shadowSide} />
+        ) : finish >= 3 ? (
+          <Tube
+            pts={[a.shoulder, a.elbow, a.wrist]}
+            spec={bareLimb(0.11)}
+            shadowSide={shadowSide}
+          />
         ) : (
           <polyline points={line([a.shoulder, a.elbow, a.wrist])} {...limbProps} />
         )}
@@ -261,6 +276,23 @@ export const Character = ({
                 : l.foot,
             ]}
             spec={outfit.trousers}
+            shadowSide={shadowSide}
+          />
+        ) : finish >= 3 ? (
+          <Tube
+            pts={[
+              l.hip,
+              l.knee,
+              outfit?.boots
+                ? trouserEnd(
+                    l.foot,
+                    l.knee,
+                    dir,
+                    outfit.boots.style === 'sneaker' ? 'sneaker' : 'boot',
+                  )
+                : l.foot,
+            ]}
+            spec={bareLimb(0.12)}
             shadowSide={shadowSide}
           />
         ) : (
@@ -341,6 +373,24 @@ export const Character = ({
         {back && outfit?.back?.(ctx)}
       </g>
 
+      {finish >= 1 && !back && (
+        <g>
+          <defs>
+            <filter id={`${uid}-chin`} x="-50%" y="-100%" width="200%" height="300%">
+              <feGaussianBlur stdDeviation={0.05} />
+            </filter>
+          </defs>
+          <ellipse
+            cx={headAt.x + 0.04 * shadowSide}
+            cy={headAt.y + ry * 0.92}
+            rx={rx * 0.62}
+            ry={0.1}
+            fill={ink}
+            opacity={0.28}
+            filter={`url(#${uid}-chin)`}
+          />
+        </g>
+      )}
       <g transform={headTransform}>
         <defs>
           <clipPath id={`${uid}-head`}>
@@ -351,29 +401,85 @@ export const Character = ({
         <ellipse rx={rx} ry={ry} fill={backOfHead ? backOfHead.shadow : skinSet.shadow} />
         {/* Shading, rim light and every face feature stay inside the head outline. */}
         <g clipPath={`url(#${uid}-head)`}>
-          {skinSet.rim && !backOfHead && (
-            <ellipse cx={-0.075 * shadowSide} cy={-0.06} rx={rx} ry={ry} fill={skinSet.rim} />
+          {finish >= 1 && (
+            <defs>
+              <filter id={`${uid}-soft`} x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation={0.07} />
+              </filter>
+              <filter id={`${uid}-blush`} x="-100%" y="-100%" width="300%" height="300%">
+                <feGaussianBlur stdDeviation={0.03} />
+              </filter>
+            </defs>
           )}
-          <ellipse
-            cx={(-0.075 + (skinSet.rim ? 0.03 : 0)) * shadowSide}
-            cy={-0.06 + (skinSet.rim ? 0.03 : 0)}
-            rx={rx}
-            ry={ry}
-            fill={backOfHead ? backOfHead.fill : skin}
-          />
-          {toned && !backOfHead && (
+          {finish >= 1 && !backOfHead ? (
+            // The finer finish: the light falls softly across the face, from a broad shadow on
+            // the far side to a soft highlight high on the near side.
+            <g filter={`url(#${uid}-soft)`}>
+              <ellipse
+                cx={-0.12 * shadowSide}
+                cy={-0.1}
+                rx={rx}
+                ry={ry}
+                fill={mix(skinSet.shadow, skin, 0.45)}
+              />
+              <ellipse
+                cx={-0.17 * shadowSide}
+                cy={-0.14}
+                rx={rx * 0.92}
+                ry={ry * 0.92}
+                fill={skin}
+              />
+              <ellipse
+                cx={-0.2 * shadowSide}
+                cy={-0.24}
+                rx={0.17}
+                ry={0.12}
+                fill={lighten(skin, TONED_LIGHT * 0.7)}
+                opacity={0.8}
+              />
+            </g>
+          ) : (
             <g>
-              <defs>
-                <clipPath id={`${uid}-lit`}>
-                  <ellipse cx={-0.075 * shadowSide} cy={-0.06} rx={rx} ry={ry} />
-                </clipPath>
-              </defs>
-              <g clipPath={`url(#${uid}-lit)`}>
-                <ellipse rx={rx * 1.2} ry={ry * 1.2} fill={lighten(skin, TONED_LIGHT * 0.6)} />
-                <ellipse cx={-0.04 * shadowSide} cy={-0.03} rx={rx} ry={ry} fill={skin} />
-              </g>
+              {skinSet.rim && !backOfHead && (
+                <ellipse cx={-0.075 * shadowSide} cy={-0.06} rx={rx} ry={ry} fill={skinSet.rim} />
+              )}
+              <ellipse
+                cx={(-0.075 + (skinSet.rim ? 0.03 : 0)) * shadowSide}
+                cy={-0.06 + (skinSet.rim ? 0.03 : 0)}
+                rx={rx}
+                ry={ry}
+                fill={backOfHead ? backOfHead.fill : skin}
+              />
+              {toned && !backOfHead && (
+                <g>
+                  <defs>
+                    <clipPath id={`${uid}-lit`}>
+                      <ellipse cx={-0.075 * shadowSide} cy={-0.06} rx={rx} ry={ry} />
+                    </clipPath>
+                  </defs>
+                  <g clipPath={`url(#${uid}-lit)`}>
+                    <ellipse rx={rx * 1.2} ry={ry * 1.2} fill={lighten(skin, TONED_LIGHT * 0.6)} />
+                    <ellipse cx={-0.04 * shadowSide} cy={-0.03} rx={rx} ry={ry} fill={skin} />
+                  </g>
+                </g>
+              )}
             </g>
           )}
+          {/* The finer finish (2): a little colour in the cheeks. */}
+          {finish >= 2 &&
+            !back &&
+            eyeSlots(t).map((slot, i) => (
+              <ellipse
+                key={i}
+                cx={slot.x + (i === 0 ? -0.03 : 0.03) * (1 - t)}
+                cy={EYE_Y + 0.15}
+                rx={0.075 * slot.widthFactor}
+                ry={0.045}
+                fill={mix(skin, pick(accent('crimson'), 0), 0.55)}
+                opacity={0.6}
+                filter={`url(#${uid}-blush)`}
+              />
+            ))}
           {!back && (
             <Face
               params={face}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "video": "moon-tilt-part-2-9x16-v2.mp4",
+  "stills": {
+    "s18": "ok",
+    "s19": "ok",
+    "s20": "ok",
+    "s21": "ok",
+    "s22": "ok",
+    "s23": "ok",
+    "s24": "ok",
+    "s25": "ok",
+    "s26": "ok",
+    "s27": "ok",
+    "s28": "ok",
+    "s29": "ok",
+    "s30": "ok",
+    "s31": "ok",
+    "s32": "ok"
+  },
+  "strips": {},
+  "playbook": "ok",
+  "fixed": [
+    "Built the rebuilt way (Biku, 2026-11-19): every line its own picture: the Moon circling the Earth with a 41,000-year counter, the Moon leaving and waving, the Earth tipping to 85 with the scene warming, the Earth on its side toward the Sun, the pole under a blazing Sun over a dim equator, a NASA team under the shrinking fan, the 100-million-year range, a lifetime as one step on a path to the horizon, two Earths both alive.",
+    "Stills: the year counters sat on the captions (moved above the Earth); the two Earths were cut at the edge (wider view); the person on the path was cut off (moved in).",
+    "v1: the 41,000 and 100 million counters and the NASA fan never finished before their shots ended: started earlier and run faster."
+  ],
+  "notes": [
+    "Looked at: both still sheets, a sheet of one frame a second across v1, and frames at 4.6, 22.0 and 28.4 s of v2."
+  ]
+}

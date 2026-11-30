@@ -3,8 +3,18 @@ import { MOUTH_Y, TURN } from '../face/layout';
 import { body } from '../rig/body';
 import { clamp, lerp, stops } from '../rig/math';
 import type { Vec2 } from '../rig/math';
-import { useToned } from '../rig/tone';
-import { MASK_HIDE, MASK_SHOW, accent, ink, lineWeights, pick, shade, tokens } from '../tokens';
+import { useFinish, useToned } from '../rig/tone';
+import {
+  MASK_HIDE,
+  MASK_SHOW,
+  accent,
+  ink,
+  lighten,
+  lineWeights,
+  pick,
+  shade,
+  tokens,
+} from '../tokens';
 import { fadeColor } from './identity';
 import type { HairColors } from './identity';
 import { Shaded, lightOffset } from './Shaded';
@@ -30,6 +40,11 @@ type HairCtx = {
   sway?: Vec2;
   /** Seen from behind: the hair covers the whole head, with no face showing through. */
   back?: boolean;
+  /**
+   * A hat is on the head: a big afro is pressed down under it and puffs out below its band,
+   * instead of rising over it (Biku, 2026-11-08, of the Copycat's beanie on his afro).
+   */
+  underHat?: boolean;
 };
 
 type HairShape = { d: string; fill: string; shadow: string };
@@ -178,7 +193,11 @@ function draw(style: HairStyle, c: HairCtx): HairDraw {
     case 'afro':
       return {
         back: [],
-        front: [solid(scallop(0, -0.24, 0.72, 18, 0.045))],
+        front: [
+          solid(
+            c.underHat ? scallop(0, -0.12, 0.66, 18, 0.045) : scallop(0, -0.24, 0.72, 18, 0.045),
+          ),
+        ],
         hairline: { top: -0.41, side: -0.02 },
       };
     case 'locs':
@@ -286,11 +305,88 @@ function draw(style: HairStyle, c: HairCtx): HairDraw {
 }
 
 /** Hair behind the head: drawn before the head fill. */
+/** Curly styles get small curls for their texture; the rest get strands that flow from the crown. */
+const CURLY: readonly HairStyle[] = ['afro', 'locs', 'braids'];
+
+/** A stable number from 0 to 1 for the k-th mark, so the texture never flickers between frames. */
+const jit = (k: number, salt: number) => {
+  const v = Math.sin(k * 127.1 + salt * 311.7) * 43758.5453;
+  return v - Math.floor(v);
+};
+
+/**
+ * The texture of the hair in the finer finish (2): light and dark strands or curls, drawn in head
+ * space and kept inside the hair by the clip the caller gives.
+ */
+function HairTexture({ style, hair, clip }: { style: HairStyle; hair: HairColors; clip: string }) {
+  const light = lighten(hair.fill, 0.28);
+  const dark = hair.shadow;
+  const marks: { d: string; c: string; w: number }[] = [];
+  if (CURLY.includes(style)) {
+    let k = 0;
+    for (let y = -1.15; y < 0.6; y += 0.085) {
+      for (let x = -0.95; x < 0.95; x += 0.09) {
+        const cx = x + (jit(k, 1) - 0.5) * 0.06;
+        const cy = y + (jit(k, 2) - 0.5) * 0.05;
+        const r = 0.022 + jit(k, 3) * 0.012;
+        marks.push({
+          d: `M ${cx - r} ${cy} Q ${cx} ${cy - r * 1.6} ${cx + r} ${cy}`,
+          c: jit(k, 4) > 0.45 ? light : dark,
+          w: 0.012,
+        });
+        k += 1;
+      }
+    }
+  } else {
+    const crown = { x: 0.04, y: -0.62 };
+    for (let k = 0; k < 26; k++) {
+      const a = Math.PI * (0.05 + 0.9 * (k / 25)) + (jit(k, 5) - 0.5) * 0.12;
+      const len = 0.45 + jit(k, 6) * 0.35;
+      const ex = crown.x - Math.cos(a) * len;
+      const ey = crown.y + Math.sin(a) * len * 0.75 + 0.05;
+      const mx = crown.x - Math.cos(a) * len * 0.5;
+      const my = crown.y - 0.06 + Math.sin(a) * len * 0.3;
+      marks.push({
+        d: `M ${crown.x + (jit(k, 7) - 0.5) * 0.1} ${crown.y} Q ${mx} ${my} ${ex} ${ey}`,
+        c: k % 3 === 0 ? dark : light,
+        w: 0.011,
+      });
+    }
+  }
+  return (
+    <g clipPath={`url(#${clip})`} opacity={0.6}>
+      {marks.map((m, i) => (
+        <path
+          key={i}
+          d={m.d}
+          fill="none"
+          stroke={m.c}
+          strokeWidth={m.w}
+          strokeLinecap={tokens.line.cap}
+        />
+      ))}
+    </g>
+  );
+}
+
 export const HairBack = ({ style, ctx }: { style: HairStyle; ctx: HairCtx }) => {
   const d = draw(style, ctx);
   const off = lightOffset(ctx.shadowSide, 0.05);
+  const finish = useFinish();
+  const tonedBack = useToned();
+  const fine = finish >= 2 && tonedBack;
+  const backClip = `${ctx.uid}-hbclip`;
   return (
     <g>
+      {fine && d.back.length > 0 && (
+        <defs>
+          <clipPath id={backClip}>
+            {d.back.map((s, i) => (
+              <path key={i} d={s.d} />
+            ))}
+          </clipPath>
+        </defs>
+      )}
       {d.back.map((s, i) => (
         <Shaded
           key={i}
@@ -301,6 +397,7 @@ export const HairBack = ({ style, ctx }: { style: HairStyle; ctx: HairCtx }) => 
           offset={off}
         />
       ))}
+      {fine && d.back.length > 0 && <HairTexture style={style} hair={ctx.hair} clip={backClip} />}
       {d.backDetails}
     </g>
   );
@@ -316,6 +413,9 @@ export const HairFront = ({ style, ctx }: { style: HairStyle; ctx: HairCtx }) =>
   const hairClip = `${ctx.uid}-hairclip`;
   const off = lightOffset(ctx.shadowSide, 0.07);
   const toned = useToned();
+  const finish = useFinish();
+  const fine = finish >= 2 && toned;
+  const flatClip = `${ctx.uid}-hairflat`;
   // As the head turns, the hair mass swings down at the back of the head and up at the front.
   const swing = `rotate(${-40 * ctx.turn})`;
   return (
@@ -330,6 +430,13 @@ export const HairFront = ({ style, ctx }: { style: HairStyle; ctx: HairCtx }) =>
             <path key={i} d={s.d} transform={swing} />
           ))}
         </clipPath>
+        {fine && (
+          <clipPath id={flatClip}>
+            {d.front.map((s, i) => (
+              <path key={i} d={s.d} />
+            ))}
+          </clipPath>
+        )}
       </defs>
       <g mask={`url(#${maskId})`}>
         <g transform={swing}>
@@ -345,6 +452,7 @@ export const HairFront = ({ style, ctx }: { style: HairStyle; ctx: HairCtx }) =>
               outline={!ctx.back}
             />
           ))}
+          {fine && <HairTexture style={style} hair={ctx.hair} clip={flatClip} />}
           {!ctx.back && d.details}
         </g>
         {/* The hairline: only where there is hair, and only its hair-side half survives the

@@ -1,0 +1,87 @@
+{
+  "leadInMs": 300,
+  "tailMs": 900,
+  "questionLift": 1.5,
+  "lines": [
+    {
+      "id": "l07",
+      "speaker": "narrator",
+      "voice": "am_michael",
+      "text": "The islanders fought back, and yellow fever, spread by *mosquitoes*, tore through the French.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/catch-narrator.wav",
+      "speed": 0.86,
+      "pauseAfterMs": 500
+    },
+    {
+      "id": "l08",
+      "speaker": "narrator",
+      "voice": "am_michael",
+      "text": "Tens of thousands of French soldiers *died*.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/catch-narrator.wav",
+      "speed": 0.77,
+      "pauseAfterMs": 700
+    },
+    {
+      "id": "l09",
+      "speaker": "narrator",
+      "voice": "am_michael",
+      "text": "Without the island, and facing war with Britain, he wanted *cash* more than land.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/catch-narrator.wav",
+      "speed": 0.86,
+      "pauseAfterMs": 500
+    },
+    {
+      "id": "l10",
+      "speaker": "narrator",
+      "voice": "am_michael",
+      "text": "America's man in Paris wrote that he'd never even *thought* of buying it all.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/catch-narrator.wav",
+      "speed": 0.86,
+      "pauseAfterMs": 1400
+    },
+    {
+      "id": "l11",
+      "speaker": "narrator",
+      "voice": "am_michael",
+      "text": "For about three cents an acre, the United States almost *doubled*.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/catch-narrator.wav",
+      "speed": 0.86,
+      "pauseAfterMs": 500
+    },
+    {
+      "id": "l12",
+      "speaker": "narrator",
+      "voice": "am_michael",
+      "text": "Months later, the island declared its freedom and a new name: *Haiti*.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/catch-narrator.wav",
+      "speed": 0.86,
+      "pauseAfterMs": 550
+    },
+    {
+      "id": "l13",
+      "speaker": "narrator",
+      "voice": "am_michael",
+      "text": "Yet the United States didn't recognize Haiti as a country until *1862*.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/catch-narrator.wav",
+      "speed": 0.79,
+      "pauseAfterMs": 1400
+    },
+    {
+      "id": "l14",
+      "speaker": "narrator",
+      "voice": "am_michael",
+      "text": "So look at the middle of America's map: it was partly drawn in *Haiti*.",
+      "engine": "chatterbox",
+      "sample": "voices/samples/catch-narrator.wav",
+      "speed": 0.79,
+      "pauseAfterMs": 900
+    }
+  ]
+}

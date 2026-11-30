@@ -5,7 +5,8 @@
     "shift": 0,
     "tempo": 0.987,
     "palette": "mystery",
-    "profile": "short"
+    "profile": "short",
+    "style": "atmos"
   },
   "music": [
     {
@@ -35,121 +36,122 @@
   ],
   "sfx": [
     {
-      "name": "hit",
+      "name": "dream",
       "atMs": 0,
-      "gainDb": -9,
+      "durationMs": 22923,
+      "gainDb": -3,
       "pan": 0,
       "seed": 0
     },
     {
-      "name": "pop",
-      "atMs": 1007,
-      "gainDb": -6,
+      "name": "bloom",
+      "atMs": 0,
+      "gainDb": -9,
       "pan": 0,
       "seed": 1
     },
     {
-      "name": "blip",
-      "atMs": 1440,
-      "gainDb": -9,
+      "name": "glint",
+      "atMs": 1007,
+      "gainDb": -13,
       "pan": 0,
       "seed": 2
     },
     {
-      "name": "pop",
+      "name": "glint",
       "atMs": 1581,
       "gainDb": -5,
       "pan": 0,
       "seed": 3
     },
     {
-      "name": "whoosh",
+      "name": "swish",
       "atMs": 3222,
-      "gainDb": -8,
+      "gainDb": -10,
       "pan": 0,
       "seed": 4
     },
     {
-      "name": "pop",
+      "name": "glint",
       "atMs": 4340,
-      "gainDb": -6,
+      "gainDb": -13,
       "pan": 0,
       "seed": 5
     },
     {
-      "name": "blip",
+      "name": "glint",
       "atMs": 5250,
       "gainDb": -6,
       "pan": 0,
       "seed": 6
     },
     {
-      "name": "whoosh",
+      "name": "swish",
       "atMs": 5760,
-      "gainDb": -8,
+      "gainDb": -10,
       "pan": 0,
       "seed": 7
     },
     {
-      "name": "pop",
+      "name": "glint",
       "atMs": 7840,
-      "gainDb": -6,
+      "gainDb": -13,
       "pan": 0,
       "seed": 8
     },
     {
-      "name": "pop",
+      "name": "glint",
       "atMs": 8367,
       "gainDb": -5,
       "pan": 0,
       "seed": 9
     },
     {
-      "name": "pop",
+      "name": "glint",
       "atMs": 8877,
       "gainDb": -2,
       "pan": 0,
       "seed": 10
     },
     {
-      "name": "pop",
+      "name": "glint",
       "atMs": 9773,
-      "gainDb": -6,
+      "gainDb": -13,
       "pan": 0,
       "seed": 11
     },
     {
-      "name": "whoosh",
+      "name": "swish",
       "atMs": 11338,
-      "gainDb": -8,
+      "gainDb": -10,
       "pan": 0,
       "seed": 12
     },
     {
-      "name": "pop",
+      "name": "glint",
       "atMs": 14073,
-      "gainDb": -6,
+      "gainDb": -13,
       "pan": 0,
       "seed": 13
     },
     {
-      "name": "blip",
+      "name": "glint",
       "atMs": 15540,
-      "gainDb": -9,
+      "gainDb": -13,
       "pan": 0,
       "seed": 14
     },
     {
-      "name": "whoosh",
+      "name": "swish",
       "atMs": 16474,
-      "gainDb": -8,
+      "gainDb": -10,
       "pan": 0,
       "seed": 15
     },
     {
-      "name": "pop",
+      "name": "glint",
       "atMs": 19040,
-      "gainDb": -6,
+      "gainDb": -13,
       "pan": 0,
       "seed": 16
     },
@@ -162,67 +164,60 @@
       "seed": 17
     },
     {
-      "name": "whoosh",
+      "name": "swish",
       "atMs": 22983,
       "gainDb": -4,
       "pan": 0,
       "seed": 18
     },
     {
-      "name": "pop",
+      "name": "glint",
       "atMs": 23873,
-      "gainDb": -6,
+      "gainDb": -13,
       "pan": 0,
       "seed": 19
     },
     {
-      "name": "blip",
+      "name": "glint",
       "atMs": 25507,
-      "gainDb": -9,
+      "gainDb": -13,
       "pan": 0,
       "seed": 20
     },
     {
-      "name": "pop",
+      "name": "glint",
       "atMs": 28873,
-      "gainDb": -6,
+      "gainDb": -13,
       "pan": 0,
       "seed": 21
     },
     {
-      "name": "blip",
+      "name": "glint",
       "atMs": 30483,
       "gainDb": -6,
       "pan": 0,
       "seed": 22
     },
     {
-      "name": "whoosh",
+      "name": "swish",
       "atMs": 32504,
-      "gainDb": -8,
+      "gainDb": -10,
       "pan": 0,
       "seed": 23
     },
     {
-      "name": "pop",
+      "name": "glint",
       "atMs": 32940,
-      "gainDb": -6,
+      "gainDb": -13,
       "pan": 0,
       "seed": 24
     },
     {
-      "name": "blip",
-      "atMs": 34607,
-      "gainDb": -9,
-      "pan": 0,
-      "seed": 25
-    },
-    {
-      "name": "ding",
+      "name": "glint",
       "atMs": 34845,
       "gainDb": -6,
       "pan": 0,
-      "seed": 26
+      "seed": 25
     },
     {
       "name": "crowd-murmur",
@@ -230,28 +225,28 @@
       "durationMs": 4396,
       "gainDb": -3,
       "pan": 0,
+      "seed": 26
+    },
+    {
+      "name": "swish",
+      "atMs": 37327,
+      "gainDb": -10,
+      "pan": 0,
       "seed": 27
     },
     {
-      "name": "whoosh",
-      "atMs": 37327,
-      "gainDb": -8,
+      "name": "glint",
+      "atMs": 38940,
+      "gainDb": -13,
       "pan": 0,
       "seed": 28
     },
     {
-      "name": "pop",
-      "atMs": 38940,
-      "gainDb": -6,
-      "pan": 0,
-      "seed": 29
-    },
-    {
-      "name": "pop",
+      "name": "glint",
       "atMs": 39465,
       "gainDb": -6,
       "pan": 0,
-      "seed": 30
+      "seed": 29
     },
     {
       "name": "birds",
@@ -259,63 +254,78 @@
       "durationMs": 6128,
       "gainDb": -3,
       "pan": 0,
+      "seed": 30
+    },
+    {
+      "name": "swish",
+      "atMs": 41723,
+      "gainDb": -5,
+      "pan": 0,
       "seed": 31
     },
     {
-      "name": "whoosh",
-      "atMs": 41723,
-      "gainDb": -5,
+      "name": "glint",
+      "atMs": 43340,
+      "gainDb": -13,
       "pan": 0,
       "seed": 32
     },
     {
-      "name": "pop",
-      "atMs": 43340,
-      "gainDb": -6,
+      "name": "glint",
+      "atMs": 45874,
+      "gainDb": -13,
       "pan": 0,
       "seed": 33
     },
     {
-      "name": "pop",
-      "atMs": 45874,
-      "gainDb": -6,
+      "name": "rise",
+      "atMs": 46911,
+      "gainDb": -4,
       "pan": 0,
       "seed": 34
     },
     {
-      "name": "hit",
+      "name": "dream",
       "atMs": 47791,
-      "gainDb": -7,
+      "durationMs": 5541,
+      "gainDb": -3,
       "pan": 0,
       "seed": 35
     },
     {
-      "name": "whoosh",
-      "atMs": 47851,
-      "gainDb": -6,
+      "name": "bloom",
+      "atMs": 47791,
+      "gainDb": -7,
       "pan": 0,
       "seed": 36
     },
     {
-      "name": "pop",
-      "atMs": 51007,
+      "name": "swish",
+      "atMs": 47851,
       "gainDb": -6,
       "pan": 0,
       "seed": 37
+    },
+    {
+      "name": "glint",
+      "atMs": 51007,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 38
     },
     {
       "name": "paper",
       "atMs": 52882,
       "gainDb": -3,
       "pan": 0,
-      "seed": 38
+      "seed": 39
     },
     {
-      "name": "whoosh",
+      "name": "swish",
       "atMs": 53212,
-      "gainDb": -8,
+      "gainDb": -10,
       "pan": 0,
-      "seed": 39
+      "seed": 40
     },
     {
       "name": "home",
@@ -323,70 +333,78 @@
       "durationMs": 5460,
       "gainDb": -3,
       "pan": 0,
-      "seed": 40
+      "seed": 41
     },
     {
       "name": "paper",
       "atMs": 53392,
       "gainDb": -5,
       "pan": 0,
-      "seed": 41
-    },
-    {
-      "name": "pop",
-      "atMs": 55907,
-      "gainDb": -6,
-      "pan": 0,
       "seed": 42
     },
     {
-      "name": "blip",
-      "atMs": 56640,
-      "gainDb": -9,
+      "name": "glint",
+      "atMs": 55907,
+      "gainDb": -13,
       "pan": 0,
       "seed": 43
     },
     {
-      "name": "whoosh",
-      "atMs": 58672,
-      "gainDb": -8,
+      "name": "glint",
+      "atMs": 56640,
+      "gainDb": -13,
       "pan": 0,
       "seed": 44
     },
     {
-      "name": "pop",
-      "atMs": 58974,
-      "gainDb": -6,
+      "name": "swish",
+      "atMs": 58672,
+      "gainDb": -10,
       "pan": 0,
       "seed": 45
     },
     {
-      "name": "pop",
-      "atMs": 60613,
-      "gainDb": -6,
+      "name": "dream",
+      "atMs": 58792,
+      "durationMs": 7930,
+      "gainDb": -3,
       "pan": 0,
       "seed": 46
     },
     {
-      "name": "whoosh",
-      "atMs": 61123,
-      "gainDb": -8,
+      "name": "glint",
+      "atMs": 58974,
+      "gainDb": -13,
       "pan": 0,
       "seed": 47
     },
     {
-      "name": "pop",
-      "atMs": 64607,
+      "name": "glint",
+      "atMs": 60613,
       "gainDb": -6,
       "pan": 0,
       "seed": 48
     },
     {
-      "name": "blip",
-      "atMs": 65640,
-      "gainDb": -9,
+      "name": "swish",
+      "atMs": 61123,
+      "gainDb": -10,
       "pan": 0,
       "seed": 49
+    },
+    {
+      "name": "glint",
+      "atMs": 64607,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 50
+    },
+    {
+      "name": "glint",
+      "atMs": 65640,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 51
     },
     {
       "name": "crowd-murmur",
@@ -394,21 +412,21 @@
       "durationMs": 3630,
       "gainDb": -3,
       "pan": 0,
-      "seed": 50
-    },
-    {
-      "name": "whoosh",
-      "atMs": 66782,
-      "gainDb": -8,
-      "pan": 0,
-      "seed": 51
-    },
-    {
-      "name": "pop",
-      "atMs": 68240,
-      "gainDb": -6,
-      "pan": 0,
       "seed": 52
+    },
+    {
+      "name": "swish",
+      "atMs": 66782,
+      "gainDb": -10,
+      "pan": 0,
+      "seed": 53
+    },
+    {
+      "name": "glint",
+      "atMs": 68240,
+      "gainDb": -13,
+      "pan": 0,
+      "seed": 54
     }
   ],
   "musicGainDb": 0,

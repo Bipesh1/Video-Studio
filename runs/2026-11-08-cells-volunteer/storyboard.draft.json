@@ -1,0 +1,648 @@
+{
+  "version": 1,
+  "title": "The Cells That Volunteer to Die",
+  "request": "Biku's Rule Zero script (2026-11-08, 'make a short on this now'), checked against the guide v3.1 and rewritten to v2 where it scored below 9 (script-check.md); he said 'yes move forward' to v2. The first Short of the new direction. On 2026-11-08 he chose a new opening (option 1) after seeing the joined Short.",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "style": "ink-stick",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "seed": 60101,
+  "finish": {
+    "acting": "gentle",
+    "onTwos": false,
+    "shadows": true,
+    "grain": 0.25,
+    "vignette": 0.2,
+    "boil": 0.1
+  },
+  "sources": [
+    "Strassmann, Zhu and Queller, 'Altruism and social cheating in the social amoeba Dictyostelium discoideum', Nature, 2000: about a fifth of the cells form the dead stalk; cheater strains get more than their share of spores in mixed groups.",
+    "Kuzdzal-Fick, Fox, Strassmann and Queller, 'High relatedness is necessary and sufficient to maintain multicellularity in Dictyostelium', Science, 2011: lines kept mixed for generations evolved cheaters and lost the fruiting; family lines stayed cooperative.",
+    "Gilbert, Foster, Mehdiabadi, Strassmann and Queller, 'High relatedness maintains multicellular cooperation in a social amoeba by controlling cheater mutants', PNAS 104:8913, 2007: 69 of 75 wild fruiting bodies (92%) were one clone. https://pmc.ncbi.nlm.nih.gov/articles/PMC1885602",
+    "Sender, Fuchs and Milo, 'Revised estimates for the number of human and bacteria cells in the body', PLOS Biology, 2016: about 30 trillion human cells; the Milky Way has about 100 to 400 billion stars.",
+    "Dictyostelium aggregation by cyclic AMP pulses, the slug of up to about 100,000 cells, and the group Amoebozoa (not animals): https://milnepublishing.geneseo.edu/botany/chapter/dictyostelium/"
+  ],
+  "appliedLessons": [],
+  "cast": [
+    {
+      "id": "saint",
+      "name": "The Saint",
+      "voice": "saint"
+    },
+    {
+      "id": "cheat",
+      "name": "The Cheat",
+      "voice": "cheat"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "chapter": 1,
+      "beat": "the-strange-moment",
+      "mood": "curious",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l01",
+          "speaker": "narrator",
+          "text": "A fifth of these cells *die* so the rest can live.",
+          "speed": 0.94,
+          "pauseAfterMs": 600
+        },
+        {
+          "id": "l02",
+          "speaker": "narrator",
+          "text": "It starts when up to a hundred thousand starving cells crawl *together*.",
+          "pauseAfterMs": 1200
+        }
+      ],
+      "shots": [
+        {
+          "id": "s1a",
+          "line": "l01",
+          "words": "A fifth of these cells *die*",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "overlay": {
+            "kind": "title",
+            "text": "The Cells That Volunteer to Die"
+          },
+          "transition": "cut"
+        },
+        {
+          "id": "s1b",
+          "line": "l01",
+          "words": "so the rest can live.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1c",
+          "line": "l02",
+          "words": "It starts when up to a hundred thousand",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s1d",
+          "line": "l02",
+          "words": "starving cells crawl *together*.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "chapter": 1,
+      "beat": "the-true-story",
+      "mood": "curious",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l03",
+          "speaker": "narrator",
+          "text": "Each one is an *amoeba*, a single cell living alone in the soil."
+        },
+        {
+          "id": "l04",
+          "speaker": "narrator",
+          "text": "When its food runs out, it sends out a chemical *pulse*."
+        },
+        {
+          "id": "l05",
+          "speaker": "narrator",
+          "text": "Its neighbours *follow*, and the crowd becomes one crawling slug.",
+          "pauseAfterMs": 600
+        }
+      ],
+      "shots": [
+        {
+          "id": "s2a",
+          "line": "l03",
+          "words": "Each one is an *amoeba*,",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s2b",
+          "line": "l03",
+          "words": "a single cell living alone in the soil.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s2c",
+          "line": "l04",
+          "words": "When its food runs out, it sends out a chemical *pulse*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s2d",
+          "line": "l05",
+          "words": "Its neighbours *follow*, and the crowd becomes one crawling slug.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "chapter": 1,
+      "beat": "the-hidden-rule",
+      "mood": "curious",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l06",
+          "speaker": "narrator",
+          "text": "Then the slug grows a *tower*."
+        },
+        {
+          "id": "l07",
+          "speaker": "narrator",
+          "text": "One cell in five builds the stalk, and *dies*.",
+          "speed": 0.93,
+          "pauseAfterMs": 600
+        },
+        {
+          "id": "l08",
+          "speaker": "narrator",
+          "text": "The stalk lifts the rest up, to blow away like *seeds*."
+        },
+        {
+          "id": "l09",
+          "speaker": "saint",
+          "text": "Somebody has to be the *ladder*.",
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "l10",
+          "speaker": "narrator",
+          "text": "But some amoebae *cheat*, and never join the stalk."
+        },
+        {
+          "id": "l11",
+          "speaker": "narrator",
+          "text": "When families mix, cheats end up with more than their *share* of seeds."
+        },
+        {
+          "id": "l12",
+          "speaker": "cheat",
+          "text": "Thanks for the *lift*.",
+          "pauseAfterMs": 1300
+        }
+      ],
+      "shots": [
+        {
+          "id": "s3a",
+          "line": "l06",
+          "words": "Then the slug grows a *tower*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3b",
+          "line": "l07",
+          "words": "One cell in five builds the stalk, and *dies*.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3c",
+          "line": "l08",
+          "words": "The stalk lifts the rest up, to blow away like *seeds*.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3d",
+          "line": "l09",
+          "words": "Somebody has to be the *ladder*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [
+            {
+              "character": "saint",
+              "pose": "stand",
+              "expression": "todo",
+              "facing": "right",
+              "headTurn": "three-quarter",
+              "lookAt": "ahead",
+              "back": false,
+              "then": []
+            }
+          ],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3e",
+          "line": "l10",
+          "words": "But some amoebae *cheat*, and never join the stalk.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3f",
+          "line": "l11",
+          "words": "When families mix, cheats end up with",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3g",
+          "line": "l11",
+          "words": "more than their *share* of seeds.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s3h",
+          "line": "l12",
+          "words": "Thanks for the *lift*.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [
+            {
+              "character": "cheat",
+              "pose": "stand",
+              "expression": "todo",
+              "facing": "right",
+              "headTurn": "three-quarter",
+              "lookAt": "ahead",
+              "back": false,
+              "then": []
+            }
+          ],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "chapter": 2,
+      "beat": "the-twist",
+      "mood": "tense",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l13",
+          "speaker": "narrator",
+          "text": "So why don't cheats take *over*?",
+          "pauseAfterMs": 900
+        },
+        {
+          "id": "l14",
+          "speaker": "narrator",
+          "text": "In 2011, scientists mixed families for *generations*: the cheats spread, and the towers fell.",
+          "speed": 0.94
+        },
+        {
+          "id": "l15",
+          "speaker": "narrator",
+          "text": "But in the wild, nine crowds in ten are one *family*, and their towers stand.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "id": "l16",
+          "speaker": "narrator",
+          "text": "Your body is one family too: thirty trillion cells, more than the *stars* in our galaxy."
+        },
+        {
+          "id": "l17",
+          "speaker": "narrator",
+          "text": "And all but your egg or sperm cells are *stalk* cells.",
+          "pauseAfterMs": 700
+        }
+      ],
+      "shots": [
+        {
+          "id": "s4a",
+          "line": "l13",
+          "words": "So why don't cheats take *over*?",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s4b",
+          "line": "l14",
+          "words": "In 2011, scientists mixed families for *generations*:",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s4c",
+          "line": "l14",
+          "words": "the cheats spread, and the towers fell.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s4d",
+          "line": "l15",
+          "words": "But in the wild, nine crowds in ten are one *family*,",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s4e",
+          "line": "l15",
+          "words": "and their towers stand.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s4f",
+          "line": "l16",
+          "words": "Your body is one family too: thirty trillion cells,",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s4g",
+          "line": "l16",
+          "words": "more than the *stars* in our galaxy.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s4h",
+          "line": "l17",
+          "words": "And all but your egg or sperm cells are *stalk* cells.",
+          "camera": {
+            "framing": "medium",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "chapter": 2,
+      "beat": "the-rule",
+      "mood": "hope",
+      "place": "todo",
+      "treatment": "simple",
+      "palette": "todo",
+      "lines": [
+        {
+          "id": "l18",
+          "speaker": "narrator",
+          "text": "Rule one: a body works because almost every cell gives up its own *future*.",
+          "speed": 0.92,
+          "pauseAfterMs": 700
+        },
+        {
+          "id": "l19",
+          "speaker": "narrator",
+          "text": "You are trillions of cells, agreeing to be *one*.",
+          "speed": 0.9,
+          "pauseAfterMs": 900
+        }
+      ],
+      "shots": [
+        {
+          "id": "s5a",
+          "line": "l18",
+          "words": "Rule one: a body works",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s5b",
+          "line": "l18",
+          "words": "because almost every cell gives up its own *future*.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        },
+        {
+          "id": "s5c",
+          "line": "l19",
+          "words": "You are trillions of cells, agreeing to be *one*.",
+          "camera": {
+            "framing": "close-up",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [],
+          "transition": "cut"
+        }
+      ]
+    }
+  ]
+}

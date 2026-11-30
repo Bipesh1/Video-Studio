@@ -1,0 +1,560 @@
+{
+  "version": 1,
+  "title": "Did a Plague Rewrite Your Immune System?",
+  "request": "The one-thread version (2026-11-26): Biku found the first version random; the story rewritten as one thread, the line of everyone you come from (script-one-thread.md in the first run), his correction on line 15 and 16 applied (the immune system named, never 'defenders').",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "style": "ink-stick",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "seed": 62661,
+  "finish": {
+    "acting": "gentle",
+    "onTwos": false,
+    "shadows": true,
+    "grain": 0.25,
+    "vignette": 0.2,
+    "boil": 0.1
+  },
+  "explainerLook": "world",
+  "score": {
+    "palette": "mystery",
+    "style": "atmos"
+  },
+  "sources": [
+    "Klunk, Vilgalys, Demeure and colleagues, 'Evolution of immune genes is associated with the Black Death', Nature 611, 312 to 319, 2022: ancient DNA from London and Denmark before, during and after the Black Death (206 extracts); rs2549794 near ERAP2 the strongest candidate, selection coefficient about 0.4 (95 percent interval 0.19 to 0.62); the Black Death killed up to 30 to 50 percent of Afro-Eurasia; ERAP2 trims protein pieces for the immune system's killer cells; the protective version overlaps a Crohn's disease risk variant. https://pmc.ncbi.nlm.nih.gov/articles/9580435",
+    "Barton and colleagues, Matters Arising in Nature, and the reply by Vilgalys, Klunk and colleagues: too small a sample and possible batch effects, against new tests that the authors say still hold. https://pmc.ncbi.nlm.nih.gov/articles/PMC11938207/ ; https://www.johnhawks.net/p/another-look-at-selection-and-the-black-death",
+    "Cross-checks: https://thepathologist.com/diagnostics/feeling-the-selective-pressure ; https://www.sciencedaily.com/releases/2022/10/221019111321.htm"
+  ],
+  "appliedLessons": [],
+  "cast": [],
+  "scenes": [
+    {
+      "id": "s4",
+      "chapter": 1,
+      "beat": "the-hidden-rule",
+      "mood": "curious",
+      "quiet": false,
+      "place": "classroom",
+      "treatment": "simple",
+      "palette": "warm-interior",
+      "lines": [
+        {
+          "id": "l10",
+          "speaker": "narrator",
+          "text": "One gene helps your cells cut germs into pieces and show the pieces to your immune system, like a wanted poster.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l11",
+          "speaker": "narrator",
+          "text": "One version does this better. With a copy from both parents, people were about forty percent more likely to survive.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l12",
+          "speaker": "narrator",
+          "text": "So after the plague, that version was more common. The survivors had passed it down the line.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        },
+        {
+          "id": "l13",
+          "speaker": "narrator",
+          "text": "And at the front of that line is *you*. You may carry it too.",
+          "speed": 0.93,
+          "pauseAfterMs": 1300
+        }
+      ],
+      "shots": [
+        {
+          "id": "s19",
+          "line": "l10",
+          "words": "One gene helps your cells cut germs",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -14
+            },
+            {
+              "name": "pop",
+              "at": "end",
+              "gainDb": -16
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "part2",
+                "on": "One"
+              },
+              {
+                "item": "germ",
+                "on": "germs"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 0,
+          "endMs": 2260
+        },
+        {
+          "id": "s20",
+          "line": "l10",
+          "words": "into pieces and show the pieces to",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "click",
+              "at": "start",
+              "gainDb": -12
+            },
+            {
+              "name": "paper",
+              "at": "end",
+              "gainDb": -13
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "into"
+              },
+              {
+                "item": "cut",
+                "on": "pieces"
+              },
+              {
+                "item": "show",
+                "on": "show"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 2260,
+          "endMs": 4140
+        },
+        {
+          "id": "s21",
+          "line": "l10",
+          "words": "your immune system, like a wanted poster.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "footsteps",
+              "at": "start",
+              "gainDb": -15
+            },
+            {
+              "name": "whoosh",
+              "at": "end",
+              "gainDb": -12
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "your"
+              },
+              {
+                "item": "immune",
+                "on": "immune"
+              },
+              {
+                "item": "poster",
+                "on": "poster"
+              }
+            ]
+          },
+          "ambience": "underwater",
+          "transition": "cut",
+          "startMs": 4140,
+          "endMs": 7252
+        },
+        {
+          "id": "s22",
+          "line": "l11",
+          "words": "One version does this better. With",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "start",
+              "gainDb": -14
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "two",
+                "on": "One"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 7252,
+          "endMs": 9172
+        },
+        {
+          "id": "s23",
+          "line": "l11",
+          "words": "a copy from both parents, people",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -15
+            },
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -16
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "a"
+              },
+              {
+                "item": "rows",
+                "on": "copy"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 9172,
+          "endMs": 10822
+        },
+        {
+          "id": "s24",
+          "line": "l11",
+          "words": "were about forty percent more likely to survive.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "thunder",
+              "at": "start",
+              "gainDb": -13
+            },
+            {
+              "name": "ding",
+              "at": "end",
+              "gainDb": -15
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "about"
+              },
+              {
+                "item": "odds",
+                "on": "forty"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 10822,
+          "endMs": 14057
+        },
+        {
+          "id": "s25",
+          "line": "l12",
+          "words": "So after the plague, that",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "rise",
+              "at": "start",
+              "gainDb": -14
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "So"
+              },
+              {
+                "item": "dawn",
+                "on": "after"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 14057,
+          "endMs": 15427
+        },
+        {
+          "id": "s26",
+          "line": "l12",
+          "words": "version was more common. The",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "end",
+              "gainDb": -13
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "version"
+              },
+              {
+                "item": "lift",
+                "on": "survivors"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 15427,
+          "endMs": 17127
+        },
+        {
+          "id": "s27",
+          "line": "l12",
+          "words": "survivors had passed it down the line.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "whoosh",
+              "at": "start",
+              "gainDb": -12
+            },
+            {
+              "name": "glint",
+              "at": "end",
+              "gainDb": -15
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "had"
+              },
+              {
+                "item": "run",
+                "on": "passed"
+              }
+            ]
+          },
+          "ambience": "wind",
+          "transition": "cut",
+          "startMs": 17127,
+          "endMs": 19900
+        },
+        {
+          "id": "s28",
+          "line": "l13",
+          "words": "And at the front of that",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "bloom",
+              "at": "middle",
+              "gainDb": -12
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "And"
+              },
+              {
+                "item": "front",
+                "on": "front"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 19900,
+          "endMs": 20770
+        },
+        {
+          "id": "s29",
+          "line": "l13",
+          "words": "line is *you*. You may carry it too.",
+          "camera": {
+            "framing": "wide",
+            "move": "none",
+            "strength": 0.2
+          },
+          "actors": [],
+          "props": [],
+          "effects": [],
+          "sfx": [
+            {
+              "name": "heartbeat",
+              "at": "start",
+              "gainDb": -16
+            }
+          ],
+          "graphic": {
+            "kind": "journey",
+            "world": "line",
+            "at": "line",
+            "fly": "start",
+            "keep": [],
+            "show": [
+              {
+                "item": "begin",
+                "on": "line"
+              },
+              {
+                "item": "chest",
+                "on": "may"
+              }
+            ]
+          },
+          "ambience": "hum",
+          "transition": "cut",
+          "startMs": 20770,
+          "endMs": 24928
+        }
+      ]
+    }
+  ]
+}

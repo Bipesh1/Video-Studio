@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "2026-10-28-haiti-louisiana",
+  "created": "2026-10-28",
+  "mode": "as-is",
+  "format": "fine-print",
+  "brand": "fine-print",
+  "voice": "catch-narrator",
+  "sizes": [
+    "9:16"
+  ],
+  "vertical": "full",
+  "masterPrompt": "prompts/fine-print.md"
+}

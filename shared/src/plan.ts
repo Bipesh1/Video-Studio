@@ -433,8 +433,10 @@ export function checkPlan(sb: Storyboard, world: World): PlanReport {
       // the rest. How often they are seen is counted for the whole plan, further down.
       if (sb.cast.find((m) => m.id === line.speaker)?.host) continue;
       const shots = scene.shots.filter((s) => s.line === line.id);
-      const seen = shots.filter((s) =>
-        s.actors.some((a) => a.character === line.speaker && !a.back),
+      const seen = shots.filter(
+        (s) =>
+          s.actors.some((a) => a.character === line.speaker && !a.back) ||
+          (s.graphic?.kind === 'journey' && s.graphic.talks === line.speaker),
       );
       if (seen.length === 0) {
         problems.push(

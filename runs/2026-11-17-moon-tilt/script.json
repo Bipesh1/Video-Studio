@@ -1,0 +1,268 @@
+{
+  "version": 1,
+  "title": "What If the Moon Never Formed?",
+  "request": "Biku's Rule Zero script ('make the short on that given script', 2026-11-18), checked against the guide v4.4 (script-check.md). He chose the plain first line ('Take away the Moon, and the way Earth leans could start to change': option 1, after asking what 'tilt' and 'wander' meant), kept 'simulated' and 'Picture Earth with no tilt', and the check's added links (life runs on the seasons like a clock; why the slow change matters; the crops that grow your food).",
+  "mode": "refine",
+  "format": "dilemma-explainer",
+  "brand": "dilemma-table",
+  "voice": "trainer",
+  "speakers": [
+    {
+      "id": "saint",
+      "name": "The Saint",
+      "voice": "saint"
+    },
+    {
+      "id": "copycat",
+      "name": "The Copycat",
+      "voice": "copycat"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l01",
+      "speaker": "narrator",
+      "text": "Take away the *Moon*, and the way Earth leans could start to change.",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "speed": 0.95
+    },
+    {
+      "id": "l02",
+      "speaker": "narrator",
+      "text": "Scientists still disagree on how *far*.",
+      "beat": "the-strange-moment",
+      "chapter": 1
+    },
+    {
+      "id": "l03",
+      "speaker": "narrator",
+      "text": "That disagreement is the *best* part.",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "pauseAfterMs": 1000
+    },
+    {
+      "id": "l04",
+      "speaker": "narrator",
+      "text": "Earth spins leaning over by *twenty-three* degrees, about a quarter of the way to lying on its side.",
+      "beat": "the-strange-moment",
+      "chapter": 1
+    },
+    {
+      "id": "l05",
+      "speaker": "narrator",
+      "text": "That lean is called its tilt, and it makes the *seasons*.",
+      "beat": "the-strange-moment",
+      "chapter": 1
+    },
+    {
+      "id": "l06",
+      "speaker": "narrator",
+      "text": "Your half of the world leans toward the Sun in *summer*, and away in winter.",
+      "beat": "the-strange-moment",
+      "chapter": 1
+    },
+    {
+      "id": "l07",
+      "speaker": "narrator",
+      "text": "You might think the tilt is just *built in*.",
+      "beat": "the-strange-moment",
+      "chapter": 1
+    },
+    {
+      "id": "l08",
+      "speaker": "narrator",
+      "text": "But *nothing* locks it in place.",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "say": "But... nothing locks it in place."
+    },
+    {
+      "id": "l09",
+      "speaker": "narrator",
+      "text": "So how *far* would it change without the Moon?",
+      "beat": "the-strange-moment",
+      "chapter": 1,
+      "pauseAfterMs": 700
+    },
+    {
+      "id": "l10",
+      "speaker": "narrator",
+      "text": "In *1993*, astronomer Jacques Laskar's team simulated an Earth with no Moon.",
+      "beat": "the-true-story",
+      "chapter": 1
+    },
+    {
+      "id": "l11",
+      "speaker": "narrator",
+      "text": "They found the *Moon's* pull holds Earth's tilt steady against the tugs of the other planets.",
+      "beat": "the-true-story",
+      "chapter": 1
+    },
+    {
+      "id": "l12",
+      "speaker": "narrator",
+      "text": "With the Moon, the tilt drifts only a *degree* or so, over tens of thousands of years.",
+      "beat": "the-true-story",
+      "chapter": 2
+    },
+    {
+      "id": "l13",
+      "speaker": "narrator",
+      "text": "But without the Moon, nothing stops those *tugs*.",
+      "beat": "the-hidden-rule",
+      "chapter": 2
+    },
+    {
+      "id": "l14",
+      "speaker": "saint",
+      "text": "Don't mind *me*.",
+      "beat": "the-hidden-rule",
+      "chapter": 2
+    },
+    {
+      "id": "l15",
+      "speaker": "narrator",
+      "text": "So the tilt could swing from nearly *zero* to about eighty-five degrees, almost lying on its side.",
+      "beat": "the-hidden-rule",
+      "chapter": 2
+    },
+    {
+      "id": "l16",
+      "speaker": "narrator",
+      "text": "So at *midsummer*, a pole would get more sunlight than the equator ever does.",
+      "beat": "the-hidden-rule",
+      "chapter": 2,
+      "pauseAfterMs": 1400
+    },
+    {
+      "id": "l17",
+      "speaker": "narrator",
+      "text": "But when a *NASA* team ran the simulation again, the swing shrank.",
+      "beat": "the-twist",
+      "chapter": 2
+    },
+    {
+      "id": "l18",
+      "speaker": "narrator",
+      "text": "They found the tilt might stay between about *twelve* and thirty-eight degrees, for a hundred million years.",
+      "beat": "the-twist",
+      "chapter": 2
+    },
+    {
+      "id": "l19",
+      "speaker": "narrator",
+      "text": "Either way, the tilt would move *slowly*, over hundreds of thousands of years.",
+      "beat": "the-twist",
+      "chapter": 2
+    },
+    {
+      "id": "l20",
+      "speaker": "narrator",
+      "text": "Neither answer looks like a *dead* planet.",
+      "beat": "the-twist",
+      "chapter": 2,
+      "speed": 0.92,
+      "pauseAfterMs": 900
+    },
+    {
+      "id": "l21",
+      "speaker": "narrator",
+      "text": "But the tilt still matters to *you*, because life runs on the seasons like a clock.",
+      "beat": "the-rule",
+      "chapter": 3
+    },
+    {
+      "id": "l22",
+      "speaker": "narrator",
+      "text": "Right now, *somewhere*, a bird is leaving because the days are getting shorter.",
+      "beat": "the-rule",
+      "chapter": 3
+    },
+    {
+      "id": "l23",
+      "speaker": "narrator",
+      "text": "It leaves when it left last year, because the seasons are a *rhythm* it has learned.",
+      "beat": "the-rule",
+      "chapter": 3
+    },
+    {
+      "id": "l24",
+      "speaker": "copycat",
+      "text": "Works every *time*.",
+      "beat": "the-rule",
+      "chapter": 3,
+      "pauseAfterMs": 1000
+    },
+    {
+      "id": "l25",
+      "speaker": "narrator",
+      "text": "Picture Earth with no *tilt*: every day the same length.",
+      "beat": "the-rule",
+      "chapter": 3
+    },
+    {
+      "id": "l26",
+      "speaker": "narrator",
+      "text": "How would that *bird* know when to go?",
+      "beat": "the-rule",
+      "chapter": 3,
+      "pauseAfterMs": 700
+    },
+    {
+      "id": "l27",
+      "speaker": "narrator",
+      "text": "Life can only learn a *rhythm* that stays the same long enough.",
+      "beat": "the-rule",
+      "chapter": 3,
+      "speed": 0.9,
+      "say": "Life can only learn... a rhythm that stays the same long enough."
+    },
+    {
+      "id": "l28",
+      "speaker": "narrator",
+      "text": "That is why the slow change *matters*.",
+      "beat": "the-rule",
+      "chapter": 3
+    },
+    {
+      "id": "l29",
+      "speaker": "narrator",
+      "text": "Even on a wild Earth, the seasons would repeat for thousands of *generations*.",
+      "beat": "the-rule",
+      "chapter": 3
+    },
+    {
+      "id": "l30",
+      "speaker": "narrator",
+      "text": "It is true for that bird, for the crops that grow your food, and for all *life*.",
+      "beat": "the-rule",
+      "chapter": 3
+    },
+    {
+      "id": "l31",
+      "speaker": "narrator",
+      "text": "Take away the *Moon*, and the tilt may change a little or a lot, and nobody knows which.",
+      "beat": "the-rule",
+      "chapter": 3,
+      "speed": 0.88,
+      "pauseAfterMs": 1200
+    }
+  ],
+  "sources": [
+    "Laskar, Joutel and Robutel, 'Stabilization of the Earth's obliquity by the Moon', Nature 361, 615, 1993: with the Moon the tilt varies about 1.3 degrees either side of 23.3; without it the chaotic zone runs from nearly 0 to about 85 degrees.",
+    "Lissauer and others, NASA Ames abstract 'Obliquity Variations of Extrasolar Terrestrial Planets', NTRS 20040068133, 2004: a moonless Earth's tilt 'appears to be confined to the range of approximately 12 - 38 degrees' over 100 million years (tentative, so said as 'might').",
+    "Lissauer, Barnes and Chambers, 'Obliquity variations of a moonless Earth', Icarus 217, 77, 2012: moonless Earths simulated for up to 4 billion years.",
+    "Space.com, 'Earth's Moon May Not Be Critical to Life': the time scale, hundreds of thousands of years.",
+    "Barnes and others, 'Exo-Milankovitch Cycles I', arXiv 1712.10060, 2017: with the Moon about 2.5 degrees over about 40,000 years; without it about 20 degrees over about 1 million years.",
+    "Li and Batygin, 2014: a moonless Earth's tilt changes chaotically but slowly.",
+    "Kreyche and others, arXiv 2003.13864, 2020: near 90 degrees the poles get extreme seasons and the equator the least sunlight; at 85 degrees the summer pole's day gets about three times the equator's best (geometry, without air or ice).",
+    "Armstrong and others, Astrobiology, 2014: large tilt swings need not end habitability (supports 'neither answer looks like a dead planet', no more).",
+    "Simplified: the Moon steadies the tilt by speeding up the axis's own wobble, said as holding it against the planets' tugs; birds time their flights by day length and also by temperature and food."
+  ],
+  "changes": [
+    "2026-11-18: Biku's script after the check (script-check.md) and his choices: first line option 1 in plain words; 'wander' becomes 'change' throughout so the words match the first line; 'Earth spins leaning over' and 'That lean is called its tilt' so the new first line and the word 'tilt' join; three added links and 'the crops that grow your food'; the long rule line after the bird split in two (it ran past 18 words)."
+  ],
+  "masterPrompt": "prompts/dilemma-explainer.md"
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "video": "plague-genes-part-1-9x16-v11.mp4",
+  "stills": {
+    "s01": "ok",
+    "s02": "ok",
+    "s03": "ok",
+    "s04": "ok",
+    "s05": "ok",
+    "s06": "ok",
+    "s07": "ok",
+    "s08": "ok",
+    "s09": "ok",
+    "s10": "ok",
+    "s11": "ok",
+    "s12": "ok",
+    "s13": "ok",
+    "s14": "ok",
+    "s15": "ok"
+  },
+  "strips": {},
+  "playbook": "ok",
+  "fixed": [
+    "Rebuilt (Biku, 2026-11-22: 'it should be more thrilling and there's no drawing of a scary Black plague ... why is the teeth being shown at first?'): the Black Death as a black tide rolling over a city at night, putting out the windows, the title on it; the spared windows burning through the dark, a thread from one to us with a price tag; a hard cut to London's street, the dark creeping down it, a rat in the gutter with its fleas; through a door into the flea's blood, the plague germ with the Cheat's sly grin; the mother in her lit doorway holding the dark back, the thread from her to us; a scientist today at a screen of turning DNA; through a door to the graves of London and Denmark, counted, sorted; the black tide passing behind a crowd and half of them fading, the rest glowing; the recipe and its two versions; the graves read; the drop into the skin and the window on the cells.",
+    "The camera now runs on across shots in the same place, and kept things go on from when they came (Biku: 'until a different subject or frame is shown it should be smooth in one movement'): PlaguePicture's timeline.",
+    "Stills: the tide read as plain darkness (now a rolling front with a lit, sick edge, slower); the price tag was hard to see (now hangs on the thread); the scientist was cut at the left edge.",
+    "v4: the screen went nearly empty for 0.6 s at 0:04 once the tide covered the city (now the spared windows glow through the dark from the moment the tide reaches them).",
+    "v5 (Biku, 2026-11-23: 'it's just a gold line going down, there is no actual showing that it's going down from one person to another'): every line checked for whether its picture acts out what the words say. Three did not and now do: 'a gift ... has a price' is a glowing gift box coming down from a spared window with its price tag; 'just history' turns the germ's picture sepia and into a page of an old book; 'what did they pass down to you?' is the mother handing the glow to her child, then the generations down the street (1400, 1600, 1850, 1950) each handing it on, until it lights up in you.",
+    "v6 (Biku, 2026-11-23: 'too fast one frame to another ... can't be processed immersively'): part 1 now ends on 'but some lived' (the story is in four parts), in four places instead of eight, each held for its whole thought: the city and the tide; London's street with the rat, the sepia 'history', the mother and the generations; the scientist and, through a door, the graves; the crowd. A breath after every line (about 0.9 s), slower moves between places (2 to 3 s). The germ and the book moved out; the rat turns and runs off when the mother appears.",
+    "v7 (Biku, 2026-11-23: 'the drawings are fine but it can't properly show what's being narrated', palette to stay): after the phrase study of Kurzgesagt's Shorts, every line told plainly: one big thing on a plain ground, each word its own object or action, steady frames, faces. You and a lens on your immune cell, the Black Death's hand letting go, its fingerprints left; the spared, a gift, its price tag; a history book shutting; the glow handed down the line to YOU; a scientist reading DNA; a grave cut open, over 200 counted; three graves before, during, after; six people, the hand sweeping, half fading, the rest glowing. Captions kept clear of the subjects.",
+    "v8 (Biku, 2026-11-23: 'the plague should be like a smoke with red eyes', 'killed half of the people was good before', 'you need to choose a theme ... according to the story emotion'): directed by treatment.md, a dark tale by candlelight. The plague is one character, rolling smoke with red eyes, in every scene (behind you at the start, over the spared, in the history book, over the middle grave, rolling through the crowd); the night ground at the darkest end of the palette with small warm lights; the mother by a candle; 'killed up to half' back to the dark anonymous crowd; the explaining lines stay plain and clear.",
+    "v9 (from the review Biku pasted, 2026-11-24, the five points he agreed): places behind every scene (your room at night, a 1349 street with candle windows, a library, a wall of each era along the line to you, a lab with the DNA on its screen, a churchyard under the moon); people with life (you turn as the eyes open, the mother holds her newborn and then the gift, the child holds the book, reads, shuts it and looks up, everyone blinks, each turns to take the glow); words only inside the scene where the captions do not say them (years, BEFORE / DURING / AFTER carved in the stones, HISTORY on the cover); the immune cell drawn as a white blood cell; sound designed per moment, the nineteen automatic chimes gone. The plague's eyes made angry.",
+    "v10 (Biku, 2026-11-24: 'the history part with girl with book is so weird ... just make a good looking book that's being closed without the person'): the book alone on a desk under a lamp in the library, open at 1349 with the plague drawn on its page, a ribbon; a page turns, it shuts with a puff of dust, HISTORY in gold on its cover."
+  ],
+  "notes": [
+    "Looked at: the book stills, three frames a second of the book in v11, and the frame sheet of v10 for the rest."
+  ]
+}

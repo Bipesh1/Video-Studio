@@ -13,6 +13,7 @@ import {
   AMBIENT_SFX,
   MUSIC_MOODS,
   MUSIC_PALETTES,
+  MUSIC_STYLES,
   SFX_NAMES,
   SOUND_PROFILES,
 } from './sound.schema';
@@ -350,6 +351,16 @@ export const shotSoundSchema = z
     /** When in the shot it happens. */
     at: z.enum(['start', 'middle', 'end']).default('start'),
     gainDb: z.number().min(-24).max(6).default(0),
+    /**
+     * Exact placing (2026-11-28, Biku: each sound "corresponds to the very event that's
+     * happening"): `on` lands it on that word of the shot, `afterMs` that long after the word (or
+     * after the shot's start without a word); `forMs` how long a running sound lasts (so several
+     * beds can layer in one scene, each for its own stretch); `pan` from -1 (left) to 1 (right).
+     */
+    on: z.string().min(1).optional(),
+    afterMs: z.number().min(0).max(30000).optional(),
+    forMs: z.number().min(100).max(60000).optional(),
+    pan: z.number().min(-1).max(1).optional(),
   })
   .strict();
 
@@ -417,6 +428,9 @@ export const shotSchema = z
         message: 'an ambience is a sound that runs on (a bed)',
       })
       .optional(),
+    /** The music's mood from this shot on, when it changes inside a scene (2026-11-28, Biku: the
+     * background should change with the events, as in Kurzgesagt, not one mood under a scene). */
+    mood: z.enum(MUSIC_MOODS).optional(),
     /**
      * The reveal lands here: the music stops just before the shot and comes back with a hit as
      * it begins, so the surprise is heard as well as seen. Once or twice a video.
@@ -594,6 +608,7 @@ export const storyboardSchema = z
       .object({
         palette: z.enum(MUSIC_PALETTES).optional(),
         profile: z.enum(SOUND_PROFILES).optional(),
+        style: z.enum(MUSIC_STYLES).optional(),
       })
       .strict()
       .optional(),

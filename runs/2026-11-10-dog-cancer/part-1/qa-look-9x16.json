@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "video": "dog-cancer-part-1-9x16-v8.mp4",
+  "stills": {
+    "s01": "ok",
+    "s02": "ok",
+    "s03": "ok",
+    "s04": "ok",
+    "s05": "ok",
+    "s06": "ok",
+    "s07": "ok",
+    "s08": "ok",
+    "s09": "ok",
+    "s10": "ok",
+    "s11": "ok",
+    "s12": "ok",
+    "s13": "ok",
+    "s14": "ok",
+    "s15": "ok",
+    "s16": "ok"
+  },
+  "strips": {},
+  "playbook": "ok",
+  "fixed": [
+    "Script v4 (Biku: 'the script should be well structured'; guide v4.0): new shots for the wrong idea (the old dog, its glow fading on 'dies'), the question aloud (back along the ghost dogs to today's dog), the answer in a nutshell (through the glow into the dog, the Cheat among the blue cells).",
+    "On the way from the street to the old dog the camera rose so high that the grass near the camera filled half the picture: the grass never rises above the bottom fifth, and that move is quicker.",
+    "On the way from the old dog to the ghost dogs the old dog's glow came back, the camera rose over a sea of grey road, and the misty past showed a hard edge: inside the street world the camera now pans level, a little wider in the middle, with the ground held where it sits in the frame; the past and the grass fade in over a third of the frame; the glow is kept out (keep 'fade')."
+  ],
+  "notes": [
+    "Looked at: the sheets of 16 stills twice, frames across the flights at 0.4 s apart in v7 and in a clip of 5 to 16 s after the fix, and a sheet of 18 frames across v8.",
+    "The bar: the same worlds as v6, held side by side with the cells video on 2026-11-10 (compare/cells-vs-dog-v6.png): painted backgrounds, light, near and far layers in every place."
+  ]
+}

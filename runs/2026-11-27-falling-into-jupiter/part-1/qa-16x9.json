@@ -1,0 +1,1079 @@
+{
+  "version": 1,
+  "title": "What If You Fell Into Jupiter?",
+  "part": 1,
+  "parts": 12,
+  "size": "16:9",
+  "video": "falling-into-jupiter-part-1-16x9-v12.mp4",
+  "seconds": 42.466667,
+  "checkedOn": "2026-11-29",
+  "checks": [
+    {
+      "id": "plays",
+      "title": "The file plays",
+      "by": "measured",
+      "detail": "1920x1080, 30 pictures a second, 42.5 s, picture and sound both there; played through from start to finish",
+      "findings": []
+    },
+    {
+      "id": "made-from",
+      "title": "The video is of this plan and this sound",
+      "by": "measured",
+      "detail": "rendered from the plan as it stands; its sound is the mix as it stands, second for second (what is left over is 33 dB under it at most)",
+      "findings": []
+    },
+    {
+      "id": "length",
+      "title": "The length is right",
+      "by": "measured",
+      "detail": "42.5 s; a part may be up to 60 s",
+      "findings": []
+    },
+    {
+      "id": "in-step",
+      "title": "Picture and voice are in step",
+      "by": "measured",
+      "detail": "15 shots end to end with no gap, each line heard while its own pictures are on screen; picture and voice end together at 42.5 s",
+      "findings": []
+    },
+    {
+      "id": "silence",
+      "title": "There is no dead silence",
+      "by": "measured",
+      "detail": "the sound never drops out; the longest pause between words is 1.2 s",
+      "findings": []
+    },
+    {
+      "id": "loudness",
+      "title": "The sound is at the right level",
+      "by": "measured",
+      "detail": "loudness -14.0 LUFS, the level video sites play at (the target is -14, give or take 0.5); highest peak -1.3 dB (the limit is -1)",
+      "findings": []
+    },
+    {
+      "id": "words-heard",
+      "title": "Nothing drowns the words",
+      "by": "measured",
+      "detail": "49 sound effects, the loudest of those over words 7 dB under the voice; the music sits 29.6 dB under the voice while someone speaks",
+      "findings": []
+    },
+    {
+      "id": "captions",
+      "title": "Captions fit the screen",
+      "by": "measured",
+      "detail": "25 captions of one line; the widest takes 70% of the width; the briefest stays up 0.8 s",
+      "findings": []
+    },
+    {
+      "id": "in-frame",
+      "title": "Everyone is inside the picture",
+      "by": "measured",
+      "detail": "where every head lands on screen, on all 1274 frames of the 15 shots",
+      "findings": []
+    },
+    {
+      "id": "things-in-frame",
+      "title": "The things a shot shows are inside the picture",
+      "by": "measured",
+      "detail": "no shot of this part has a thing standing or hanging in it",
+      "findings": []
+    },
+    {
+      "id": "faces-clear",
+      "title": "No face is under the title or the captions",
+      "by": "measured",
+      "detail": "every face against the title, any label, the captions, on every frame",
+      "findings": []
+    },
+    {
+      "id": "feet",
+      "title": "Feet are on the ground",
+      "by": "measured",
+      "detail": "the lowest foot or knee of every body against the ground line, on every frame",
+      "findings": []
+    },
+    {
+      "id": "smooth",
+      "title": "Nothing jumps",
+      "by": "measured",
+      "detail": "nobody changes pose",
+      "findings": []
+    },
+    {
+      "id": "held",
+      "title": "No picture is held too long",
+      "by": "measured",
+      "detail": "the longest shot is 5.0 s (s011); the longest with nothing moving in it is 5.0 s",
+      "findings": [
+        {
+          "level": "note",
+          "shot": "s011",
+          "atMs": 27133,
+          "text": "the shot stays for 5.0 s, a little over the 4 s a shot should take"
+        },
+        {
+          "level": "note",
+          "shot": "s015",
+          "atMs": 38233,
+          "text": "the shot stays for 4.2 s, a little over the 4 s a shot should take"
+        }
+      ]
+    },
+    {
+      "id": "reach",
+      "title": "Whatever is picked up is within reach",
+      "by": "measured",
+      "detail": "nobody takes a thing in their hand inside a shot",
+      "findings": []
+    },
+    {
+      "id": "empty-picture",
+      "title": "The picture is never empty",
+      "by": "measured",
+      "detail": "425 frames measured, 10 a second; the longest nearly empty stretch is 0.0 s (more than 0.5 s is a problem)",
+      "findings": []
+    },
+    {
+      "id": "still-picture",
+      "title": "The picture keeps moving",
+      "by": "measured",
+      "detail": "425 frames measured, 10 a second; the longest stretch with the picture nearly still is 1.4 s (more than 3 s is a problem)",
+      "findings": []
+    },
+    {
+      "id": "plan",
+      "title": "The plan's own checks still pass",
+      "by": "measured",
+      "detail": "every name in the library, the staging rules, the format's beats, for all 217 shots of the video",
+      "findings": [
+        {
+          "level": "note",
+          "text": "the first shot \"s001\" holds still; a Short is judged in its first second: give it a camera move (push-in, drift) or someone moving"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s002\" is the same picture as \"s001\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s003\" is the same picture as \"s002\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "four wide shots in a row from \"s001\"; vary the shot size"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s004\" is the same picture as \"s003\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s005\" is the same picture as \"s004\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s006\" is the same picture as \"s005\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s007\" is the same picture as \"s006\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s008\" is the same picture as \"s007\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s009\" is the same picture as \"s008\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s010\" is the same picture as \"s009\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s011\" is the same picture as \"s010\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s012\" is the same picture as \"s011\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s013\" is the same picture as \"s012\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s014\" would be on screen only about 1.0 s, too quick to take in; give it more of the line's words"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s014\" is the same picture as \"s013\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s015\" is the same picture as \"s014\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s017\" is the same picture as \"s016\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s018\" is the same picture as \"s017\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s019\" is the same picture as \"s018\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s020\" is the same picture as \"s019\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s021\" is the same picture as \"s020\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s022\" is the same picture as \"s021\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s023\" is the same picture as \"s022\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s024\" is the same picture as \"s023\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s025\" is the same picture as \"s024\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s026\" is the same picture as \"s025\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s027\" is the same picture as \"s026\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s028\" is the same picture as \"s027\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s029\" is the same picture as \"s028\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s030\" is the same picture as \"s029\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s031\" is the same picture as \"s030\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s032\" is the same picture as \"s031\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s034\" is the same picture as \"s033\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s035\" is the same picture as \"s034\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s036\" is the same picture as \"s035\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s037\" is the same picture as \"s036\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s038\" is the same picture as \"s037\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s039\" is the same picture as \"s038\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s040\" is the same picture as \"s039\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s041\" is the same picture as \"s040\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s042\" is the same picture as \"s041\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s043\" is the same picture as \"s042\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s044\" is the same picture as \"s043\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s045\" is the same picture as \"s044\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s046\" is the same picture as \"s045\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s047\" is the same picture as \"s046\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s048\" is the same picture as \"s047\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s049\" is the same picture as \"s048\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s050\" is the same picture as \"s049\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s051\" is the same picture as \"s050\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s052\" is the same picture as \"s051\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "scene \"s4\" plays tense music; the \"the-true-story\" beat usually takes curious or unease or upbeat"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s054\" is the same picture as \"s053\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s055\" is the same picture as \"s054\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s056\" is the same picture as \"s055\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s057\" is the same picture as \"s056\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s058\" is the same picture as \"s057\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s059\" is the same picture as \"s058\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s060\" is the same picture as \"s059\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s061\" is the same picture as \"s060\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s062\" is the same picture as \"s061\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s063\" is the same picture as \"s062\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s064\" is the same picture as \"s063\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s065\" is the same picture as \"s064\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s066\" is the same picture as \"s065\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s067\" is the same picture as \"s066\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s068\" is the same picture as \"s067\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s069\" is the same picture as \"s068\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "scene \"s5\" plays tense music; the \"the-true-story\" beat usually takes curious or unease or upbeat"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s071\" is the same picture as \"s070\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s072\" is the same picture as \"s071\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s073\" is the same picture as \"s072\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s074\" would be on screen only about 1.4 s, too quick to take in; give it more of the line's words"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s074\" is the same picture as \"s073\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s075\" is the same picture as \"s074\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s076\" is the same picture as \"s075\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s077\" is the same picture as \"s076\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s078\" is the same picture as \"s077\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s079\" is the same picture as \"s078\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s080\" is the same picture as \"s079\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s081\" is the same picture as \"s080\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s082\" is the same picture as \"s081\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s083\" is the same picture as \"s082\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s084\" is the same picture as \"s083\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s085\" is the same picture as \"s084\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s086\" is the same picture as \"s085\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s087\" is the same picture as \"s086\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s088\" is the same picture as \"s087\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s089\" is the same picture as \"s088\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s090\" is the same picture as \"s089\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "scene \"s6\" plays tense music; the \"the-true-story\" beat usually takes curious or unease or upbeat"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s092\" is the same picture as \"s091\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s093\" is the same picture as \"s092\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s094\" is the same picture as \"s093\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s095\" is the same picture as \"s094\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s096\" is the same picture as \"s095\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s097\" is the same picture as \"s096\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "scene \"s7\" plays unease music; the \"the-hidden-rule\" beat usually takes curious or upbeat or tense"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s099\" is the same picture as \"s098\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s100\" is the same picture as \"s099\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s101\" is the same picture as \"s100\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s102\" is the same picture as \"s101\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s103\" is the same picture as \"s102\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s104\" is the same picture as \"s103\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s105\" is the same picture as \"s104\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "scene \"s8\" plays unease music; the \"the-hidden-rule\" beat usually takes curious or upbeat or tense"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s107\" is the same picture as \"s106\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s108\" is the same picture as \"s107\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s109\" is the same picture as \"s108\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s110\" is the same picture as \"s109\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s111\" is the same picture as \"s110\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s112\" is the same picture as \"s111\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s113\" is the same picture as \"s112\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s114\" is the same picture as \"s113\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s115\" is the same picture as \"s114\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s116\" is the same picture as \"s115\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s117\" is the same picture as \"s116\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s118\" is the same picture as \"s117\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s119\" is the same picture as \"s118\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s120\" is the same picture as \"s119\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s121\" is the same picture as \"s120\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s122\" is the same picture as \"s121\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "scene \"s9\" plays unease music; the \"the-hidden-rule\" beat usually takes curious or upbeat or tense"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s124\" is the same picture as \"s123\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s125\" is the same picture as \"s124\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s126\" is the same picture as \"s125\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s127\" is the same picture as \"s126\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s128\" is the same picture as \"s127\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s129\" is the same picture as \"s128\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s130\" is the same picture as \"s129\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s131\" is the same picture as \"s130\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s132\" is the same picture as \"s131\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s133\" is the same picture as \"s132\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s134\" is the same picture as \"s133\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s135\" is the same picture as \"s134\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s136\" is the same picture as \"s135\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s137\" would be on screen only about 1.4 s, too quick to take in; give it more of the line's words"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s137\" is the same picture as \"s136\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s138\" is the same picture as \"s137\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s139\" is the same picture as \"s138\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s140\" is the same picture as \"s139\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s141\" is the same picture as \"s140\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s142\" is the same picture as \"s141\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s143\" is the same picture as \"s142\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "scene \"s10\" plays unease music; the \"the-twist\" beat usually takes tense or curious or comic"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s145\" is the same picture as \"s144\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s146\" is the same picture as \"s145\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s147\" is the same picture as \"s146\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s148\" is the same picture as \"s147\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s149\" is the same picture as \"s148\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s150\" is the same picture as \"s149\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s151\" is the same picture as \"s150\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s152\" is the same picture as \"s151\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s153\" is the same picture as \"s152\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s154\" is the same picture as \"s153\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s155\" is the same picture as \"s154\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s156\" is the same picture as \"s155\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s157\" is the same picture as \"s156\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s158\" is the same picture as \"s157\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s159\" would be on screen only about 1.2 s, too quick to take in; give it more of the line's words"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s159\" is the same picture as \"s158\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s160\" is the same picture as \"s159\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s161\" is the same picture as \"s160\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s162\" is the same picture as \"s161\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s163\" is the same picture as \"s162\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "scene \"s11\" plays unease music; the \"the-twist\" beat usually takes tense or curious or comic"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s165\" is the same picture as \"s164\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s166\" is the same picture as \"s165\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s167\" is the same picture as \"s166\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s168\" is the same picture as \"s167\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s169\" is the same picture as \"s168\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s170\" is the same picture as \"s169\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s171\" is the same picture as \"s170\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s172\" is the same picture as \"s171\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s173\" is the same picture as \"s172\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s174\" is the same picture as \"s173\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s175\" is the same picture as \"s174\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s176\" is the same picture as \"s175\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s177\" is the same picture as \"s176\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s178\" is the same picture as \"s177\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s179\" is the same picture as \"s178\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s180\" is the same picture as \"s179\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s181\" is the same picture as \"s180\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s182\" is the same picture as \"s181\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s183\" is the same picture as \"s182\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s184\" is the same picture as \"s183\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "scene \"s12\" plays unease music; the \"the-twist\" beat usually takes tense or curious or comic"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s186\" is the same picture as \"s185\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s187\" is the same picture as \"s186\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s188\" is the same picture as \"s187\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s189\" is the same picture as \"s188\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s190\" is the same picture as \"s189\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s191\" is the same picture as \"s190\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s192\" is the same picture as \"s191\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s193\" is the same picture as \"s192\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s195\" is the same picture as \"s194\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s196\" is the same picture as \"s195\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s197\" is the same picture as \"s196\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s198\" is the same picture as \"s197\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s199\" is the same picture as \"s198\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s200\" is the same picture as \"s199\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s201\" is the same picture as \"s200\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s202\" is the same picture as \"s201\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s203\" is the same picture as \"s202\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s204\" would be on screen only about 1.2 s, too quick to take in; give it more of the line's words"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s204\" is the same picture as \"s203\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s206\" is the same picture as \"s205\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s207\" is the same picture as \"s206\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s208\" is the same picture as \"s207\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s209\" is the same picture as \"s208\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s210\" is the same picture as \"s209\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s211\" is the same picture as \"s210\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s212\" is the same picture as \"s211\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s213\" is the same picture as \"s212\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s214\" is the same picture as \"s213\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s215\" is the same picture as \"s214\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s216\" is the same picture as \"s215\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "shot \"s217\" is the same picture as \"s216\"; change the size or the pose, or let a face change inside it (a step)"
+        },
+        {
+          "level": "note",
+          "text": "the first shot has nobody in it; the first 3 seconds should be the most striking picture"
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "title": "Every still passes the Style Check",
+      "by": "looked",
+      "detail": "15 stills, each against the 11 questions of the style guide",
+      "findings": []
+    },
+    {
+      "id": "story",
+      "title": "Every still tells its part of the story",
+      "by": "looked",
+      "detail": "15 stills, each against 7 questions: in frame, face visible, expression, hands, feet, action, setting",
+      "findings": []
+    },
+    {
+      "id": "motion",
+      "title": "Every move and every cut holds up frame by frame",
+      "by": "looked",
+      "detail": "0 strips of frames, one across each move inside a shot and each cut that keeps someone on screen",
+      "findings": []
+    },
+    {
+      "id": "playbook",
+      "title": "The playbook was followed",
+      "by": "looked",
+      "detail": "the rules of the general, format and style playbooks, read against the finished part",
+      "findings": []
+    }
+  ],
+  "fixed": [
+    "Built under treatment.md, wide, one camera: Jupiter cut open, a tiny ship falling down a dotted line as the layers are named (lightning in the clouds, the metal glowing, drops falling), the line fading before any bottom; the slice closes and the camera swings out to your rocket, its engine burning, a shimmer over the hull on 'melt'; through the lit window into the cockpit, Jupiter filling the glass, eleven Earths popping up across it, the gauge counting down the distance to the clouds.",
+    "Stills: drawn tall at first (every step now takes --size=16:9); the big ship showed during the slice (now fades in on 'So let's fall'); the captions ran into the gauge (moved to the far right of the dashboard); a light blending inside the clipped planet drew a hatched patch (now a plain gradient).",
+    "v1: the picture hardly moved for 4 s at the start, 4 s in the slice and 8.5 s through the window; v2: a slow push in from the first second, the planet turning (its storms and the Great Red Spot moving round it instead of jumping back), the window view drifting closer and easing back on 'eleven' so the row fits.",
+    "v2: through the window still too calm for 7.7 s; v3: the ship rocks a little as it drifts (the view sways), the approach is quicker.",
+    "v4, rebuilt after Biku: 'not good at all' (planet and rocket too big, only two things, the storms and rain unclear, no sound). Look test 2 approved: a real place round Jupiter (moons, rings, auroras, dust, the Sun's glare, the rocket small); a circle opens from the clouds onto towering storms with lightning and rain, then onto the metal sea with helium rain; a real cockpit (three panes, ceiling switches, console with radar, path screen and gauge, stick and throttle). Sound: the video's own levels (band style, effects raised, a new rocket roar): loudest effects about 4 dB under the voice, music 14 dB under, beds 17 dB under, measured before rendering. The dive into the window now centres on the rocket before zooming.",
+    "v4: nearly black for 0.8 s after 'never land'; v5: the dark only 60 %, the falling ship stays lit above it.",
+    "v6, after Biku: the background music 'kills all the immersiveness with its funny sound' (the plucked 'curious' mood) and the thunder picture and sound could be better. He picked bed A of three: the new 'cinema' style (the immersive instruments, slow bowed strings, a cello, low piano, about 17 dB under the voice). New thunder-close sound (a tearing crack, a deep boom, a rolling rumble drifting across); storms redrawn as solid towers with flat dark bases and anvil tops, lit from inside by the lightning, rain falling from their bases.",
+    "v7 (pictures of v6, new sound), Biku: 'make the background a little bit small, like it is subtle': the music about 22 dB under the voice (was 17), the running beds 4 dB lower, single effects unchanged.",
+    "v8 (pictures of v6/v7, new sound), Biku: one background under everything is annoying; each thing should make its own sound, several immersive beds per scene like Kurzgesagt, each event's sound on its moment, the music very small. Now: the music about 29 dB under the voice; space hush; boom on 'Jupiter'; the slice opening; wind, rain and the thunderclap in the storm; the metal sea's deep hush, shimmer, sparks left and right, helium drops one by one; the fall away; the rocket's roar while it is on screen; in the cockpit the dive, the hatch, the cabin hum, the engine muffled, radar blips, a switch; eleven pops left to right for the Earths. 49 cues, each on its word (new: sounds placed on words, with lengths and pan).",
+    "v9, Biku: the background should change with the events as in Kurzgesagt. The music changes mood five times, blending: dark and vast (space), tense (storms), cold and eerie (metal sea, the fall), hopeful (back with the rocket), calm (cockpit); about 25 dB under the voice. Pictures as v6.",
+    "Biku, 2026-11-28: Jupiter is now a 3D globe (stripes wrapped round it, the Sun's light and shadow, the Great Red Spot turning into view) in every outside and window shot; the rocket redrawn as the classic design he picked (nose cone, three-pane window, portholes, swept fins, engine bell). Sound: the music changes texture with each event and sits about 29.6 dB under the voice.",
+    "Biku, 2026-11-29: the stretch after the thunderstorms (a small rocket in a pale haze with gold drops) redrawn as his pick 2: an ocean of liquid metal with heavy silver swells, a bigger rocket and its reflection; glassy rain at three depths splashing rings into the metal; on 'never' the rocket plunges and the camera follows it down through glowing metal with no bottom. A hard edge at the surface seen from below was softened into a bright rippling ceiling. Sounds: heavy waves, rain and splashes, the plunge and the muffled sinking."
+  ],
+  "notes": [
+    "Looked at: two still sheets of 16:9 stills at 0.6 of each shot, a one-frame-a-second sheet of v1.",
+    "Looked at again for the 3D globe and the new rocket: both still sheets of every shot at full size, and a moving frame of the fall at 0:36 of part 2.",
+    "Looked at the new stretch at full size: the stills of s003 and s004, and frames every 0.2 s through the plunge (10.2 to 10.8 s) and into 'So let's fall'."
+  ]
+}
